@@ -78,6 +78,7 @@ type View =
   | { kind: "map" }
   | { kind: "lesson"; lessonNo: number; grade?: GradeLevel }
   | { kind: "articles" }
+  | { kind: "listening100" }
   | { kind: "study_pack"; initialUnitNo?: number }
   | { kind: "games"; initialGame?: ArenaTab; initialUnitNo?: number }
   | { kind: "learning"; tab: LearningSubTab; lessonNo?: number }
@@ -222,6 +223,18 @@ export function App() {
       },
       icon: BookOpen,
       label: `KHTN ${selectedGrade}`,
+      hideLabelClass: "hidden md:inline",
+    },
+    {
+      id: "listening100",
+      active: view.kind === "listening100",
+      onClick: () => {
+        playClickSound();
+        setView({ kind: "listening100" });
+      },
+      icon: Volume2,
+      label: "100 bài nghe KHTN",
+      pillClass: "from-cyan-700 to-blue-600",
       hideLabelClass: "hidden md:inline",
     },
     {
@@ -512,6 +525,18 @@ export function App() {
                       window.scrollTo({ top: 0, behavior: "smooth" });
                     }}
                   />
+                )}
+                {view.kind === "listening100" && (
+                  <section aria-label="100 phiếu nghe đọc khoa học song ngữ" className="overflow-hidden rounded-3xl border border-sky-100 bg-white shadow-sm">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-sky-100 bg-sky-50 px-4 py-3">
+                      <div>
+                        <h1 className="font-bold text-slate-900">100 Science Listening & Reading Worksheets</h1>
+                        <p className="text-xs text-slate-600">Nghe · Đọc song ngữ · Từ vựng · Câu hỏi đọc hiểu</p>
+                      </div>
+                      <a href="/science-listening-100/index.html" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-sky-200 bg-white px-3 py-2 text-xs font-bold text-sky-700 hover:bg-sky-100">Mở toàn màn hình ↗</a>
+                    </div>
+                    <iframe title="100 phiếu nghe đọc khoa học tự nhiên song ngữ" src="/science-listening-100/index.html" className="h-[82vh] min-h-[740px] w-full border-0" />
+                  </section>
                 )}
                 {view.kind === "articles" && (
                   <section aria-label="Articles for Science – 7 ngày học" className="overflow-hidden rounded-3xl border border-sky-100 bg-white shadow-sm">
