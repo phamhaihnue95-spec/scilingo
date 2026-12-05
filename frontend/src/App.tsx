@@ -77,6 +77,7 @@ import { trackPageView } from "./utils/tracker";
 type View =
   | { kind: "map" }
   | { kind: "lesson"; lessonNo: number; grade?: GradeLevel }
+  | { kind: "articles" }
   | { kind: "study_pack"; initialUnitNo?: number }
   | { kind: "games"; initialGame?: ArenaTab; initialUnitNo?: number }
   | { kind: "learning"; tab: LearningSubTab; lessonNo?: number }
@@ -221,6 +222,18 @@ export function App() {
       },
       icon: BookOpen,
       label: `KHTN ${selectedGrade}`,
+      hideLabelClass: "hidden md:inline",
+    },
+    {
+      id: "articles",
+      active: view.kind === "articles",
+      onClick: () => {
+        playClickSound();
+        setView({ kind: "articles" });
+      },
+      icon: BookText,
+      label: "Articles for Science",
+      pillClass: "from-teal-600 to-sky-600",
       hideLabelClass: "hidden md:inline",
     },
     {
@@ -499,6 +512,18 @@ export function App() {
                       window.scrollTo({ top: 0, behavior: "smooth" });
                     }}
                   />
+                )}
+                {view.kind === "articles" && (
+                  <section aria-label="Articles for Science – 7 ngày học" className="overflow-hidden rounded-3xl border border-sky-100 bg-white shadow-sm">
+                    <div className="flex flex-wrap items-center justify-between gap-3 border-b border-sky-100 bg-sky-50 px-4 py-3">
+                      <div>
+                        <h1 className="font-bold text-slate-900">Articles for Science · 7-Day Reader</h1>
+                        <p className="text-xs text-slate-600">Ngữ pháp mạo từ qua các chủ đề KHTN · 60 phút mỗi ngày</p>
+                      </div>
+                      <a href="/articles-for-science/index.html" target="_blank" rel="noopener noreferrer" className="rounded-lg border border-sky-200 bg-white px-3 py-2 text-xs font-bold text-sky-700 hover:bg-sky-100">Mở toàn màn hình ↗</a>
+                    </div>
+                    <iframe title="Phiếu học tập Articles for Science – 7 ngày" src="/articles-for-science/index.html" className="h-[82vh] min-h-[740px] w-full border-0" />
+                  </section>
                 )}
                 {view.kind === "study_pack" && (
                   <StudyPack16Page
