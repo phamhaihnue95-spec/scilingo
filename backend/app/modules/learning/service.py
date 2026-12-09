@@ -332,6 +332,7 @@ class LearningService:
             fallback_pool=fallback_pool,
             mode=payload.mode,
             total_questions=payload.total_questions,
+            grade=payload.grade,
         )
 
         attempt = StudentPracticeAttempt(

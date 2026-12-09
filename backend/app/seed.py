@@ -55,9 +55,12 @@ def seed_curriculum(db: Session, data_dir: Path) -> tuple[int, int, int]:
     existing_chapters = {
         (c.grade, c.textbook_series, c.chapter_no): c for c in db.scalars(select(Chapter)).all()
     }
-    existing_lessons = {
-        (les.chapter_id, les.lesson_no): les for les in db.scalars(select(Lesson)).all()
-    }
+    chapter_by_id = {c.id: c for c in existing_chapters.values()}
+    existing_lessons_by_grade_no: dict[tuple[int, int], Lesson] = {}
+    for les in db.scalars(select(Lesson)).all():
+        ch_obj = chapter_by_id.get(les.chapter_id)
+        if ch_obj is not None:
+            existing_lessons_by_grade_no[(ch_obj.grade, les.lesson_no)] = les
     existing_terms = {t.slug: t for t in db.scalars(select(Term)).all()}
     existing_links = {(lt.lesson_id, lt.term_id) for lt in db.scalars(select(LessonTerm)).all()}
 
@@ -70,6 +73,7 @@ def seed_curriculum(db: Session, data_dir: Path) -> tuple[int, int, int]:
         if not file_path.is_file():
             continue
         curriculum_json = json.loads(file_path.read_text(encoding="utf-8"))
+        valid_lesson_nos: set[int] = set()
 
         for ch_data in curriculum_json["chapters"]:
             ch_key = (grade, "kntt", ch_data["chapter_no"])
@@ -87,32 +91,70 @@ def seed_curriculum(db: Session, data_dir: Path) -> tuple[int, int, int]:
                 db.add(chapter)
                 db.flush()
                 existing_chapters[ch_key] = chapter
+                chapter_by_id[chapter.id] = chapter
                 chapters_created += 1
+            else:
+                if chapter.title_vi != ch_data["title_vi"]:
+                    chapter.title_vi = ch_data["title_vi"]
+                if chapter.title_en != ch_data["title_en"]:
+                    chapter.title_en = ch_data["title_en"]
+                if chapter.discipline != ch_data["discipline"]:
+                    chapter.discipline = ch_data["discipline"]
 
             for l_data in ch_data["lessons"]:
-                l_key = (chapter.id, l_data["lesson_no"])
-                lesson = existing_lessons.get(l_key)
+                lno = int(l_data["lesson_no"])
+                valid_lesson_nos.add(lno)
+                default_summary_vi = (
+                    f"Bài {lno}: {l_data['title_vi']} (SGK KHTN {grade} Kết nối tri thức)."
+                )
+                default_summary_en = f"Grade {grade} Lesson {lno}: {l_data['title_en']}."
+                summary_vi = l_data.get("summary_vi") or default_summary_vi
+                summary_en = l_data.get("summary_en") or default_summary_en
+
+                l_key = (grade, lno)
+                lesson = existing_lessons_by_grade_no.get(l_key)
+                lesson_reassigned = False
                 if lesson is None:
                     lesson = Lesson(
                         chapter_id=chapter.id,
-                        lesson_no=l_data["lesson_no"],
+                        lesson_no=lno,
                         title_vi=l_data["title_vi"],
                         title_en=l_data["title_en"],
                         discipline=l_data["discipline"],
                         is_practical=bool(l_data.get("is_practical", False)),
                         integration_links_json=l_data.get("integration_links", []),
-                        summary_vi=(
-                            f"Bài {l_data['lesson_no']}: {l_data['title_vi']} "
-                            f"(SGK KHTN {grade} Kết nối tri thức)."
-                        ),
-                        summary_en=(
-                            f"Grade {grade} Lesson {l_data['lesson_no']}: {l_data['title_en']}."
-                        ),
+                        summary_vi=summary_vi,
+                        summary_en=summary_en,
                     )
                     db.add(lesson)
                     db.flush()
-                    existing_lessons[l_key] = lesson
+                    existing_lessons_by_grade_no[l_key] = lesson
                     lessons_created += 1
+                else:
+                    if lesson.chapter_id != chapter.id:
+                        lesson.chapter_id = chapter.id
+                        lesson_reassigned = True
+                    if lesson.title_vi != l_data["title_vi"]:
+                        lesson.title_vi = l_data["title_vi"]
+                        lesson_reassigned = True
+                    if lesson.title_en != l_data["title_en"]:
+                        lesson.title_en = l_data["title_en"]
+                    if lesson.discipline != l_data["discipline"]:
+                        lesson.discipline = l_data["discipline"]
+                    lesson.is_practical = bool(l_data.get("is_practical", False))
+                    lesson.integration_links_json = l_data.get("integration_links", [])
+                    if l_data.get("summary_vi"):
+                        lesson.summary_vi = summary_vi
+                    if l_data.get("summary_en"):
+                        lesson.summary_en = summary_en
+                    if lesson_reassigned:
+                        stale_links = db.scalars(
+                            select(LessonTerm).where(LessonTerm.lesson_id == lesson.id)
+                        ).all()
+                        for stale in stale_links:
+                            existing_links.discard((stale.lesson_id, stale.term_id))
+                            db.delete(stale)
+                        db.flush()
 
                 for idx, term_data in enumerate(l_data.get("glossary_seed", [])):
                     slug = _slugify(term_data["en"])
@@ -142,6 +184,13 @@ def seed_curriculum(db: Session, data_dir: Path) -> tuple[int, int, int]:
                         db.flush()
                         existing_terms[slug] = term
                         terms_created += 1
+                    else:
+                        if not term.ipa and term_data.get("ipa"):
+                            term.ipa = term_data["ipa"]
+                        if not term.formula_or_symbol and term_data.get("symbol_or_formula"):
+                            term.formula_or_symbol = term_data["symbol_or_formula"]
+                        if not term.iupac_note and term_data.get("note"):
+                            term.iupac_note = term_data["note"]
 
                     link_key = (lesson.id, term.id)
                     if link_key not in existing_links:
@@ -154,6 +203,16 @@ def seed_curriculum(db: Session, data_dir: Path) -> tuple[int, int, int]:
                             )
                         )
                         existing_links.add(link_key)
+
+        # Clean up obsolete lessons removed from canonical textbook JSON (e.g., Grade 7 L43)
+        obsolete_keys = [
+            key
+            for key in list(existing_lessons_by_grade_no)
+            if key[0] == grade and key[1] not in valid_lesson_nos
+        ]
+        for obs_key in obsolete_keys:
+            obs_lesson = existing_lessons_by_grade_no.pop(obs_key)
+            db.delete(obs_lesson)
 
     db.commit()
     return chapters_created, lessons_created, terms_created

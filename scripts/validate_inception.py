@@ -21,6 +21,7 @@ REQUIRED_DOCS = [
     "docs/inception/05-units-and-bolt-plan.md",
     "data/khtn6_kntt_curriculum.json",
     "data/khtn7_kntt_curriculum.json",
+    "data/khtn7_bilingual_lessons.json",
     "data/khtn8_kntt_curriculum.json",
     "data/khtn9_kntt_curriculum.json",
     "data/terminology_rules.json",
@@ -28,7 +29,7 @@ REQUIRED_DOCS = [
 
 GRADE_SPECS: list[tuple[int, str, int, int]] = [
     (6, "khtn6_kntt_curriculum.json", 10, 55),
-    (7, "khtn7_kntt_curriculum.json", 11, 43),
+    (7, "khtn7_kntt_curriculum.json", 11, 42),
     (8, "khtn8_kntt_curriculum.json", 9, 47),
     (9, "khtn9_kntt_curriculum.json", 13, 45),
 ]
@@ -127,15 +128,40 @@ def validate_terminology_rules() -> tuple[int, int, list[re.Pattern[str]]]:
     return len(exceptions), len(deprecated), patterns
 
 
+def validate_grade7_bilingual_book(deprecated_patterns: list[re.Pattern[str]]) -> int:
+    book_path = ROOT / "data" / "khtn7_bilingual_lessons.json"
+    book = json.loads(book_path.read_text(encoding="utf-8"))
+    assert book["metadata"]["grade"] == 7
+    assert book["metadata"]["total_lessons"] == 42
+    lessons = book["lessons"]
+    assert [les["lesson_no"] for les in lessons] == list(range(1, 43))
+    total_q = 0
+    for les in lessons:
+        pr = les["practice"]
+        assert len(pr["mcq"]) == 20
+        assert len(pr["true_false"]) == 10
+        assert len(pr["short_answer"]) == 10
+        assert len(pr["extended_response"]) == 5
+        total_q += 45
+    serialized = json.dumps(book, ensure_ascii=False)
+    for pat in deprecated_patterns:
+        assert not pat.search(serialized), (
+            f"khtn7_bilingual_lessons.json matched deprecated pattern {pat.pattern}"
+        )
+    return total_q
+
+
 def main() -> int:
     validate_required_files()
     exception_count, rule_count, patterns = validate_terminology_rules()
     lesson_count, term_count = validate_all_curricula(patterns)
+    g7_questions = validate_grade7_bilingual_book(patterns)
     print(
         "PASS Gate 1 (Multi-Grade KHTN 6-9): "
         f"{len(REQUIRED_DOCS)} files verified | "
         f"4 grades · {lesson_count} KNTT lessons | "
         f"{term_count} glossary seed terms | "
+        f"Grade 7 rich book ({g7_questions} bilingual questions) | "
         f"{exception_count} IUPAC exception elements | "
         f"{rule_count} linter rules."
     )

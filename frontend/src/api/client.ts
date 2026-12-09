@@ -36,10 +36,12 @@ import type {
   GameRewardPayload,
   GameRewardResult,
   GamificationSummary,
+  GradeBookResources,
   GradeLevel,
   GradeOverview,
   LessonDetail,
   LessonMindmap,
+  LessonRichContent,
   LintCheckResult,
   PetHabitat,
   PetSpecies,
@@ -275,6 +277,14 @@ export const api = {
 
   getLesson(lessonNo: number, grade: GradeLevel = 8): Promise<LessonDetail> {
     return request<LessonDetail>(`/curriculum/kntt/${grade}/lessons/${lessonNo}`);
+  },
+
+  getLessonContent(lessonNo: number, grade: GradeLevel = 7): Promise<LessonRichContent> {
+    return request<LessonRichContent>(`/curriculum/kntt/${grade}/lessons/${lessonNo}/content`);
+  },
+
+  getGradeResources(grade: GradeLevel = 7): Promise<GradeBookResources> {
+    return request<GradeBookResources>(`/curriculum/kntt/${grade}/resources`);
   },
 
   searchTerms(params: {

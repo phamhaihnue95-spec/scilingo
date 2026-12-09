@@ -20,6 +20,7 @@ export interface LessonSummary {
   is_practical: boolean;
   term_count: number;
   integration_count: number;
+  has_rich_content?: boolean;
 }
 
 export interface ChapterWithLessons {
@@ -97,6 +98,132 @@ export interface LessonDetail {
   summary_en: string | null;
   integration_links: IntegrationLink[];
   terms: TermSummary[];
+  has_rich_content?: boolean;
+}
+
+export interface BilingualText {
+  vi: string;
+  en: string;
+}
+
+export interface BilingualResourceLink {
+  label_vi: string;
+  label_en: string;
+  url: string | null;
+}
+
+export interface LessonVocabPair {
+  vi: string;
+  en: string;
+}
+
+export interface LessonConceptCard {
+  term_vi: string;
+  term_en: string;
+  explanation_vi: string;
+  explanation_en: string;
+}
+
+export interface LessonCoreKnowledge {
+  overview: BilingualText[];
+  concepts: LessonConceptCard[];
+  extension: BilingualText[];
+  media_resources: BilingualResourceLink[];
+}
+
+export interface PracticeMcqOption {
+  label: string;
+  vi: string;
+  en: string;
+}
+
+export interface PracticeMcqItem {
+  no: number;
+  question_vi: string;
+  question_en: string;
+  options: PracticeMcqOption[];
+  correct_label: string;
+}
+
+export interface PracticeTrueFalseItem {
+  no: number;
+  statement_vi: string;
+  statement_en: string;
+  is_true: boolean;
+  explanation_vi: string;
+  explanation_en: string;
+}
+
+export interface PracticeShortData {
+  title_vi: string;
+  title_en: string;
+  paragraphs: BilingualText[];
+}
+
+export interface PracticeShortAnswerItem {
+  no: number;
+  question_vi: string;
+  question_en: string;
+  answer_vi: string;
+  answer_en: string;
+}
+
+export interface PracticeExtendedItem {
+  no: number;
+  question_vi: string;
+  question_en: string;
+  guidance_vi: string;
+  guidance_en: string;
+}
+
+export interface LessonPracticePack {
+  mcq_instruction: BilingualText;
+  mcq: PracticeMcqItem[];
+  true_false_instruction: BilingualText;
+  true_false: PracticeTrueFalseItem[];
+  short_answer_data: PracticeShortData;
+  short_answer: PracticeShortAnswerItem[];
+  extended_response: PracticeExtendedItem[];
+}
+
+export interface LessonReportingFrame {
+  title_vi: string;
+  title_en: string;
+  paragraphs: BilingualText[];
+}
+
+export interface LessonStemPack {
+  title_vi: string;
+  title_en: string;
+  paragraphs: BilingualText[];
+  worksheet_columns: BilingualText[];
+  reporting_frame: LessonReportingFrame;
+}
+
+export interface LessonRichContent {
+  grade: number;
+  lesson_no: number;
+  chapter_no: number;
+  kicker_vi: string;
+  kicker_en: string;
+  title_vi: string;
+  title_en: string;
+  vocabulary: LessonVocabPair[];
+  core_knowledge: LessonCoreKnowledge;
+  practice: LessonPracticePack;
+  stem: LessonStemPack;
+}
+
+export interface GradeBookResources {
+  grade: number;
+  title_vi: string;
+  title_en: string;
+  total_lessons: number;
+  questions_per_lesson: number;
+  total_questions: number;
+  how_to_use: BilingualText[];
+  resources_intro: BilingualText[];
+  resources: BilingualResourceLink[];
 }
 
 export interface TermSearchResponse {

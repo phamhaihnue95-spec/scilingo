@@ -52,6 +52,7 @@ def build_lesson_quiz(
     fallback_pool: list[TermSummaryOut],
     mode: PracticeMode,
     total_questions: int = 10,
+    grade: int = 8,
     seed: int | None = None,
 ) -> BuiltQuiz:
     """Build a 10-point MCQ quiz meeting exact 10% / 50% / 100% English point ratios."""
@@ -112,7 +113,7 @@ def build_lesson_quiz(
             correct_text = term.term_vi
             distractors = _pick_distractors(correct_text, all_vi_values, rng)
             prompt = (
-                f"Trong KHTN 8 (KNTT), thuật ngữ '{term.term_en}' tương ứng với "
+                f"Trong KHTN {grade} (KNTT), thuật ngữ '{term.term_en}' tương ứng với "
                 f"khái niệm tiếng Việt nào sau đây?"
             )
 

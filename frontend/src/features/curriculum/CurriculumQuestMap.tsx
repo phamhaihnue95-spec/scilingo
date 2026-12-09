@@ -287,7 +287,10 @@ export function CurriculumQuestMap({ chapters, lessonStars, onSelectLesson }: Pr
                             {lesson.title_vi}
                           </div>
                           <div className="mt-1 flex items-center justify-between text-[10px] font-semibold text-slate-500">
-                            <span>{lesson.term_count} từ</span>
+                            <span>
+                              {lesson.term_count} từ
+                              {lesson.has_rich_content ? " · 45 BT & STEM" : ""}
+                            </span>
                             {lesson.integration_count > 0 && (
                               <span className="inline-flex items-center gap-0.5 text-sky-700">
                                 <Link2 className="h-2.5 w-2.5" />

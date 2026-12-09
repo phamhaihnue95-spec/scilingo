@@ -11,7 +11,7 @@
       "Thông tư 94/2026/TT-BGDĐT",
       "Công văn 5208/BGDĐT-GDPT"
     ],
-    "total_lessons": 43
+    "total_lessons": 42
   },
   "chapters": [
     {
@@ -24,9 +24,11 @@
         {
           "lesson_no": 1,
           "title_vi": "Phương pháp và kĩ năng học tập môn Khoa học tự nhiên",
-          "title_en": "Scientific Method and Inquiry Skills",
+          "title_en": "Working scientifically",
           "discipline": "general_lab",
           "is_practical": false,
+          "summary_vi": "Từ một hiện tượng, đặt câu hỏi, đưa ra dự đoán, lập kế hoạch kiểm tra, thực hiện, rồi báo cáo và thảo luận. Quan sát tạo dữ liệu; phân loại sắp dữ liệu theo tiêu chí; liên kết giúp nhận ra quan hệ. Thước, đồng hồ và cổng quang điện dùng theo đại lượng cần đo.",
+          "summary_en": "Start from a phenomenon, ask a question, propose a prediction, plan a test, carry it out, then report and discuss. Observation produces data, classification organises it, and linking observations reveals relationships. Choose a ruler, timer or light gate to suit the quantity.",
           "integration_links": [
             {
               "target_lesson_no": 8,
@@ -58,6 +60,41 @@
               "ipa": "/ˈveə.ri.ə.bəl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Observation",
+              "vi": "Quan sát",
+              "ipa": "/ˌɒb.zəˈveɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Classification",
+              "vi": "Phân loại",
+              "ipa": "[ˌklæs.ə.fəˈkeɪ.ʃən]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Prediction",
+              "vi": "Dự báo",
+              "ipa": "/prɪˈdɪk.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Measurement",
+              "vi": "Đo",
+              "ipa": "/ˈmeʒ.ə.mənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Conclusion",
+              "vi": "Kết luận",
+              "ipa": "/kənˈkluː.ʒən/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -73,9 +110,11 @@
         {
           "lesson_no": 2,
           "title_vi": "Nguyên tử",
-          "title_en": "Structure of the Atom",
+          "title_en": "Atoms",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Mô hình nguyên tử gồm hạt nhân và vỏ electron. Proton và neutron có khối lượng xấp xỉ 1 amu; electron nhẹ hơn rất nhiều. Với 11 proton, 12 neutron và 11 electron, nguyên tử trung hòa và có khối lượng xấp xỉ 23 amu. Hạt nhân hydrogen phổ biến chỉ có một proton.",
+          "summary_en": "An atom has a nucleus and electrons around it. Protons and neutrons each have a mass of about 1 amu, and electrons are much lighter. An atom with 11 protons, 12 neutrons and 11 electrons is neutral and has a mass of about 23 amu. The most common hydrogen nucleus contains just one proton.",
           "integration_links": [
             {
               "target_lesson_no": 6,
@@ -117,15 +156,24 @@
               "ipa": "/əˈtɒm.ɪk mæs ˈjuː.nɪt/",
               "symbol_or_formula": "amu",
               "note": ""
+            },
+            {
+              "en": "Nucleus",
+              "vi": "Hạt nhân",
+              "ipa": "/ˈnjuː.kli.əs/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 3,
           "title_vi": "Nguyên tố hóa học",
-          "title_en": "Chemical Elements (IUPAC)",
+          "title_en": "Chemical elements",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Mỗi nguyên tố có tên và kí hiệu riêng; chữ đầu viết hoa, chữ sau nếu có viết thường. H, C, N, O, Na, Mg, Al, Si, P, S, Cl, K, Ca, Fe và Cu là các kí hiệu thường gặp. CO là công thức, Co là kí hiệu nguyên tố cobalt.",
+          "summary_en": "Each element has a name and a symbol. Capitalise the first letter and use lowercase for the second, if present. Common symbols include H, C, N, O, Na, Mg, Al, Si, P, S, Cl, K, Ca, Fe and Cu. CO is a formula, while Co is the symbol for cobalt.",
           "integration_links": [
             {
               "target_lesson_no": 2,
@@ -160,15 +208,31 @@
               "ipa": "/ˈhaɪ.drə.dʒən/",
               "symbol_or_formula": "H",
               "note": "Không viết 'hiđro'"
+            },
+            {
+              "en": "Carbon",
+              "vi": "Carbon",
+              "ipa": "/ˈkɑː.bən/",
+              "symbol_or_formula": "C",
+              "note": ""
+            },
+            {
+              "en": "Oxygen",
+              "vi": "Oxygen",
+              "ipa": "/ˈɒk.sɪ.dʒən/",
+              "symbol_or_formula": "O₂",
+              "note": "Chuẩn IUPAC, không viết 'oxi'"
             }
           ]
         },
         {
           "lesson_no": 4,
           "title_vi": "Sơ lược về bảng tuần hoàn các nguyên tố hóa học",
-          "title_en": "Introduction to the Periodic Table",
+          "title_en": "The periodic table",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Các nguyên tố hiện được xếp theo số hiệu nguyên tử tăng dần. Bảng có 7 chu kì và 18 nhóm theo cách đánh số hiện đại; các nhóm A dùng trong SGK có thể gặp kí hiệu IA–VIIIA. Với 20 nguyên tố đầu, số lớp electron giúp nhận biết chu kì; cùng nhóm A thường có đặc điểm electron ngoài cùng tương tự, với helium là ngoại lệ cần lưu ý.",
+          "summary_en": "The modern table orders elements by increasing atomic number. It has seven periods and 18 numbered groups. Textbooks may also use IA–VIIIA for main groups. For the first 20 elements, the number of occupied shells identifies the period. Main-group outer-electron patterns have exceptions such as helium.",
           "integration_links": [
             {
               "target_lesson_no": 3,
@@ -207,6 +271,20 @@
               "ipa": "/ˈnəʊ.bəl ɡæs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Element box",
+              "vi": "Ô nguyên tố",
+              "ipa": "/ˈel.ɪ.mənt bɒks/",
+              "symbol_or_formula": "",
+              "note": "Ô nguyên tố trong bảng tuần hoàn"
+            },
+            {
+              "en": "Metal",
+              "vi": "Kim loại",
+              "ipa": "[ˈmɛt.əl]",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -222,9 +300,11 @@
         {
           "lesson_no": 5,
           "title_vi": "Phân tử – Đơn chất – Hợp chất",
-          "title_en": "Molecules, Simple Substances and Compounds",
+          "title_en": "Molecules, simple substances and compounds",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Đơn chất chỉ do một nguyên tố tạo nên như O₂ hoặc Fe. Hợp chất do nhiều nguyên tố tạo nên như H₂O hay NaCl. Mô hình phân tử dùng cho các chất có phân tử riêng rẽ; tinh thể NaCl biểu diễn bằng tỉ lệ ion. Với NH₃, khối lượng phân tử là 14 + 3 × 1 = 17 amu.",
+          "summary_en": "An elemental substance contains one element, as in O₂ or Fe. A compound contains more than one, as in H₂O or NaCl. Separate molecules are appropriate for molecular substances. In solid NaCl the formula gives an ion ratio. The molecular mass of NH₃ is 17 amu.",
           "integration_links": [
             {
               "target_lesson_no": 22,
@@ -252,15 +332,31 @@
               "ipa": "/ˈkɒm.paʊnd/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Molecular mass",
+              "vi": "Khối lượng phân tử",
+              "ipa": "/məˈlek.jə.lər mæs/",
+              "symbol_or_formula": "amu",
+              "note": ""
+            },
+            {
+              "en": "Mixture",
+              "vi": "Hỗn hợp",
+              "ipa": "/ˈmɪks.tʃər/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 6,
           "title_vi": "Giới thiệu về liên kết hóa học",
-          "title_en": "Ionic and Covalent Chemical Bonds",
+          "title_en": "Introduction to chemical bonding",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Trong mô hình lớp electron, nhiều nguyên tử nhường, nhận hoặc góp chung electron để đạt lớp ngoài bền. Na nhường một electron, Cl nhận một electron, tạo ion trái dấu. Hai H dùng chung một cặp electron, mỗi H tiếp cận hai electron ở lớp đầu. H₂O có hai liên kết O–H.",
+          "summary_en": "In the shell model, many atoms lose, gain or share electrons to reach a stable outer shell. Na loses an electron and Cl gains one, forming oppositely charged ions. In H₂, a shared pair gives each H access to two electrons. H₂O has two O–H bonds.",
           "integration_links": [
             {
               "target_lesson_no": 4,
@@ -288,15 +384,38 @@
               "ipa": "/ˈsəʊ.di.əm ˈklɔː.raɪd/",
               "symbol_or_formula": "NaCl",
               "note": "Hợp chất dùng tên IUPAC tiếng Anh"
+            },
+            {
+              "en": "Outer-shell electron",
+              "vi": "Electron lớp ngoài cùng",
+              "ipa": "/ˌaʊ.tə.ʃel ɪˈlek.trɒn/",
+              "symbol_or_formula": "e⁻",
+              "note": ""
+            },
+            {
+              "en": "Positive ion",
+              "vi": "Ion dương",
+              "ipa": "/ˈpɒz.ə.tɪv ˈaɪ.ɒn/",
+              "symbol_or_formula": "cation (+)",
+              "note": ""
+            },
+            {
+              "en": "Negative ion",
+              "vi": "Ion âm",
+              "ipa": "/ˈneɡ.ə.tɪv ˈaɪ.ɒn/",
+              "symbol_or_formula": "anion (−)",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 7,
           "title_vi": "Hóa trị và công thức hóa học",
-          "title_en": "Valence and Chemical Formulas",
+          "title_en": "Valency and chemical formulas",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Công thức đơn chất có thể là kí hiệu như Fe hoặc gồm chỉ số như O₂. Công thức hợp chất biểu diễn thành phần và tỉ lệ. Với AₓBᵧ, dùng xa = yb trong dạng cơ bản. Al(III) kết hợp O(II) cho Al₂O₃. Tính phần trăm khối lượng dựa trên số nguyên tử và khối lượng tương ứng.",
+          "summary_en": "An elemental formula may be a symbol such as Fe or have a subscript such as O₂. Compound formulas show composition and ratio. Apply xa = yb to simple AₓBᵧ examples. Al(III) and O(II) give Al₂O₃. Mass percentages use the atom counts and their masses.",
           "integration_links": [
             {
               "target_lesson_no": 6,
@@ -324,6 +443,27 @@
               "ipa": "/ˌæl.jəˈmɪn.i.əm ˈɒk.saɪd/",
               "symbol_or_formula": "Al₂O₃",
               "note": "Đơn chất gọi nhôm; hợp chất dùng IUPAC Aluminium oxide"
+            },
+            {
+              "en": "Subscript",
+              "vi": "Chỉ số",
+              "ipa": "/ˈsʌb.skrɪpt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Valency rule",
+              "vi": "Quy tắc hóa trị",
+              "ipa": "/ˈveɪ.lən.si ruːl/",
+              "symbol_or_formula": "a × x = b × y",
+              "note": ""
+            },
+            {
+              "en": "Mass percentage",
+              "vi": "Phần trăm khối lượng",
+              "ipa": "[mæs pərˈsɛn.tɪʤ]",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -333,15 +473,17 @@
       "chapter_no": 4,
       "code": "CHUONG_IV",
       "title_vi": "Chương IV. Tốc độ",
-      "title_en": "Chapter IV. Speed and Motion",
+      "title_en": "Chapter IV. Speed of Motion (SI)",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 8,
           "title_vi": "Tốc độ chuyển động",
-          "title_en": "Speed of Motion",
+          "title_en": "Speed of motion",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Tốc độ cho biết nhanh hay chậm. Dùng v = s/t, s = vt và t = s/v. Có thể so quãng đường trong cùng thời gian hoặc thời gian trên cùng quãng đường. Đổi 1 m/s = 3,6 km/h.",
+          "summary_en": "Speed measures how fast something moves. Use v = s/t, s = vt and t = s/v. Compare distance in the same time or time over the same distance. One m/s equals 3.6 km/h.",
           "integration_links": [
             {
               "target_lesson_no": 1,
@@ -369,15 +511,45 @@
               "ipa": "/ˈdɪs.təns/",
               "symbol_or_formula": "s",
               "note": ""
+            },
+            {
+              "en": "Distance travelled",
+              "vi": "Quãng đường",
+              "ipa": "/ˈdɪs.təns ˈtræv.əld/",
+              "symbol_or_formula": "s (m, km)",
+              "note": ""
+            },
+            {
+              "en": "Travel time",
+              "vi": "Thời gian chuyển động",
+              "ipa": "/ˈtræv.əl taɪm/",
+              "symbol_or_formula": "t (s, h)",
+              "note": ""
+            },
+            {
+              "en": "Metres per second",
+              "vi": "Mét trên giây",
+              "ipa": "/ˈmiː.təz pɜː ˈsek.ənd/",
+              "symbol_or_formula": "m/s",
+              "note": "Đơn vị chuẩn SI"
+            },
+            {
+              "en": "Kilometres per hour",
+              "vi": "Kilômét trên giờ",
+              "ipa": "/kɪˈlɒm.ɪ.təz pɜːr aʊər/",
+              "symbol_or_formula": "km/h",
+              "note": "1 m/s = 3,6 km/h"
             }
           ]
         },
         {
           "lesson_no": 9,
           "title_vi": "Đo tốc độ",
-          "title_en": "Measuring Speed",
+          "title_en": "Measuring speed",
           "discipline": "physics",
           "is_practical": true,
+          "summary_vi": "Đo quãng đường giữa hai mốc bằng thước và thời gian tương ứng bằng đồng hồ bấm giây hoặc cổng quang. Tính v = s/t; máy đo tốc độ có thể hỗ trợ theo dõi phương tiện. Giữ quy ước xác định lúc qua mốc và ghi đúng đơn vị.",
+          "summary_en": "Measure the distance between two marks with a ruler and the time with a stopwatch or light gates. Calculate v = s/t. Speed-measuring devices can monitor vehicles. Apply the same timing rule on each trial and record units.",
           "integration_links": [
             {
               "target_lesson_no": 8,
@@ -405,15 +577,45 @@
               "ipa": "/ˈæv.ər.ɪdʒ spiːd/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Ruler",
+              "vi": "Thước đo",
+              "ipa": "/ˈruː.lər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Stopwatch",
+              "vi": "Đồng hồ bấm giây",
+              "ipa": "/ˈstɒp.wɒtʃ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Light gate",
+              "vi": "Cổng quang điện",
+              "ipa": "/laɪt ɡeɪt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Repeated measurement",
+              "vi": "Đo lặp lại",
+              "ipa": "/rɪˈpiː.tɪd ˈmeʒ.ə.mənt/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 10,
           "title_vi": "Đồ thị quãng đường – thời gian",
-          "title_en": "Distance–Time Graphs",
+          "title_en": "Distance–time graphs",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Trục ngang biểu diễn t, trục đứng biểu diễn quãng đường tích lũy s. Điểm biểu diễn cặp (t, s); độ dốc đoạn thẳng là tốc độ trên đoạn. Đoạn ngang nghĩa là vật dừng, và đồ thị quãng đường tích lũy không đi xuống.",
+          "summary_en": "Plot time horizontally and cumulative distance vertically. Each point is a time–distance pair. The slope of a straight segment gives speed, and a horizontal segment represents a stop. Cumulative distance cannot decrease.",
           "integration_links": [
             {
               "target_lesson_no": 9,
@@ -434,15 +636,52 @@
               "ipa": "/ˈjuː.nɪ.fɔːm ˈməʊ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Time axis",
+              "vi": "Trục thời gian",
+              "ipa": "/taɪm ˈæk.sɪs/",
+              "symbol_or_formula": "Ot",
+              "note": ""
+            },
+            {
+              "en": "Distance axis",
+              "vi": "Trục quãng đường",
+              "ipa": "/ˈdɪs.təns ˈæk.sɪs/",
+              "symbol_or_formula": "Os",
+              "note": ""
+            },
+            {
+              "en": "Coordinates",
+              "vi": "Tọa độ điểm",
+              "ipa": "/kəʊˈɔː.dɪ.nəts/",
+              "symbol_or_formula": "(t, s)",
+              "note": ""
+            },
+            {
+              "en": "Horizontal segment",
+              "vi": "Đoạn nằm ngang",
+              "ipa": "/ˌhɒr.ɪˈzɒn.təl ˈseɡ.mənt/",
+              "symbol_or_formula": "v = 0",
+              "note": ""
+            },
+            {
+              "en": "Gradient",
+              "vi": "Độ dốc",
+              "ipa": "/ˈɡreɪ.di.ənt/",
+              "symbol_or_formula": "v = Δs/Δt",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 11,
-          "title_vi": "Ảnh hưởng của tốc độ trong an toàn giao thông",
-          "title_en": "Speed and Road Traffic Safety",
+          "title_vi": "Thảo luận về ảnh hưởng của tốc độ trong an toàn giao thông",
+          "title_en": "Speed and road safety",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Trong thời gian phản ứng, xe vẫn đi thêm một đoạn. Sau khi bắt đầu phanh, xe cần thêm quãng đường để dừng. Tuân thủ giới hạn tốc độ và điều chỉnh tốc độ, khoảng cách theo điều kiện quan sát và mặt đường.",
+          "summary_en": "A vehicle keeps moving during reaction time and needs more distance once braking starts. Follow speed limits and adjust speed and following distance to visibility and road conditions.",
           "integration_links": [
             {
               "target_lesson_no": 32,
@@ -470,6 +709,27 @@
               "ipa": "/spiːd ˈlɪm.ɪt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Reaction distance",
+              "vi": "Quãng đường phản ứng",
+              "ipa": "/riˈæk.ʃən ˈdɪs.təns/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Stopping distance",
+              "vi": "Quãng đường dừng",
+              "ipa": "/ˈstɒp.ɪŋ ˈdɪs.təns/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Safe following distance",
+              "vi": "Khoảng cách an toàn",
+              "ipa": "/seɪf ˈfɒl.əʊ.ɪŋ ˈdɪs.təns/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -485,9 +745,11 @@
         {
           "lesson_no": 12,
           "title_vi": "Sóng âm",
-          "title_en": "Sound Waves and Propagation",
+          "title_en": "Sound waves",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Sóng âm hình thành khi nguồn dao động làm các phần tử môi trường dao động. Âm truyền trong rắn, lỏng và khí nhưng không trong chân không. Tốc độ truyền phụ thuộc môi trường và điều kiện.",
+          "summary_en": "Sound starts when a vibrating source makes particles in the medium vibrate. Sound travels in solids, liquids and gases but not in a vacuum. Its speed depends on the medium and conditions.",
           "integration_links": [
             {
               "target_lesson_no": 5,
@@ -522,15 +784,38 @@
               "ipa": "/hɜːts/",
               "symbol_or_formula": "Hz",
               "note": ""
+            },
+            {
+              "en": "Sound source",
+              "vi": "Nguồn âm",
+              "ipa": "/saʊnd sɔːs/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Medium for sound",
+              "vi": "Môi trường truyền âm",
+              "ipa": "/ˈmiː.di.əm fɔː saʊnd/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Vacuum",
+              "vi": "Chân không",
+              "ipa": "/ˈvæk.juːm/",
+              "symbol_or_formula": "",
+              "note": "Âm thanh không truyền qua chân không"
             }
           ]
         },
         {
           "lesson_no": 13,
           "title_vi": "Độ to và độ cao của âm",
-          "title_en": "Loudness and Pitch of Sound",
+          "title_en": "Loudness and pitch",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Tần số f = N/t, đơn vị Hz; tần số lớn cho âm cao hơn. Biên độ lớn thường làm âm to hơn khi điều kiện nghe tương đương. Tai người thường nghe khoảng 20 Hz đến 20 kHz, giới hạn tùy người.",
+          "summary_en": "Frequency f = N/t is measured in hertz. Greater frequency gives higher pitch. Greater amplitude usually gives greater loudness under comparable conditions. Typical human hearing spans about 20 Hz to 20 kHz, with individual variation.",
           "integration_links": [
             {
               "target_lesson_no": 32,
@@ -558,15 +843,38 @@
               "ipa": "/ˈʌl.trə.saʊnd/",
               "symbol_or_formula": "> 20,000 Hz",
               "note": ""
+            },
+            {
+              "en": "Frequency",
+              "vi": "Tần số",
+              "ipa": "/ˈfriː.kwən.si/",
+              "symbol_or_formula": "f",
+              "note": ""
+            },
+            {
+              "en": "Hertz",
+              "vi": "Héc",
+              "ipa": "/hɜːts/",
+              "symbol_or_formula": "Hz",
+              "note": ""
+            },
+            {
+              "en": "Loudness",
+              "vi": "Độ to",
+              "ipa": "[ˈlaʊd.nəs]",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 14,
           "title_vi": "Phản xạ âm, chống ô nhiễm tiếng ồn",
-          "title_en": "Sound Reflection and Noise Control",
+          "title_en": "Sound reflection and noise control",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Mặt cứng, nhẵn thường phản xạ âm tốt; vật liệu mềm, xốp thường hấp thụ âm tốt hơn. Tiếng vang là âm phản xạ tách được khỏi âm trực tiếp. Giải pháp chống ồn có thể tác động tại nguồn, trên đường truyền hoặc ở người nghe.",
+          "summary_en": "Hard, smooth surfaces generally reflect sound well. Soft, porous materials tend to absorb it. An echo is distinct from the original sound. Noise control can act at the source, on the path or at the listener.",
           "integration_links": [
             {
               "target_lesson_no": 12,
@@ -594,6 +902,27 @@
               "ipa": "/nɔɪz pəˈluː.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Sound reflection",
+              "vi": "Phản xạ âm",
+              "ipa": "/saʊnd rɪˈflek.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Noise source",
+              "vi": "Nguồn ồn",
+              "ipa": "/nɔɪz sɔːs/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Sound barrier",
+              "vi": "Vách chắn âm",
+              "ipa": "/saʊnd ˈbær.i.ər/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -609,9 +938,11 @@
         {
           "lesson_no": 15,
           "title_vi": "Năng lượng ánh sáng. Tia sáng, vùng tối",
-          "title_en": "Light Energy, Light Rays and Shadows",
+          "title_en": "Light energy, rays and shadows",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Ánh sáng truyền năng lượng. Tia sáng là đường có hướng, dùng để biểu diễn đường truyền trong môi trường trong suốt đồng tính. Chùm tia có thể song song, hội tụ hoặc phân kì. Nguồn sáng rộng tạo vùng tối và vùng nửa tối.",
+          "summary_en": "Light transfers energy. Rays are directed lines modelling light travel in a transparent uniform medium. Beams may be parallel, converging or diverging. Extended sources produce an umbra and a penumbra.",
           "integration_links": [
             {
               "target_lesson_no": 22,
@@ -639,15 +970,31 @@
               "ipa": "/pɪˈnʌm.brə/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Light energy",
+              "vi": "Năng lượng ánh sáng",
+              "ipa": "/laɪt ˈen.ə.dʒi/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Beam of light",
+              "vi": "Chùm sáng",
+              "ipa": "/biːm əv laɪt/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 16,
           "title_vi": "Sự phản xạ ánh sáng",
-          "title_en": "Reflection of Light",
+          "title_en": "Reflection of light",
           "discipline": "physics",
-          "is_practical": true,
+          "is_practical": false,
+          "summary_vi": "Tia tới và tia phản xạ nằm cùng mặt phẳng với pháp tuyến tại điểm tới. Góc đo từ pháp tuyến, i = r. Phản xạ gương cho hướng phản xạ rõ; mặt gồ ghề tạo phản xạ khuếch tán vì các pháp tuyến địa phương khác nhau.",
+          "summary_en": "The incident ray, reflected ray and normal lie in one plane. Measure angles from the normal: i = r. Smooth surfaces give regular reflection. Rough surfaces scatter light because their local normals differ.",
           "integration_links": [
             {
               "target_lesson_no": 15,
@@ -675,15 +1022,38 @@
               "ipa": "/ˈæŋ.ɡəl əv rɪˈflek.ʃən/",
               "symbol_or_formula": "i' = i",
               "note": ""
+            },
+            {
+              "en": "Incident ray",
+              "vi": "Tia tới",
+              "ipa": "[ˈɪn.sɪ.dənt reɪ]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Reflected ray",
+              "vi": "Tia phản xạ",
+              "ipa": "[rɪˈflɛk.tɪd reɪ]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Normal",
+              "vi": "Pháp tuyến",
+              "ipa": "[ˈnɔːr.məl]",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 17,
           "title_vi": "Ảnh của vật qua gương phẳng",
-          "title_en": "Images Formed by a Plane Mirror",
+          "title_en": "Images in plane mirrors",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Ảnh qua gương phẳng là ảnh ảo, bằng vật, cách gương bằng khoảng cách từ vật tới gương. Dựng từng điểm ảnh bằng đối xứng hoặc theo đường kéo dài ngược của hai tia phản xạ.",
+          "summary_en": "A plane mirror gives a virtual image of the same size and equally far behind the mirror as the object is in front. Construct image points using symmetry or backward extensions of reflected rays.",
           "integration_links": [
             {
               "target_lesson_no": 16,
@@ -711,6 +1081,27 @@
               "ipa": "/ˈnɔː.məl laɪn/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Image distance",
+              "vi": "Khoảng cách ảnh",
+              "ipa": "[ˈɪm.ɪʤ ˈdɪs.təns]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Image size",
+              "vi": "Kích thước ảnh",
+              "ipa": "/ˈɪm.ɪdʒ saɪz/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Backward extension",
+              "vi": "Đường kéo dài",
+              "ipa": "/ˈbæk.wəd ɪkˈsten.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -726,9 +1117,11 @@
         {
           "lesson_no": 18,
           "title_vi": "Nam châm",
-          "title_en": "Magnets and Magnetic Poles",
+          "title_en": "Magnets",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Nam châm hút sắt và một số vật liệu, như nhiều loại thép. Cùng cực đẩy, khác cực hút. Nam châm treo tự do thường định hướng gần Bắc–Nam khi ảnh hưởng nhiễu nhỏ. Mỗi mảnh của một thanh nam châm bị chia vẫn có hai cực.",
+          "summary_en": "Magnets attract iron and some other materials, including many steels. Like poles repel and unlike poles attract. A freely suspended magnet tends to align roughly north–south away from strong interference. Each part of a split bar has both poles.",
           "integration_links": [
             {
               "target_lesson_no": 4,
@@ -756,15 +1149,38 @@
               "ipa": "/ˈaɪ.ən/",
               "symbol_or_formula": "Fe",
               "note": "13 ngoại lệ: đơn chất gọi 'sắt'"
+            },
+            {
+              "en": "North pole",
+              "vi": "Cực Bắc",
+              "ipa": "/nɔːθ pəʊl/",
+              "symbol_or_formula": "N",
+              "note": ""
+            },
+            {
+              "en": "Attraction",
+              "vi": "Hút nhau",
+              "ipa": "/əˈtræk.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Repulsion",
+              "vi": "Đẩy nhau",
+              "ipa": "/rɪˈpʌl.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 19,
           "title_vi": "Từ trường",
-          "title_en": "Magnetic Fields and Compass",
+          "title_en": "Magnetic fields",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Từ trường tồn tại quanh nam châm và quanh dây có dòng điện. Dùng kim nam châm thử để nhận biết hướng; mạt sắt cho hình dạng từ phổ. Bên ngoài nam châm thẳng, đường sức có chiều từ N đến S; vùng đường sức dày thường biểu diễn từ trường mạnh hơn.",
+          "summary_en": "Magnetic fields exist around magnets and current-carrying wires. A compass indicates direction; iron filings show the field pattern. Outside a bar magnet the lines run N to S. Closer lines commonly represent a stronger field.",
           "integration_links": [
             {
               "target_lesson_no": 18,
@@ -792,15 +1208,45 @@
               "ipa": "/ˈkʌm.pəs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Compass needle",
+              "vi": "Kim la bàn",
+              "ipa": "/ˈkʌm.pəs ˈniː.dəl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Magnetic field line",
+              "vi": "Đường sức từ",
+              "ipa": "[mægˈnɛ.tɪk fiːld laɪn]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Magnetic field pattern",
+              "vi": "Từ phổ",
+              "ipa": "/mæɡˈnet.ɪk fiːld ˈpæt.ən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Earth’s magnetic field",
+              "vi": "Từ trường Trái Đất",
+              "ipa": "/ɜːθs mæɡˈnet.ɪk fiːld/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 20,
           "title_vi": "Chế tạo nam châm điện đơn giản",
-          "title_en": "Building a Simple Electromagnet",
+          "title_en": "Making a simple electromagnet",
           "discipline": "physics",
           "is_practical": true,
+          "summary_vi": "Nam châm điện đơn giản gồm cuộn dây có dòng điện và thường có lõi sắt. Đổi chiều dòng điện có thể đổi cực. Thay số vòng, dòng điện hoặc lõi có thể làm thay đổi tác dụng từ. Dùng nguồn thấp áp và đóng mạch ngắn theo hướng dẫn của giáo viên.",
+          "summary_en": "A simple electromagnet uses a current-carrying coil, often with an iron core. Reversing current can reverse the poles. Turns, current and core affect its strength. Use teacher-approved low voltage and brief trials.",
           "integration_links": [
             {
               "target_lesson_no": 19,
@@ -828,6 +1274,34 @@
               "ipa": "/ˈkɒp.ər waɪər/",
               "symbol_or_formula": "Cu",
               "note": "13 ngoại lệ: đơn chất gọi 'đồng'"
+            },
+            {
+              "en": "Coil",
+              "vi": "Cuộn dây",
+              "ipa": "[kɔːɪl]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Iron core",
+              "vi": "Lõi sắt",
+              "ipa": "/ˈaɪ.ən kɔːr/",
+              "symbol_or_formula": "Fe",
+              "note": "Sắt (Iron) thuộc nhóm 13 nguyên tố ngoại lệ"
+            },
+            {
+              "en": "Closed circuit",
+              "vi": "Mạch kín",
+              "ipa": "/kləʊzd ˈsɜː.kɪt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Control variable",
+              "vi": "Biến kiểm soát",
+              "ipa": "/kənˈtrəʊl ˈveə.ri.ə.bəl/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -843,9 +1317,11 @@
         {
           "lesson_no": 21,
           "title_vi": "Khái quát về trao đổi chất và chuyển hóa năng lượng",
-          "title_en": "Overview of Metabolism",
+          "title_en": "Matter exchange and energy transformation",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh vật trao đổi với môi trường, biến đổi các chất và sử dụng sản phẩm cho sinh trưởng, phát triển và hoạt động sống. Quang hợp chuyển năng lượng ánh sáng thành năng lượng hóa học; hô hấp chuyển một phần năng lượng hóa học thành dạng tế bào sử dụng.",
+          "summary_en": "Organisms exchange materials with their surroundings, transform them and use the products for growth and other life processes. Photosynthesis stores light energy chemically. Respiration transfers some chemical energy into usable forms.",
           "integration_links": [
             {
               "target_lesson_no": 5,
@@ -873,15 +1349,52 @@
               "ipa": "/kəˈtæb.ə.lɪ.zəm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Matter exchange",
+              "vi": "Trao đổi chất",
+              "ipa": "/ˈmæt.ər ɪksˈtʃeɪndʒ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Energy transformation",
+              "vi": "Chuyển hóa năng lượng",
+              "ipa": "/ˈen.ə.dʒi ˌtræns.fəˈmeɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Input material",
+              "vi": "Chất đầu vào",
+              "ipa": "/ˈɪn.pʊt məˈtɪə.ri.əl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Waste product",
+              "vi": "Sản phẩm thải",
+              "ipa": "/weɪst ˈprɒd.ʌkt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Matter balance",
+              "vi": "Cân bằng vật chất",
+              "ipa": "/ˈmæt.ər ˈbæl.əns/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 22,
           "title_vi": "Quang hợp ở thực vật",
-          "title_en": "Photosynthesis in Plants",
+          "title_en": "Photosynthesis in plants",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sơ đồ chữ: carbon dioxide + nước tạo chất hữu cơ và oxygen khi có ánh sáng và diệp lục. Lá thu nhận ánh sáng, khí khổng tham gia trao đổi khí, mạch gỗ đưa nước đến lá. Đường có thể chuyển thành tinh bột hoặc được vận chuyển.",
+          "summary_en": "In the presence of light and chlorophyll, carbon dioxide and water yield organic material and oxygen. Leaves intercept light, stomata allow exchange and xylem supplies water. Sugar may be stored as starch or transported.",
           "integration_links": [
             {
               "target_lesson_no": 15,
@@ -909,15 +1422,31 @@
               "ipa": "/ˈɡluː.kəʊs/",
               "symbol_or_formula": "C₆H₁₂O₆",
               "note": ""
+            },
+            {
+              "en": "Carbon dioxide",
+              "vi": "Carbon dioxide",
+              "ipa": "/ˌkɑː.bən daɪˈɒk.saɪd/",
+              "symbol_or_formula": "CO₂",
+              "note": ""
+            },
+            {
+              "en": "Oxygen",
+              "vi": "Oxygen",
+              "ipa": "/ˈɒk.sɪ.dʒən/",
+              "symbol_or_formula": "O₂",
+              "note": "Chuẩn IUPAC, không viết 'oxi'"
             }
           ]
         },
         {
           "lesson_no": 23,
           "title_vi": "Một số yếu tố ảnh hưởng đến quang hợp",
-          "title_en": "Factors Affecting Photosynthesis",
+          "title_en": "Factors affecting photosynthesis",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Ánh sáng, CO₂, nước và nhiệt độ ảnh hưởng quang hợp. Thiếu nước có thể làm giảm mở khí khổng. Tăng một yếu tố chỉ thúc đẩy tốc độ khi yếu tố đó đang hạn chế quá trình và các điều kiện khác phù hợp.",
+          "summary_en": "Light, CO₂, water and temperature affect photosynthesis. Water shortage can reduce stomatal opening. Increasing one factor raises the rate only when that factor is limiting and other conditions are suitable.",
           "integration_links": [
             {
               "target_lesson_no": 22,
@@ -945,15 +1474,45 @@
               "ipa": "/laɪt ɪnˈten.sə.ti/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Carbon dioxide concentration",
+              "vi": "Nồng độ carbon dioxide",
+              "ipa": "/ˌkɑː.bən daɪˈɒk.saɪd ˌkɒn.sənˈtreɪ.ʃən/",
+              "symbol_or_formula": "CO₂",
+              "note": ""
+            },
+            {
+              "en": "Temperature",
+              "vi": "Nhiệt độ",
+              "ipa": "/ˈtem.prə.tʃər/",
+              "symbol_or_formula": "T / t",
+              "note": ""
+            },
+            {
+              "en": "Water",
+              "vi": "Nước",
+              "ipa": "/ˈwɔː.tər/",
+              "symbol_or_formula": "H₂O",
+              "note": ""
+            },
+            {
+              "en": "Limiting factor",
+              "vi": "Yếu tố giới hạn",
+              "ipa": "/ˈlɪm.ɪ.tɪŋ ˈfæk.tər/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 24,
-          "title_vi": "Thực hành: Chứng minh quang hợp ở cây xanh",
-          "title_en": "Practical: Demonstrating Photosynthesis",
+          "title_vi": "Thực hành chứng minh quang hợp ở thực vật",
+          "title_en": "Investigating photosynthesis",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "So sánh phần lá chiếu sáng và che sáng sau khi giảm tinh bột ban đầu. Màu xanh đen của phép thử iodine cho thấy tinh bột. Có thể quan sát oxygen tạo ra ở cây thủy sinh dưới ánh sáng trong bố trí phù hợp. Giáo viên phụ trách thuốc thử và gia nhiệt.",
+          "summary_en": "Compare lit and covered leaf areas after reducing initial starch. A blue-black iodine result indicates starch. An appropriate aquatic-plant setup can demonstrate oxygen production in light. Teachers handle reagents and heating.",
           "integration_links": [
             {
               "target_lesson_no": 22,
@@ -974,15 +1533,45 @@
               "ipa": "/ˈaɪ.ə.diːn səˈluː.ʃən/",
               "symbol_or_formula": "I₂",
               "note": ""
+            },
+            {
+              "en": "Control",
+              "vi": "Đối chứng",
+              "ipa": "/kənˈtrəʊl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Starch",
+              "vi": "Tinh bột",
+              "ipa": "/stɑːtʃ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Shaded region",
+              "vi": "Vùng che sáng",
+              "ipa": "/ˈʃeɪ.dɪd ˈriː.dʒən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Indirect evidence",
+              "vi": "Bằng chứng gián tiếp",
+              "ipa": "/ˌɪn.daɪˈrekt ˈev.ɪ.dəns/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 25,
           "title_vi": "Hô hấp tế bào",
-          "title_en": "Cellular Respiration",
+          "title_en": "Cellular respiration",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Trong hô hấp hiếu khí, glucose và oxygen tạo carbon dioxide, nước và giải phóng năng lượng. Cây hô hấp cả khi sáng và tối. Hô hấp tế bào khác trao đổi khí, dù oxygen và carbon dioxide có thể được vận chuyển giữa tế bào và môi trường.",
+          "summary_en": "In aerobic respiration glucose and oxygen yield carbon dioxide and water and release energy. Plants respire in light and dark. Cellular respiration differs from gas exchange, which can supply oxygen and remove carbon dioxide.",
           "integration_links": [
             {
               "target_lesson_no": 22,
@@ -1010,15 +1599,45 @@
               "ipa": "/əˈden.ə.siːn traɪˈfɒs.feɪt/",
               "symbol_or_formula": "ATP",
               "note": ""
+            },
+            {
+              "en": "Glucose",
+              "vi": "Glucose",
+              "ipa": "/ˈɡluː.kəʊs/",
+              "symbol_or_formula": "C₆H₁₂O₆",
+              "note": ""
+            },
+            {
+              "en": "Oxygen",
+              "vi": "Oxygen",
+              "ipa": "/ˈɒk.sɪ.dʒən/",
+              "symbol_or_formula": "O₂",
+              "note": "Chuẩn IUPAC, không viết 'oxi'"
+            },
+            {
+              "en": "Carbon dioxide",
+              "vi": "Carbon dioxide",
+              "ipa": "/ˌkɑː.bən daɪˈɒk.saɪd/",
+              "symbol_or_formula": "CO₂",
+              "note": ""
+            },
+            {
+              "en": "Usable energy",
+              "vi": "Năng lượng sử dụng được",
+              "ipa": "/ˈjuː.zə.bəl ˈen.ə.dʒi/",
+              "symbol_or_formula": "ATP",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 26,
           "title_vi": "Một số yếu tố ảnh hưởng đến hô hấp tế bào",
-          "title_en": "Factors Affecting Cellular Respiration",
+          "title_en": "Factors affecting cellular respiration",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nhiệt độ, nước, oxygen và CO₂ có thể ảnh hưởng hô hấp tùy sinh vật. Hạt ẩm đang nảy mầm thường hô hấp mạnh hơn hạt khô. Bảo quản mát, khô hoặc điều chỉnh thành phần khí được lựa chọn theo sản phẩm và điều kiện.",
+          "summary_en": "Temperature, water, oxygen and CO₂ can affect respiration depending on the organism. Moist germinating seeds generally respire more actively than dry seeds. Cool storage, dry storage or controlled atmospheres suit different products.",
           "integration_links": [
             {
               "target_lesson_no": 25,
@@ -1039,15 +1658,52 @@
               "ipa": "/ˈmɔɪs.tʃər ˈkɒn.tent/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Temperature",
+              "vi": "Nhiệt độ",
+              "ipa": "/ˈtem.prə.tʃər/",
+              "symbol_or_formula": "T / t",
+              "note": ""
+            },
+            {
+              "en": "Water content",
+              "vi": "Hàm lượng nước",
+              "ipa": "/ˈwɔː.tər ˈkɒn.tent/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Oxygen",
+              "vi": "Oxygen",
+              "ipa": "/ˈɒk.sɪ.dʒən/",
+              "symbol_or_formula": "O₂",
+              "note": "Chuẩn IUPAC, không viết 'oxi'"
+            },
+            {
+              "en": "Cold storage",
+              "vi": "Bảo quản lạnh",
+              "ipa": "/kəʊld ˈstɔː.rɪdʒ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Dry storage",
+              "vi": "Bảo quản khô",
+              "ipa": "/draɪ ˈstɔː.rɪdʒ/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 27,
-          "title_vi": "Thực hành: Hô hấp ở thực vật",
-          "title_en": "Practical: Plant Respiration Experiment",
+          "title_vi": "Thực hành hô hấp ở thực vật",
+          "title_en": "Investigating respiration in plants",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Hạt nảy mầm hô hấp, tiêu thụ oxygen, tạo CO₂ và tỏa nhiệt. So các bình tương đương, cùng thời điểm và điều kiện. Kết luận dựa trên độ thay đổi so với đối chứng, không chỉ dựa trên giá trị cuối.",
+          "summary_en": "Germinating seeds respire, using oxygen, producing CO₂ and releasing heat. Compare equivalent containers at the same times and under the same conditions. Compare changes with the control rather than only final readings.",
           "integration_links": [
             {
               "target_lesson_no": 25,
@@ -1068,15 +1724,45 @@
               "ipa": "/ˈkæl.si.əm haɪˈdrɒk.saɪd/",
               "symbol_or_formula": "Ca(OH)₂",
               "note": "Chuẩn IUPAC Calcium hydroxide"
+            },
+            {
+              "en": "Carbon dioxide gas",
+              "vi": "Khí carbon dioxide",
+              "ipa": "/ˌkɑː.bən daɪˈɒk.saɪd ɡæs/",
+              "symbol_or_formula": "CO₂",
+              "note": "Hợp chất dùng tên IUPAC tiếng Anh"
+            },
+            {
+              "en": "Heat release",
+              "vi": "Tỏa nhiệt",
+              "ipa": "/hiːt rɪˈliːs/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Control sample",
+              "vi": "Mẫu đối chứng",
+              "ipa": "/kənˈtrəʊl ˈsɑːm.pəl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Time-series data",
+              "vi": "Dữ liệu theo thời gian",
+              "ipa": "/ˈtaɪmˌsɪə.riːz ˈdeɪ.tə/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 28,
           "title_vi": "Trao đổi khí ở sinh vật",
-          "title_en": "Gas Exchange in Organisms",
+          "title_en": "Gas exchange in organisms",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Khí trao đổi qua khuếch tán. Lá trao đổi khí chủ yếu qua khí khổng; ở động vật có thể qua bề mặt cơ thể, hệ ống khí, mang hoặc phổi. Trao đổi khí ở lá có chiều ròng khác nhau tùy ánh sáng và cường độ quang hợp so với hô hấp.",
+          "summary_en": "Gases exchange by diffusion. Leaves exchange mainly through stomata. Animals may use the body surface, tracheal tubes, gills or lungs. Net exchange in leaves depends on light and the balance between photosynthesis and respiration.",
           "integration_links": [
             {
               "target_lesson_no": 25,
@@ -1104,15 +1790,38 @@
               "ipa": "/trəˈkiː.ə/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Stoma",
+              "vi": "Khí khổng",
+              "ipa": "/ˈstəʊ.mə/",
+              "symbol_or_formula": "",
+              "note": "Số nhiều: stomata"
+            },
+            {
+              "en": "Gills",
+              "vi": "Mang",
+              "ipa": "/ɡɪlz/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Lungs",
+              "vi": "Phổi",
+              "ipa": "[lʌŋz]",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 29,
           "title_vi": "Vai trò của nước và chất dinh dưỡng đối với sinh vật",
-          "title_en": "Roles of Water and Nutrients",
+          "title_en": "Water and nutrients in organisms",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nước là thành phần tế bào, dung môi và môi trường của nhiều quá trình sống, giúp vận chuyển và điều hòa nhiệt. Carbohydrate, lipid, protein, vitamin và khoáng có vai trò khác nhau; thực vật nhận nguồn khoáng cần thiết từ môi trường.",
+          "summary_en": "Water is a cell component, a solvent and a medium for many life processes, and supports transport and temperature regulation. Carbohydrates, lipids, proteins, vitamins and minerals have different roles. Plants obtain mineral nutrients from their surroundings.",
           "integration_links": [
             {
               "target_lesson_no": 6,
@@ -1140,15 +1849,52 @@
               "ipa": "/ˈsɒl.juːt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Water",
+              "vi": "Nước",
+              "ipa": "/ˈwɔː.tər/",
+              "symbol_or_formula": "H₂O",
+              "note": ""
+            },
+            {
+              "en": "Carbohydrate",
+              "vi": "Carbohydrate",
+              "ipa": "/ˌkɑː.bəʊˈhaɪ.dreɪt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Protein",
+              "vi": "Protein",
+              "ipa": "/ˈprəʊ.tiːn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Lipid",
+              "vi": "Lipid",
+              "ipa": "/ˈlɪp.ɪd/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Minerals",
+              "vi": "Chất khoáng",
+              "ipa": "/ˈmɪn.ər.əlz/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 30,
           "title_vi": "Trao đổi nước và chất dinh dưỡng ở thực vật",
-          "title_en": "Water and Nutrient Transport in Plants",
+          "title_en": "Water and nutrient transport in plants",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Rễ hấp thu nước và ion khoáng; lông hút tăng bề mặt. Mạch gỗ chủ yếu dẫn nước và khoáng lên thân, lá. Mạch rây chuyển đường từ nguồn đến nơi sử dụng hoặc dự trữ. Thoát hơi nước qua lá góp phần kéo dòng nước.",
+          "summary_en": "Roots take up water and mineral ions, and root hairs increase surface area. Xylem carries water and minerals mainly upwards. Phloem carries sugars from a source to areas of use or storage. Transpiration helps draw water through the xylem.",
           "integration_links": [
             {
               "target_lesson_no": 29,
@@ -1176,15 +1922,31 @@
               "ipa": "/ˌtræn.spɪˈreɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Root hair",
+              "vi": "Lông hút",
+              "ipa": "[ruːt hɛr]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Mineral ion",
+              "vi": "Ion khoáng",
+              "ipa": "/ˈmɪn.ər.əl ˈaɪ.ən/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 31,
           "title_vi": "Trao đổi nước và chất dinh dưỡng ở động vật",
-          "title_en": "Transport and Digestion in Animals",
+          "title_en": "Water and nutrient exchange in animals",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Động vật lấy nước từ thức ăn, nước uống và có thể từ chuyển hóa. Tiêu hóa làm thức ăn dễ hấp thu; ruột hấp thu và hệ vận chuyển phân phối chất. Nước có thể mất qua nước tiểu, mồ hôi, hơi thở và phân tùy loài.",
+          "summary_en": "Animals obtain water from food, drink and sometimes metabolism. Digestion produces absorbable materials. The gut absorbs them and transport systems distribute them. Water can be lost through urine, sweat, breath and faeces, depending on the species.",
           "integration_links": [
             {
               "target_lesson_no": 28,
@@ -1205,6 +1967,97 @@
               "ipa": "/kəˈpɪl.ər.i/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Digestion",
+              "vi": "Tiêu hóa",
+              "ipa": "[daɪˈdʒɛs.tʃən]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Absorption",
+              "vi": "Hấp thu",
+              "ipa": "[əbˈzɔːrp.ʃən]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Transport",
+              "vi": "Vận chuyển",
+              "ipa": "/ˈtræn.spɔːt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Excretion",
+              "vi": "Bài tiết",
+              "ipa": "/ɪkˈskriː.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Water balance",
+              "vi": "Cân bằng nước",
+              "ipa": "/ˈwɔː.tər ˈbæl.əns/",
+              "symbol_or_formula": "",
+              "note": ""
+            }
+          ]
+        },
+        {
+          "lesson_no": 32,
+          "title_vi": "Thực hành chứng minh thân vận chuyển nước và lá thoát hơi nước",
+          "title_en": "Investigating transport and transpiration",
+          "discipline": "biology",
+          "is_practical": true,
+          "summary_vi": "Nước màu giúp theo dấu đường dẫn nước trong thân; quan sát lát cắt thích hợp dưới hướng dẫn của giáo viên. Hơi nước từ lá có thể ngưng tụ trong túi bọc lá. Dùng túi đối chứng khô và giữ cùng điều kiện.",
+          "summary_en": "Coloured water traces transport in a stem. Examine suitable sections under teacher guidance. Water vapour from leaves may condense inside a bag. Use a dry comparison bag under similar conditions.",
+          "integration_links": [
+            {
+              "target_lesson_no": 30,
+              "note_vi": "Thí nghiệm chứng minh vai trò mạch gỗ (Xylem) và thoát hơi nước qua lá."
+            },
+            {
+              "target_lesson_no": 1,
+              "note_vi": "Thiết kế mẫu đối chứng (Control bag) theo phương pháp tìm hiểu tự nhiên."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Tracer",
+              "vi": "Chất đánh dấu",
+              "ipa": "/ˈtreɪ.sər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Xylem",
+              "vi": "Mạch gỗ",
+              "ipa": "/ˈzaɪ.ləm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Transpiration",
+              "vi": "Thoát hơi nước",
+              "ipa": "/ˌtræn.spɪˈreɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Condensation",
+              "vi": "Ngưng tụ",
+              "ipa": "/ˌkɒn.denˈseɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Control bag",
+              "vi": "Túi đối chứng",
+              "ipa": "/kənˈtrəʊl bæɡ/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -1214,19 +2067,25 @@
       "chapter_no": 9,
       "code": "CHUONG_IX",
       "title_vi": "Chương IX. Cảm ứng ở sinh vật",
-      "title_en": "Chapter IX. Irritability and Behavior in Organisms",
+      "title_en": "Chapter IX. Sensitivity, Tropisms and Behaviour",
       "discipline": "biology",
       "lessons": [
         {
-          "lesson_no": 32,
-          "title_vi": "Cảm ứng ở sinh vật",
-          "title_en": "Irritability and Tropisms",
+          "lesson_no": 33,
+          "title_vi": "Cảm ứng ở sinh vật và tập tính ở động vật",
+          "title_en": "Responses and animal behaviour",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Kích thích có thể đến từ môi trường hoặc bên trong cơ thể. Cảm ứng ở thực vật gồm đáp ứng sinh trưởng theo hướng ánh sáng, trọng lực, tiếp xúc và các đáp ứng khác như lá trinh nữ khép. Tập tính ở động vật có thành phần bẩm sinh và học được.",
+          "summary_en": "Stimuli may be internal or external. Plant responses include growth towards or away from light, gravity or contact, as well as responses such as folding in sensitive plants. Animal behaviour has innate and learned components.",
           "integration_links": [
             {
               "target_lesson_no": 15,
-              "note_vi": "Cây non hướng về nguồn sáng nhờ tính hướng sáng."
+              "note_vi": "Cây non hướng về nguồn sáng nhờ tính hướng sáng (Phototropism)."
+            },
+            {
+              "target_lesson_no": 34,
+              "note_vi": "Cơ sở khoa học để vận dụng cảm ứng và tập tính vào sản xuất và đời sống."
             }
           ],
           "glossary_seed": [
@@ -1250,22 +2109,7 @@
               "ipa": "/ˌfəʊ.təʊˈtrəʊ.pɪ.zəm/",
               "symbol_or_formula": "",
               "note": ""
-            }
-          ]
-        },
-        {
-          "lesson_no": 33,
-          "title_vi": "Tập tính ở động vật",
-          "title_en": "Animal Behavior: Innate and Learned",
-          "discipline": "biology",
-          "is_practical": false,
-          "integration_links": [
-            {
-              "target_lesson_no": 32,
-              "note_vi": "Tập tính hình thành trên nền tảng hệ thần kinh cảm ứng."
-            }
-          ],
-          "glossary_seed": [
+            },
             {
               "en": "Innate behavior",
               "vi": "Tập tính bẩm sinh",
@@ -1286,19 +2130,35 @@
               "ipa": "/kənˈdɪʃ.ənd ˈriː.fleks/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Sensitivity and response",
+              "vi": "Cảm ứng",
+              "ipa": "/ˌsen.səˈtɪv.ə.ti ənd rɪˈspɒns/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Tropism",
+              "vi": "Hướng động",
+              "ipa": "/ˈtrəʊ.pɪ.zəm/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 34,
           "title_vi": "Vận dụng hiện tượng cảm ứng ở sinh vật vào thực tiễn",
-          "title_en": "Applied Tropisms and Behavior",
+          "title_en": "Applying biological responses",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Có thể điều chỉnh ánh sáng để cây phát triển theo hướng mong muốn; làm giàn cho cây có tua cuốn; bố trí điều kiện tưới để rễ phát triển phù hợp. Trong chăn nuôi, tín hiệu nhất quán có thể hỗ trợ hình thành tập tính học được.",
+          "summary_en": "Light can guide plant growth, supports can guide climbers, and watering patterns can affect roots. In animal care, consistent signals may support learned behaviour.",
           "integration_links": [
             {
               "target_lesson_no": 33,
-              "note_vi": "Huấn luyện vật nuôi và giàn leo trồng trọt."
+              "note_vi": "Ứng dụng tính hướng sáng, hướng tiếp xúc và tập tính học được ở động vật."
             }
           ],
           "glossary_seed": [
@@ -1315,19 +2175,56 @@
               "ipa": "/haɪˈdrɒt.rə.pɪ.zəm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Phototropism",
+              "vi": "Hướng sáng",
+              "ipa": "/ˌfəʊ.təʊˈtrəʊ.pɪ.zəm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Thigmotropism",
+              "vi": "Hướng tiếp xúc",
+              "ipa": "/ˌθɪɡ.məˈtrəʊ.pɪ.zəm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Gravitropism",
+              "vi": "Hướng trọng lực",
+              "ipa": "/ˌɡræv.ɪˈtrəʊ.pɪ.zəm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Training cue",
+              "vi": "Tín hiệu huấn luyện",
+              "ipa": "/ˈtreɪ.nɪŋ kjuː/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Light trap",
+              "vi": "Bẫy ánh sáng",
+              "ipa": "/laɪt træp/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 35,
-          "title_vi": "Thực hành: Cảm ứng ở sinh vật",
-          "title_en": "Practical: Plant Tropism Experiment",
+          "title_vi": "Thực hành cảm ứng ở sinh vật",
+          "title_en": "Investigating responses in organisms",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Đặt câu hỏi, thay một kích thích và giữ các yếu tố còn lại tương đương. Ghi cả hướng và mức độ đáp ứng. Có thể quan sát thân hướng sáng, rễ hướng trọng lực hoặc tua cuốn đáp ứng tiếp xúc.",
+          "summary_en": "Ask a question, change one stimulus and hold other factors comparable. Record the direction and size of the response. Investigate light, gravity or contact responses.",
           "integration_links": [
             {
-              "target_lesson_no": 32,
-              "note_vi": "Quan sát tính hướng sáng của cây mầm."
+              "target_lesson_no": 33,
+              "note_vi": "Quan sát tính hướng sáng và cảm ứng của cây trồng trong thực hành."
             }
           ],
           "glossary_seed": [
@@ -1344,6 +2241,41 @@
               "ipa": "/kənˈtrəʊl ɡruːp/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Independent variable",
+              "vi": "Biến độc lập",
+              "ipa": "/ˌɪn.dɪˈpen.dənt ˈveə.ri.ə.bəl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Dependent variable",
+              "vi": "Biến phụ thuộc",
+              "ipa": "/dɪˈpen.dənt ˈveə.ri.ə.bəl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Control variable",
+              "vi": "Biến kiểm soát",
+              "ipa": "/kənˈtrəʊl ˈveə.ri.ə.bəl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Observation schedule",
+              "vi": "Trình tự quan sát",
+              "ipa": "/ˌɒb.zəˈveɪ.ʃən ˈʃed.juːl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Evidence-based conclusion",
+              "vi": "Kết luận dựa trên bằng chứng",
+              "ipa": "/ˈev.ɪ.dəns.beɪst kənˈkluː.ʒən/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         }
@@ -1353,15 +2285,17 @@
       "chapter_no": 10,
       "code": "CHUONG_X",
       "title_vi": "Chương X. Sinh trưởng và phát triển ở sinh vật",
-      "title_en": "Chapter X. Growth and Development",
+      "title_en": "Chapter X. Growth and Development in Organisms",
       "discipline": "biology",
       "lessons": [
         {
           "lesson_no": 36,
           "title_vi": "Khái quát về sinh trưởng và phát triển ở sinh vật",
-          "title_en": "Growth and Development Overview",
+          "title_en": "Growth and development",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh trưởng là tăng kích thước và khối lượng; phát triển gồm thay đổi qua các giai đoạn và biệt hóa. Ở thực vật, mô phân sinh ở đỉnh góp phần làm cây dài ra; ở một số cây, mô phân sinh bên làm thân to ra. Động vật có thể phát triển qua biến thái hoặc không qua biến thái.",
+          "summary_en": "Growth increases size and mass. Development includes changes through stages and differentiation. Apical meristems extend plants, while lateral meristems in some plants increase thickness. Animals may develop with or without metamorphosis.",
           "integration_links": [
             {
               "target_lesson_no": 21,
@@ -1389,15 +2323,31 @@
               "ipa": "/ˈmer.ɪ.stem/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Life cycle",
+              "vi": "Vòng đời",
+              "ipa": "/laɪf ˈsaɪ.kəl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Metamorphosis",
+              "vi": "Biến thái",
+              "ipa": "/ˌmet.əˈmɔː.fə.sɪs/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 37,
           "title_vi": "Ứng dụng sinh trưởng và phát triển ở sinh vật vào thực tiễn",
-          "title_en": "Applications in Agriculture",
+          "title_en": "Applying growth and development",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh trưởng và phát triển chịu ảnh hưởng của đặc điểm di truyền, dinh dưỡng, nhiệt độ, ánh sáng, nước và tín hiệu điều hòa tùy loài. Ứng dụng trong chọn thời vụ, chăm sóc đúng giai đoạn và phòng trừ sinh vật gây hại theo vòng đời.",
+          "summary_en": "Genes, nutrition, temperature, light, water and regulatory signals can influence growth and development. Applications include seasonal planting, stage-specific care and targeting pest life stages.",
           "integration_links": [
             {
               "target_lesson_no": 36,
@@ -1418,15 +2368,52 @@
               "ipa": "/ˈhɔː.məʊn/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Nutrition",
+              "vi": "Dinh dưỡng",
+              "ipa": "/njuːˈtrɪʃ.ən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Suitable temperature",
+              "vi": "Nhiệt độ thích hợp",
+              "ipa": "/ˈsuː.tə.bəl ˈtem.prə.tʃər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Growing season",
+              "vi": "Thời vụ",
+              "ipa": "/ˈɡrəʊ.ɪŋ ˈsiː.zən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Life-cycle-based pest control",
+              "vi": "Phòng trừ theo vòng đời",
+              "ipa": "/ˈlaɪfˌsaɪ.kəl.beɪst pest kənˈtrəʊl/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Growth indicator",
+              "vi": "Chỉ số sinh trưởng",
+              "ipa": "/ɡrəʊθ ˈɪn.dɪ.keɪ.tər/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 38,
-          "title_vi": "Thực hành: Quan sát và mô tả sự sinh trưởng và phát triển",
-          "title_en": "Practical: Tracking Life Cycles",
+          "title_vi": "Thực hành quan sát, mô tả sự sinh trưởng và phát triển ở một số sinh vật",
+          "title_en": "Observing growth and development",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Quan sát theo thời gian, đặt mã mẫu, ghi điều kiện và dùng cùng quy ước đo. Tách chỉ số sinh trưởng như chiều cao khỏi mốc phát triển như lá thật hoặc nhộng. Tỉ lệ nảy mầm bằng số hạt nảy mầm chia số hạt theo dõi nhân 100%.",
+          "summary_en": "Track samples over time using specimen codes, consistent measurement and recorded conditions. Separate growth measures from milestones such as first leaves or pupation. Germination percentage is germinated seeds divided by seeds observed, times 100.",
           "integration_links": [
             {
               "target_lesson_no": 36,
@@ -1447,6 +2434,41 @@
               "ipa": "/laɪf ˈsaɪ.kəl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Germination",
+              "vi": "Nảy mầm",
+              "ipa": "[ˌʤɜːr.məˈneɪ.ʃən]",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Specimen",
+              "vi": "Mẫu quan sát",
+              "ipa": "/ˈspes.ɪ.mən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Developmental milestone",
+              "vi": "Mốc phát triển",
+              "ipa": "/dɪˌvel.əpˈmen.təl ˈmaɪl.stəʊn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Repeated measurements over time",
+              "vi": "Số đo lặp theo thời gian",
+              "ipa": "/rɪˈpiː.tɪd ˈmeʒ.ə.mənts ˈəʊ.və taɪm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Germination percentage",
+              "vi": "Tỉ lệ nảy mầm",
+              "ipa": "/ˌdʒɜː.mɪˈneɪ.ʃən pəˈsen.tɪdʒ/",
+              "symbol_or_formula": "%",
+              "note": ""
             }
           ]
         }
@@ -1455,16 +2477,18 @@
     {
       "chapter_no": 11,
       "code": "CHUONG_XI",
-      "title_vi": "Chương XI. Sinh sản ở sinh vật",
-      "title_en": "Chapter XI. Reproduction and Unified Organism",
+      "title_vi": "Chương XI. Sinh sản ở sinh vật và Cơ thể là thể thống nhất",
+      "title_en": "Chapter XI. Reproduction and Integration of the Organism",
       "discipline": "biology",
       "lessons": [
         {
           "lesson_no": 39,
           "title_vi": "Sinh sản vô tính ở sinh vật",
-          "title_en": "Asexual Reproduction",
+          "title_en": "Asexual reproduction",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh sản vô tính không hợp nhất giao tử. Ví dụ có phân đôi, nảy chồi, phân mảnh ở một số sinh vật và sinh sản bằng bào tử vô tính; thực vật có thể tạo cây con từ thân, rễ hoặc lá. Nhân giống bằng giâm, chiết, ghép hoặc nuôi cấy mô tùy trường hợp.",
+          "summary_en": "Asexual reproduction involves no gamete fusion. Examples include binary fission, budding, fragmentation in some organisms and asexual spores. Plants may produce offspring from stems, roots or leaves. Propagation methods include cuttings, layering, grafting and tissue culture.",
           "integration_links": [
             {
               "target_lesson_no": 36,
@@ -1485,15 +2509,38 @@
               "ipa": "/ˈvedʒ.ɪ.tə.tɪv ˌprɒp.əˈɡeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Binary fission",
+              "vi": "Phân đôi",
+              "ipa": "/ˌbaɪ.nə.ri ˈfɪʃ.ən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Budding",
+              "vi": "Nảy chồi",
+              "ipa": "/ˈbʌd.ɪŋ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Stem cutting",
+              "vi": "Giâm cành",
+              "ipa": "/stem ˈkʌt.ɪŋ/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 40,
           "title_vi": "Sinh sản hữu tính ở sinh vật",
-          "title_en": "Sexual Reproduction",
+          "title_en": "Sexual reproduction",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh sản hữu tính có hợp nhất giao tử tạo hợp tử. Ở thực vật có hoa, phân biệt thụ phấn với thụ tinh; noãn thường thành hạt, bầu nhụy thường thành quả. Ở động vật có thụ tinh trong hoặc ngoài, và có thể đẻ trứng hoặc đẻ con.",
+          "summary_en": "Sexual reproduction involves gamete fusion to form a zygote. In flowering plants distinguish pollination from fertilisation. Usually the ovule forms a seed and the ovary forms fruit. Animals may have internal or external fertilisation and lay eggs or give birth.",
           "integration_links": [
             {
               "target_lesson_no": 39,
@@ -1521,15 +2568,38 @@
               "ipa": "/ˌfɜː.tɪ.laɪˈzeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Pollination",
+              "vi": "Thụ phấn",
+              "ipa": "/ˌpɒl.ɪˈneɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Zygote",
+              "vi": "Hợp tử",
+              "ipa": "/ˈzaɪ.ɡəʊt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Seed",
+              "vi": "Hạt",
+              "ipa": "[siːd]",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 41,
-          "title_vi": "Một số yếu tố ảnh hưởng và điều hòa sinh sản",
-          "title_en": "Regulation and Control of Reproduction",
+          "title_vi": "Một số yếu tố ảnh hưởng và điều hòa, điều khiển sinh sản ở sinh vật",
+          "title_en": "Regulation of reproduction",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tuổi, đặc điểm di truyền và hormone thuộc nhóm yếu tố bên trong; ánh sáng, nhiệt độ, nguồn dinh dưỡng và điều kiện sống có thể ảnh hưởng từ bên ngoài. Con người có thể điều chỉnh mùa vụ, chiếu sáng hoặc hỗ trợ thụ phấn trong trường hợp phù hợp.",
+          "summary_en": "Age, genetic traits and hormones are internal factors. Light, temperature, nutrition and habitat can contribute external effects. Growers may adjust planting dates, lighting or pollination under suitable conditions.",
           "integration_links": [
             {
               "target_lesson_no": 40,
@@ -1550,15 +2620,52 @@
               "ipa": "/ˈzaɪ.ɡəʊt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Internal factor",
+              "vi": "Yếu tố bên trong",
+              "ipa": "/ɪnˈtɜː.nəl ˈfæk.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Environmental factor",
+              "vi": "Yếu tố môi trường",
+              "ipa": "/ɪnˌvaɪ.rənˈmen.təl ˈfæk.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Hormone",
+              "vi": "Hoóc môn",
+              "ipa": "/ˈhɔː.məʊn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Day length",
+              "vi": "Độ dài ngày",
+              "ipa": "/deɪ leŋθ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Supplementary pollination",
+              "vi": "Thụ phấn bổ sung",
+              "ipa": "/ˌsʌp.lɪˈmen.tər.i ˌpɒl.ɪˈneɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
             }
           ]
         },
         {
           "lesson_no": 42,
           "title_vi": "Cơ thể sinh vật là một thể thống nhất",
-          "title_en": "The Organism as an Integrated Whole",
+          "title_en": "The organism as an integrated whole",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Cơ thể đa bào tổ chức theo tế bào, mô, cơ quan và các hệ phối hợp. Trao đổi chất, cảm ứng, sinh trưởng, phát triển và sinh sản có liên hệ. Bộ phận này có thể cung cấp vật chất, tín hiệu hoặc điều kiện hoạt động cho bộ phận khác.",
+          "summary_en": "A multicellular organism has cells, tissues, organs and interacting systems. Metabolism, responses, growth, development and reproduction are linked. One part can provide materials, signals or conditions needed by another.",
           "integration_links": [
             {
               "target_lesson_no": 21,
@@ -1579,33 +2686,32 @@
               "ipa": "/ˌɪn.tɪˈɡreɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
-            }
-          ]
-        },
-        {
-          "lesson_no": 43,
-          "title_vi": "Thực hành: Nhân giống vô tính và thụ phấn nhân tạo",
-          "title_en": "Practical: Propagation and Pollination",
-          "discipline": "biology",
-          "is_practical": true,
-          "integration_links": [
+            },
             {
-              "target_lesson_no": 39,
-              "note_vi": "Thực hành giâm cành, chiết cành cây trồng."
-            }
-          ],
-          "glossary_seed": [
-            {
-              "en": "Stem cutting",
-              "vi": "Giâm cành",
-              "ipa": "/stem ˈkʌt.ɪŋ/",
+              "en": "Cell",
+              "vi": "Tế bào",
+              "ipa": "/sel/",
               "symbol_or_formula": "",
               "note": ""
             },
             {
-              "en": "Grafting",
-              "vi": "Ghép cành / Ghép mắt",
-              "ipa": "/ˈɡrɑːf.tɪŋ/",
+              "en": "Tissue",
+              "vi": "Mô",
+              "ipa": "/ˈtɪʃ.uː/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Organ",
+              "vi": "Cơ quan",
+              "ipa": "/ˈɔː.ɡən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Organ system",
+              "vi": "Hệ cơ quan",
+              "ipa": "/ˈɔː.ɡən ˈsɪs.təm/",
               "symbol_or_formula": "",
               "note": ""
             }

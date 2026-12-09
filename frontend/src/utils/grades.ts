@@ -4,7 +4,7 @@ export const VALID_GRADES: readonly GradeLevel[] = [6, 7, 8, 9];
 
 export const GRADE_LESSON_COUNTS: Record<GradeLevel, number> = {
   6: 55,
-  7: 43,
+  7: 42,
   8: 47,
   9: 45,
 };
@@ -20,9 +20,9 @@ export const GRADE_INFO: Record<
     gradient: "from-emerald-600 via-teal-500 to-cyan-500",
   },
   7: {
-    label: "Khối 7 (43 bài)",
+    label: "Khối 7 (42 bài)",
     shortLabel: "Lớp 7",
-    focusVi: "Nguyên tử & Bảng tuần hoàn IUPAC · Tốc độ–Âm–Ánh sáng–Từ · Quang hợp",
+    focusVi: "Nguyên tử & Bảng tuần hoàn IUPAC · Tốc độ–Âm–Ánh sáng–Từ · Quang hợp & STEM",
     gradient: "from-sky-600 via-blue-500 to-indigo-500",
   },
   8: {

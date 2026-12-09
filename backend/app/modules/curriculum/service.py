@@ -35,9 +35,11 @@ from app.modules.curriculum.schemas import (
     CmsTermOut,
     CmsTermUpdateRequest,
     CurriculumTreeResponse,
+    GradeBookResourcesOut,
     GradeOverviewOut,
     IntegrationLinkOut,
     LessonDetailOut,
+    LessonRichContentOut,
     LessonSummaryOut,
     LinkedLessonRefOut,
     LintCheckOut,
@@ -70,6 +72,29 @@ def _load_rulebook_payload(rules_path: str) -> TerminologyRulebookOut:
 @lru_cache
 def _load_study_pack_raw(pack_path: str) -> dict:
     return json.loads(Path(pack_path).read_text(encoding="utf-8"))
+
+
+@lru_cache
+def _load_bilingual_book_raw(book_path: str) -> dict[str, Any]:
+    return json.loads(Path(book_path).read_text(encoding="utf-8"))
+
+
+@lru_cache
+def _load_bilingual_lessons_index(book_path: str) -> dict[int, dict[str, Any]]:
+    raw = _load_bilingual_book_raw(book_path)
+    return {int(item["lesson_no"]): item for item in raw.get("lessons", [])}
+
+
+def _resolve_bilingual_book_path(grade: int) -> Path | None:
+    book_path = get_settings().data_dir / f"khtn{grade}_bilingual_lessons.json"
+    return book_path if book_path.is_file() else None
+
+
+def _get_rich_lesson_numbers(grade: int) -> set[int]:
+    book_path = _resolve_bilingual_book_path(grade)
+    if book_path is None:
+        return set()
+    return set(_load_bilingual_lessons_index(str(book_path)).keys())
 
 
 GRADE_METADATA: dict[int, tuple[str, str]] = {
@@ -178,6 +203,7 @@ class CurriculumService:
                 detail=f"Chương trình chỉ hỗ trợ các khối 6, 7, 8, 9 (không có Khối {grade}).",
             )
         chapters = self.repo.list_chapters_with_lessons(grade=grade, textbook_series="kntt")
+        rich_lesson_nos = _get_rich_lesson_numbers(grade)
         chapter_outs: list[ChapterWithLessonsOut] = []
         total_lessons = 0
 
@@ -201,6 +227,7 @@ class CurriculumService:
                     is_practical=lesson.is_practical,
                     term_count=len(lesson.lesson_terms),
                     integration_count=len(lesson.integration_links_json or []),
+                    has_rich_content=lesson.lesson_no in rich_lesson_nos,
                 )
                 for lesson in filtered_lessons
             ]
@@ -285,6 +312,45 @@ class CurriculumService:
             summary_en=lesson.summary_en,
             integration_links=integration_links,
             terms=terms,
+            has_rich_content=lesson.lesson_no in _get_rich_lesson_numbers(lesson.chapter.grade),
+        )
+
+    def get_lesson_rich_content(self, lesson_no: int, grade: int = 7) -> LessonRichContentOut:
+        book_path = _resolve_bilingual_book_path(grade)
+        if book_path is None:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail=f"Chưa có nội dung bài học song ngữ chi tiết cho KHTN {grade}.",
+            )
+        lesson_raw = _load_bilingual_lessons_index(str(book_path)).get(lesson_no)
+        if lesson_raw is None:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail=f"Không tìm thấy nội dung chi tiết cho KHTN {grade} · Bài {lesson_no}.",
+            )
+        return LessonRichContentOut.model_validate({"grade": grade, **lesson_raw})
+
+    def get_grade_book_resources(self, grade: int = 7) -> GradeBookResourcesOut:
+        book_path = _resolve_bilingual_book_path(grade)
+        if book_path is None:
+            raise HTTPException(
+                status_code=status.HTTP_404_NOT_FOUND,
+                detail=f"Chưa có nguồn học liệu song ngữ cho KHTN {grade}.",
+            )
+        raw = _load_bilingual_book_raw(str(book_path))
+        meta = raw["metadata"]
+        return GradeBookResourcesOut.model_validate(
+            {
+                "grade": int(meta["grade"]),
+                "title_vi": meta["title_vi"],
+                "title_en": meta["title_en"],
+                "total_lessons": int(meta["total_lessons"]),
+                "questions_per_lesson": int(meta["questions_per_lesson"]),
+                "total_questions": int(meta["total_questions"]),
+                "how_to_use": raw.get("how_to_use", []),
+                "resources_intro": raw.get("resources_intro", []),
+                "resources": raw.get("resources", []),
+            }
         )
 
     def search_terms(

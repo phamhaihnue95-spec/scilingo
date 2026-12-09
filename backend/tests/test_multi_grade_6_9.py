@@ -20,11 +20,11 @@ def test_all_four_grades_seeded_and_queryable(client: TestClient) -> None:
     by_grade = {item["grade"]: item for item in grades_resp.json()}
     assert set(by_grade.keys()) == {6, 7, 8, 9}
     assert by_grade[6]["total_lessons"] == 55
-    assert by_grade[7]["total_lessons"] == 43
+    assert by_grade[7]["total_lessons"] == 42
     assert by_grade[8]["total_lessons"] == 47
     assert by_grade[9]["total_lessons"] == 45
 
-    for grade, expected_total in ((6, 55), (7, 43), (8, 47), (9, 45)):
+    for grade, expected_total in ((6, 55), (7, 42), (8, 47), (9, 45)):
         tree_resp = client.get(f"/api/v1/curriculum/kntt/{grade}/chapters")
         assert tree_resp.status_code == 200
         tree = tree_resp.json()
@@ -144,3 +144,46 @@ def test_grade9_exam_generation_docx_pdf_and_tt94_grade_breakdown(client: TestCl
     assert breakdown[8]["classrooms_count"] >= 1
     assert breakdown[9]["classrooms_count"] >= 1
     assert breakdown[9]["exams_meeting_50_pct"] >= 1
+
+
+def test_grade7_bilingual_lesson_content_and_resources(client: TestClient) -> None:
+    tree = client.get("/api/v1/curriculum/kntt/7/chapters").json()
+    assert tree["total_lessons"] == 42
+    all_lessons = [les for ch in tree["chapters"] for les in ch["lessons"]]
+    assert all(les["has_rich_content"] is True for les in all_lessons)
+
+    detail = client.get("/api/v1/curriculum/kntt/7/lessons/1")
+    assert detail.status_code == 200
+    assert detail.json()["has_rich_content"] is True
+    assert len(detail.json()["terms"]) >= 5
+
+    rich_resp = client.get("/api/v1/curriculum/kntt/7/lessons/1/content")
+    assert rich_resp.status_code == 200, rich_resp.text
+    rich = rich_resp.json()
+    assert rich["grade"] == 7
+    assert rich["lesson_no"] == 1
+    assert len(rich["vocabulary"]) == 5
+    assert len(rich["core_knowledge"]["overview"]) >= 1
+    assert len(rich["core_knowledge"]["concepts"]) >= 3
+    assert len(rich["core_knowledge"]["extension"]) >= 1
+    assert len(rich["practice"]["mcq"]) == 20
+    assert len(rich["practice"]["true_false"]) == 10
+    assert len(rich["practice"]["short_answer"]) == 10
+    assert len(rich["practice"]["extended_response"]) == 5
+    assert len(rich["stem"]["worksheet_columns"]) >= 3
+
+    # Verify official KNTT 7 Lesson 32 (transpiration practical) is aligned
+    l32 = client.get("/api/v1/curriculum/kntt/7/lessons/32/content")
+    assert l32.status_code == 200
+    assert "vận chuyển nước" in l32.json()["title_vi"].lower()
+
+    res_resp = client.get("/api/v1/curriculum/kntt/7/resources")
+    assert res_resp.status_code == 200, res_resp.text
+    res_data = res_resp.json()
+    assert res_data["grade"] == 7
+    assert res_data["total_lessons"] == 42
+    assert res_data["total_questions"] == 1890
+    assert len(res_data["resources"]) >= 20
+    assert all(
+        "chatgpt.com/library" not in (r["url"] or "") for r in res_data["resources"]
+    )

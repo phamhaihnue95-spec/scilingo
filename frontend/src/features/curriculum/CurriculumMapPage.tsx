@@ -3,7 +3,10 @@ import { motion } from "framer-motion";
 import {
   ArrowRight,
   BookOpen,
+  ChevronDown,
+  ChevronUp,
   Compass,
+  ExternalLink,
   FlaskConical,
   LayoutGrid,
   Link2,
@@ -14,7 +17,13 @@ import {
 } from "lucide-react";
 
 import { api } from "../../api/client";
-import type { AuthSession, CurriculumTreeResponse, Discipline, GradeLevel } from "../../api/types";
+import type {
+  AuthSession,
+  CurriculumTreeResponse,
+  Discipline,
+  GradeBookResources,
+  GradeLevel,
+} from "../../api/types";
 import { ScienceAmbientParticles } from "../../components/motion/MotionPrimitives";
 import {
   DISCIPLINE_3D_ICON,
@@ -79,6 +88,8 @@ export function CurriculumMapPage({
   onOpenGames,
 }: Props) {
   const [tree, setTree] = useState<CurriculumTreeResponse | null>(null);
+  const [gradeResources, setGradeResources] = useState<GradeBookResources | null>(null);
+  const [showResourcesDrawer, setShowResourcesDrawer] = useState(false);
   const [discipline, setDiscipline] = useState<"all" | Discipline>("all");
   const [viewMode, setViewMode] = useState<"quest" | "grid">("quest");
   const [lessonStars, setLessonStars] = useState<Record<number, number>>({});
@@ -117,6 +128,24 @@ export function CurriculumMapPage({
       active = false;
     };
   }, [session, grade]);
+
+  useEffect(() => {
+    let active = true;
+    setGradeResources(null);
+    setShowResourcesDrawer(false);
+    if (grade !== 7) return;
+    api
+      .getGradeResources(grade)
+      .then((res) => {
+        if (active) setGradeResources(res);
+      })
+      .catch(() => {
+        if (active) setGradeResources(null);
+      });
+    return () => {
+      active = false;
+    };
+  }, [grade]);
 
   useEffect(() => {
     let active = true;
@@ -221,7 +250,7 @@ export function CurriculumMapPage({
             <div className="grid grid-cols-3 gap-3 text-center">
               {[
                 { value: tree?.total_lessons ?? expectedLessons, label: `Bài Lớp ${grade}` },
-                { value: "190", label: "Bài THCS 6–9" },
+                { value: "189", label: "Bài THCS 6–9" },
                 { value: "920+", label: "Từ vựng IPA" },
               ].map((stat) => (
                 <motion.div
@@ -238,6 +267,122 @@ export function CurriculumMapPage({
           </div>
         </div>
       </section>
+
+      {gradeResources && (
+        <section className="overflow-hidden rounded-2xl border border-sky-200 bg-gradient-to-r from-sky-50 via-indigo-50/70 to-teal-50/70 shadow-sm">
+          <div className="flex flex-col items-start justify-between gap-4 p-4 sm:flex-row sm:items-center sm:px-5">
+            <div className="flex items-start gap-3">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500/15 to-teal-500/20 p-1 shadow-inner">
+                <Icon3D name="atom" size={36} float />
+              </div>
+              <div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="rounded-full bg-sky-600 px-2 py-0.5 text-[10px] font-extrabold uppercase text-white">
+                    Thiết kế mới · KHTN {gradeResources.grade}
+                  </span>
+                  <h2 className="text-sm font-extrabold text-slate-900 sm:text-base">
+                    {gradeResources.title_vi}
+                  </h2>
+                </div>
+                <p className="mt-0.5 text-xs text-slate-600">
+                  Trọn bộ <strong>{gradeResources.total_lessons} bài học song ngữ</strong> chuẩn
+                  KNTT: Từ vựng · Kiến thức cốt lõi &amp; Mở rộng ·{" "}
+                  <strong>
+                    {gradeResources.total_questions.toLocaleString("vi-VN")} câu hỏi tự luyện
+                  </strong>{" "}
+                  (A–D, Đúng/Sai, Trả lời ngắn, Tự luận + đáp án) · Phiếu STEM &amp; hướng nghiệp.
+                </p>
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              <button
+                type="button"
+                onClick={() => {
+                  playClickSound();
+                  onSelectLesson(1, grade);
+                }}
+                className="btn-tactile inline-flex items-center gap-1.5 rounded-xl border-sky-800 bg-gradient-to-r from-sky-600 to-indigo-600 px-3.5 py-2 text-xs font-extrabold text-white shadow hover:opacity-95"
+              >
+                Học ngay Bài 1
+                <ArrowRight className="h-3.5 w-3.5" />
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  playClickSound();
+                  setShowResourcesDrawer((prev) => !prev);
+                }}
+                className="inline-flex items-center gap-1 rounded-xl border border-sky-200 bg-white px-3 py-2 text-xs font-bold text-sky-800 hover:bg-sky-50"
+              >
+                Hướng dẫn &amp; {gradeResources.resources.length} nguồn học liệu
+                {showResourcesDrawer ? (
+                  <ChevronUp className="h-3.5 w-3.5" />
+                ) : (
+                  <ChevronDown className="h-3.5 w-3.5" />
+                )}
+              </button>
+            </div>
+          </div>
+
+          {showResourcesDrawer && (
+            <div className="space-y-4 border-t border-sky-200/80 bg-white/90 p-5">
+              {gradeResources.how_to_use.length > 0 && (
+                <div className="space-y-2">
+                  <h3 className="text-xs font-extrabold uppercase tracking-wide text-indigo-700">
+                    Hướng dẫn sử dụng / How to use
+                  </h3>
+                  <div className="grid gap-2.5 md:grid-cols-3">
+                    {gradeResources.how_to_use.map((item, idx) => (
+                      <div
+                        key={idx}
+                        className="rounded-xl border border-slate-200 bg-slate-50/70 p-3 text-xs"
+                      >
+                        <p className="font-medium text-slate-800">{item.vi}</p>
+                        <p className="mt-1 italic text-slate-500">{item.en}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              )}
+
+              {gradeResources.resources.length > 0 && (
+                <div className="space-y-2">
+                  <h3 className="text-xs font-extrabold uppercase tracking-wide text-teal-700">
+                    Nguồn học liệu chuẩn hóa &amp; Mô phỏng quốc tế (PhET, ACS, RSC, Oak, OpenSciEd)
+                  </h3>
+                  <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                    {gradeResources.resources.map((res, idx) =>
+                      res.url ? (
+                        <a
+                          key={idx}
+                          href={res.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-start justify-between gap-2 rounded-xl border border-slate-200 bg-white p-2.5 text-xs transition hover:border-teal-400 hover:bg-teal-50/40"
+                        >
+                          <div>
+                            <div className="font-bold text-slate-800">{res.label_vi}</div>
+                            <div className="text-[11px] text-teal-700">{res.label_en}</div>
+                          </div>
+                          <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0 text-teal-600" />
+                        </a>
+                      ) : (
+                        <div
+                          key={idx}
+                          className="rounded-xl border border-slate-200 bg-slate-50 p-2.5 text-xs"
+                        >
+                          <div className="font-bold text-slate-800">{res.label_vi}</div>
+                          <div className="text-[11px] text-slate-500">{res.label_en}</div>
+                        </div>
+                      )
+                    )}
+                  </div>
+                </div>
+              )}
+            </div>
+          )}
+        </section>
+      )}
 
       {onOpenStudyPack && (
         <motion.section
@@ -496,6 +641,12 @@ export function CurriculumMapPage({
                               <span className="inline-flex items-center gap-1 rounded-lg bg-fuchsia-100 px-2 py-0.5 text-xs font-bold text-fuchsia-800">
                                 <FlaskConical className="h-3 w-3" />
                                 Thực hành
+                              </span>
+                            )}
+                            {lesson.has_rich_content && !lesson.is_practical && (
+                              <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-100 px-2 py-0.5 text-[11px] font-bold text-indigo-800">
+                                <Sparkles className="h-3 w-3" />
+                                45 BT &amp; STEM
                               </span>
                             )}
                           </div>

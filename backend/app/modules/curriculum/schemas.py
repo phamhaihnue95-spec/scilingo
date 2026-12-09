@@ -32,6 +32,7 @@ class LessonSummaryOut(BaseModel):
     is_practical: bool
     term_count: int = 0
     integration_count: int = 0
+    has_rich_content: bool = False
 
 
 class ChapterWithLessonsOut(BaseModel):
@@ -118,6 +119,7 @@ class LessonDetailOut(BaseModel):
     summary_en: str | None = None
     integration_links: list[IntegrationLinkOut]
     terms: list[TermSummaryOut]
+    has_rich_content: bool = False
 
 
 class TermDetailOut(TermSummaryOut):
@@ -450,3 +452,160 @@ class CmsStudyPackMutationOut(BaseModel):
 
     item: CmsStudyPackItemOut
     lint_report: LintCheckOut
+
+
+class BilingualTextOut(BaseModel):
+    """Paired Vietnamese and English text block."""
+
+    vi: str
+    en: str
+
+
+class BilingualResourceLinkOut(BaseModel):
+    """Curated bilingual external video, simulation, or reading reference."""
+
+    label_vi: str
+    label_en: str
+    url: str | None = None
+
+
+class LessonVocabPairOut(BaseModel):
+    """Core bilingual vocabulary row from Section 01 of the lesson book."""
+
+    vi: str
+    en: str
+
+
+class LessonConceptCardOut(BaseModel):
+    """Structured key concept explanation in Section 02."""
+
+    term_vi: str
+    term_en: str
+    explanation_vi: str
+    explanation_en: str
+
+
+class LessonCoreKnowledgeOut(BaseModel):
+    """Section 02: Core knowledge, extension box, and external simulations/videos."""
+
+    overview: list[BilingualTextOut] = Field(default_factory=list)
+    concepts: list[LessonConceptCardOut] = Field(default_factory=list)
+    extension: list[BilingualTextOut] = Field(default_factory=list)
+    media_resources: list[BilingualResourceLinkOut] = Field(default_factory=list)
+
+
+class PracticeMcqOptionOut(BaseModel):
+    """Single bilingual A-D option."""
+
+    label: str
+    vi: str
+    en: str
+
+
+class PracticeMcqItemOut(BaseModel):
+    """Section 03A multiple-choice question with answer key."""
+
+    no: int
+    question_vi: str
+    question_en: str
+    options: list[PracticeMcqOptionOut]
+    correct_label: str
+
+
+class PracticeTrueFalseItemOut(BaseModel):
+    """Section 03B independent true/false statement with bilingual correction."""
+
+    no: int
+    statement_vi: str
+    statement_en: str
+    is_true: bool
+    explanation_vi: str
+    explanation_en: str
+
+
+class PracticeShortDataOut(BaseModel):
+    """Shared experimental/model dataset for short-answer and extended items."""
+
+    title_vi: str
+    title_en: str
+    paragraphs: list[BilingualTextOut] = Field(default_factory=list)
+
+
+class PracticeShortAnswerItemOut(BaseModel):
+    """Section 03C short-answer question with bilingual model answer."""
+
+    no: int
+    question_vi: str
+    question_en: str
+    answer_vi: str
+    answer_en: str
+
+
+class PracticeExtendedItemOut(BaseModel):
+    """Section 03D extended-response prompt with bilingual marking guidance."""
+
+    no: int
+    question_vi: str
+    question_en: str
+    guidance_vi: str
+    guidance_en: str
+
+
+class LessonPracticePackOut(BaseModel):
+    """Section 03: Complete 45-question bilingual practice set with answer key."""
+
+    mcq_instruction: BilingualTextOut
+    mcq: list[PracticeMcqItemOut] = Field(default_factory=list)
+    true_false_instruction: BilingualTextOut
+    true_false: list[PracticeTrueFalseItemOut] = Field(default_factory=list)
+    short_answer_data: PracticeShortDataOut
+    short_answer: list[PracticeShortAnswerItemOut] = Field(default_factory=list)
+    extended_response: list[PracticeExtendedItemOut] = Field(default_factory=list)
+
+
+class LessonReportingFrameOut(BaseModel):
+    """Structured bilingual reporting frame for STEM lab conclusions."""
+
+    title_vi: str
+    title_en: str
+    paragraphs: list[BilingualTextOut] = Field(default_factory=list)
+
+
+class LessonStemPackOut(BaseModel):
+    """Section 04: Application, STEM product, lab worksheet, and career link."""
+
+    title_vi: str
+    title_en: str
+    paragraphs: list[BilingualTextOut] = Field(default_factory=list)
+    worksheet_columns: list[BilingualTextOut] = Field(default_factory=list)
+    reporting_frame: LessonReportingFrameOut
+
+
+class LessonRichContentOut(BaseModel):
+    """Complete bilingual textbook, practice, and STEM content for a lesson."""
+
+    grade: int
+    lesson_no: int
+    chapter_no: int
+    kicker_vi: str
+    kicker_en: str
+    title_vi: str
+    title_en: str
+    vocabulary: list[LessonVocabPairOut] = Field(default_factory=list)
+    core_knowledge: LessonCoreKnowledgeOut
+    practice: LessonPracticePackOut
+    stem: LessonStemPackOut
+
+
+class GradeBookResourcesOut(BaseModel):
+    """Grade-level bilingual textbook usage guide and curated reference resources."""
+
+    grade: int
+    title_vi: str
+    title_en: str
+    total_lessons: int
+    questions_per_lesson: int
+    total_questions: int
+    how_to_use: list[BilingualTextOut] = Field(default_factory=list)
+    resources_intro: list[BilingualTextOut] = Field(default_factory=list)
+    resources: list[BilingualResourceLinkOut] = Field(default_factory=list)

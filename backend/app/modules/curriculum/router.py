@@ -22,8 +22,10 @@ from app.modules.curriculum.schemas import (
     CmsTermMutationOut,
     CmsTermUpdateRequest,
     CurriculumTreeResponse,
+    GradeBookResourcesOut,
     GradeOverviewOut,
     LessonDetailOut,
+    LessonRichContentOut,
     LintCheckOut,
     LintCheckRequest,
     StudyPackOverviewOut,
@@ -79,6 +81,25 @@ def get_lesson_detail_by_grade(
 ) -> LessonDetailOut:
     """Return a lesson for Grade 6..9 with its standardized terms and integration links."""
     return CurriculumService(db).get_lesson_detail(lesson_no, grade=grade)
+
+
+@router.get(
+    "/curriculum/kntt/{grade}/lessons/{lesson_no}/content",
+    response_model=LessonRichContentOut,
+)
+def get_lesson_rich_content_by_grade(
+    grade: int, lesson_no: int, db: Session = Depends(get_db)
+) -> LessonRichContentOut:
+    """Return full bilingual lesson textbook, 45 practice items, answer key, and STEM guide."""
+    return CurriculumService(db).get_lesson_rich_content(lesson_no, grade=grade)
+
+
+@router.get("/curriculum/kntt/{grade}/resources", response_model=GradeBookResourcesOut)
+def get_grade_book_resources(
+    grade: int, db: Session = Depends(get_db)
+) -> GradeBookResourcesOut:
+    """Return bilingual book usage guide and curated external science resources for a grade."""
+    return CurriculumService(db).get_grade_book_resources(grade=grade)
 
 
 @router.get("/curriculum/lessons/{lesson_no}", response_model=LessonDetailOut)
