@@ -223,11 +223,18 @@ export function CurriculumMapPage({
                       className={`relative inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
                         active
                           ? "bg-white text-indigo-700 shadow"
-                          : "bg-white/20 text-white hover:bg-white/30"
+                          : g === 7
+                            ? "bg-amber-300/95 text-slate-900 shadow-sm ring-2 ring-white/80 hover:bg-amber-200"
+                            : "bg-white/20 text-white hover:bg-white/30"
                       }`}
                     >
                       <Icon3D name={GRADE_3D_ICON[g]} size={16} />
                       <span>{GRADE_INFO[g].label}</span>
+                      {g === 7 && (
+                        <span className="rounded-full bg-rose-600 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-white">
+                          Mới
+                        </span>
+                      )}
                     </button>
                   );
                 })}
@@ -268,64 +275,144 @@ export function CurriculumMapPage({
         </div>
       </section>
 
-      {gradeResources && (
-        <section className="overflow-hidden rounded-2xl border border-sky-200 bg-gradient-to-r from-sky-50 via-indigo-50/70 to-teal-50/70 shadow-sm">
-          <div className="flex flex-col items-start justify-between gap-4 p-4 sm:flex-row sm:items-center sm:px-5">
-            <div className="flex items-start gap-3">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-sky-500/15 to-teal-500/20 p-1 shadow-inner">
+      {grade !== 7 && onGradeChange && (
+        <motion.section
+          whileHover={{ y: -2 }}
+          transition={{ type: "spring", stiffness: 320, damping: 24 }}
+          className="relative overflow-hidden rounded-3xl border-2 border-sky-300 bg-gradient-to-r from-indigo-600 via-sky-600 to-teal-500 p-4 text-white shadow-lg sm:px-6 sm:py-5"
+        >
+          <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-amber-300/25 blur-2xl" />
+          <div className="relative flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
+            <div className="flex items-start gap-3.5">
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/20 p-1.5 shadow-inner backdrop-blur-sm">
                 <Icon3D name="atom" size={36} float />
               </div>
               <div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-sky-600 px-2 py-0.5 text-[10px] font-extrabold uppercase text-white">
-                    Thiết kế mới · KHTN {gradeResources.grade}
+                  <span className="rounded-full bg-amber-300 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-slate-900 shadow-sm">
+                    Mới phát hành · Khối 7
                   </span>
-                  <h2 className="text-sm font-extrabold text-slate-900 sm:text-base">
-                    {gradeResources.title_vi}
+                  <h2 className="text-base font-black text-white sm:text-lg">
+                    Trọn bộ 42 Bài học Song ngữ KHTN 7 (Lộ trình 01 → 04 &amp; 1.890 câu hỏi)
                   </h2>
                 </div>
-                <p className="mt-0.5 text-xs text-slate-600">
-                  Trọn bộ <strong>{gradeResources.total_lessons} bài học song ngữ</strong> chuẩn
-                  KNTT: Từ vựng · Kiến thức cốt lõi &amp; Mở rộng ·{" "}
-                  <strong>
-                    {gradeResources.total_questions.toLocaleString("vi-VN")} câu hỏi tự luyện
-                  </strong>{" "}
-                  (A–D, Đúng/Sai, Trả lời ngắn, Tự luận + đáp án) · Phiếu STEM &amp; hướng nghiệp.
+                <p className="mt-1 text-xs text-sky-50">
+                  Mỗi bài gồm đủ <strong>01 Từ vựng</strong> → <strong>02 Kiến thức &amp; Mở rộng</strong>{" "}
+                  → <strong>03 45 câu tự luyện (A–D, Đúng/Sai, Trả lời ngắn, Tự luận)</strong> →{" "}
+                  <strong>04 STEM &amp; Hướng nghiệp</strong>.
                 </p>
               </div>
             </div>
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                onClick={() => {
-                  playClickSound();
-                  onSelectLesson(1, grade);
-                }}
-                className="btn-tactile inline-flex items-center gap-1.5 rounded-xl border-sky-800 bg-gradient-to-r from-sky-600 to-indigo-600 px-3.5 py-2 text-xs font-extrabold text-white shadow hover:opacity-95"
-              >
-                Học ngay Bài 1
-                <ArrowRight className="h-3.5 w-3.5" />
-              </button>
-              <button
-                type="button"
-                onClick={() => {
-                  playClickSound();
-                  setShowResourcesDrawer((prev) => !prev);
-                }}
-                className="inline-flex items-center gap-1 rounded-xl border border-sky-200 bg-white px-3 py-2 text-xs font-bold text-sky-800 hover:bg-sky-50"
-              >
-                Hướng dẫn &amp; {gradeResources.resources.length} nguồn học liệu
-                {showResourcesDrawer ? (
-                  <ChevronUp className="h-3.5 w-3.5" />
-                ) : (
-                  <ChevronDown className="h-3.5 w-3.5" />
-                )}
-              </button>
+            <button
+              type="button"
+              onClick={() => onGradeChange(7)}
+              className="btn-tactile inline-flex shrink-0 items-center gap-1.5 rounded-xl border-amber-500 bg-amber-300 px-4 py-2.5 text-xs font-black text-slate-900 shadow hover:bg-amber-200 sm:text-sm"
+            >
+              Mở Khối 7 ngay
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          </div>
+        </motion.section>
+      )}
+
+      {gradeResources && (
+        <section className="overflow-hidden rounded-3xl border-2 border-indigo-300 bg-white shadow-lg">
+          <div className="relative overflow-hidden bg-gradient-to-r from-indigo-700 via-sky-600 to-teal-500 p-5 text-white sm:p-6">
+            <div className="pointer-events-none absolute -right-12 -top-12 h-48 w-48 rounded-full bg-amber-300/25 blur-2xl" />
+            <div className="pointer-events-none absolute -bottom-12 left-1/4 h-36 w-36 rounded-full bg-white/15 blur-2xl" />
+
+            <div className="relative flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="inline-flex items-center gap-1 rounded-full bg-amber-300 px-3 py-0.5 text-[11px] font-black uppercase tracking-wide text-slate-900 shadow-sm">
+                    <Sparkles className="h-3.5 w-3.5" />
+                    Thiết kế mới · Sách Song ngữ KHTN {gradeResources.grade}
+                  </span>
+                  <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-[11px] font-bold text-white backdrop-blur-sm">
+                    Mở đầu + Chương I → Chương X
+                  </span>
+                </div>
+
+                <div>
+                  <h2 className="text-xl font-black tracking-tight text-white sm:text-2xl">
+                    {gradeResources.title_vi}
+                  </h2>
+                  <p className="mt-1 text-xs text-sky-50 sm:text-sm">
+                    Học bám sát tiến trình <strong>SGK Kết nối tri thức</strong> với 4 bước tương tác
+                    trong mỗi bài học (chuyển đổi tức thì <strong>Song ngữ / Tiếng Việt / English</strong>):
+                  </p>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-1.5 text-[11px] font-extrabold">
+                  {[
+                    "01 Từ vựng & IPA",
+                    "02 Kiến thức & Mô phỏng",
+                    "03 45 Bài tập A–D + Đáp án",
+                    "04 Vận dụng, STEM & Nghề",
+                  ].map((stepLabel, idx) => (
+                    <span
+                      key={stepLabel}
+                      className="inline-flex items-center gap-1 rounded-lg bg-white/20 px-2.5 py-1 text-white ring-1 ring-white/30 backdrop-blur-sm"
+                    >
+                      {stepLabel}
+                      {idx < 3 && <span className="ml-0.5 text-amber-200">→</span>}
+                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="flex flex-col gap-3 sm:items-end">
+                <div className="grid grid-cols-3 gap-2 text-center">
+                  <div className="rounded-2xl bg-white/20 px-3 py-2 backdrop-blur-sm">
+                    <div className="text-lg font-black">{gradeResources.total_lessons}</div>
+                    <div className="text-[10px] font-bold text-sky-50">Bài song ngữ</div>
+                  </div>
+                  <div className="rounded-2xl bg-white/20 px-3 py-2 backdrop-blur-sm">
+                    <div className="text-lg font-black">
+                      {gradeResources.total_questions.toLocaleString("vi-VN")}
+                    </div>
+                    <div className="text-[10px] font-bold text-sky-50">Câu hỏi A–D</div>
+                  </div>
+                  <div className="rounded-2xl bg-white/20 px-3 py-2 backdrop-blur-sm">
+                    <div className="text-lg font-black">{gradeResources.resources.length}</div>
+                    <div className="text-[10px] font-bold text-sky-50">Nguồn quốc tế</div>
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playClickSound();
+                      onSelectLesson(1, grade);
+                    }}
+                    className="btn-tactile inline-flex items-center gap-1.5 rounded-xl border-amber-500 bg-amber-300 px-4 py-2.5 text-xs font-black text-slate-900 shadow hover:bg-amber-200 sm:text-sm"
+                  >
+                    Bắt đầu học Bài 1
+                    <ArrowRight className="h-4 w-4" />
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      playClickSound();
+                      setShowResourcesDrawer((prev) => !prev);
+                    }}
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-white/40 bg-white/15 px-3.5 py-2.5 text-xs font-bold text-white backdrop-blur-sm hover:bg-white/25"
+                  >
+                    Hướng dẫn &amp; {gradeResources.resources.length} nguồn học liệu
+                    {showResourcesDrawer ? (
+                      <ChevronUp className="h-3.5 w-3.5" />
+                    ) : (
+                      <ChevronDown className="h-3.5 w-3.5" />
+                    )}
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
 
           {showResourcesDrawer && (
-            <div className="space-y-4 border-t border-sky-200/80 bg-white/90 p-5">
+            <div className="space-y-4 border-t border-sky-200/80 bg-white/95 p-5">
               {gradeResources.how_to_use.length > 0 && (
                 <div className="space-y-2">
                   <h3 className="text-xs font-extrabold uppercase tracking-wide text-indigo-700">
@@ -637,18 +724,20 @@ export function CurriculumMapPage({
                               <BookOpen className="h-3 w-3" />
                               Bài {lesson.lesson_no}
                             </span>
-                            {lesson.is_practical && (
-                              <span className="inline-flex items-center gap-1 rounded-lg bg-fuchsia-100 px-2 py-0.5 text-xs font-bold text-fuchsia-800">
-                                <FlaskConical className="h-3 w-3" />
-                                Thực hành
-                              </span>
-                            )}
-                            {lesson.has_rich_content && !lesson.is_practical && (
-                              <span className="inline-flex items-center gap-1 rounded-lg bg-indigo-100 px-2 py-0.5 text-[11px] font-bold text-indigo-800">
-                                <Sparkles className="h-3 w-3" />
-                                45 BT &amp; STEM
-                              </span>
-                            )}
+                            <div className="flex flex-wrap items-center gap-1">
+                              {lesson.is_practical && (
+                                <span className="inline-flex items-center gap-1 rounded-lg bg-fuchsia-100 px-2 py-0.5 text-[11px] font-bold text-fuchsia-800">
+                                  <FlaskConical className="h-3 w-3" />
+                                  Thực hành
+                                </span>
+                              )}
+                              {lesson.has_rich_content && (
+                                <span className="inline-flex items-center gap-1 rounded-lg bg-gradient-to-r from-indigo-600 to-sky-500 px-2 py-0.5 text-[10px] font-extrabold text-white shadow-sm">
+                                  <Sparkles className="h-2.5 w-2.5" />
+                                  4 bước · 45 BT
+                                </span>
+                              )}
+                            </div>
                           </div>
                           <h3 className="font-bold text-slate-900 group-hover:text-indigo-700">
                             {lesson.title_vi}

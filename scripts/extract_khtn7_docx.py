@@ -32,72 +32,72 @@ R_ID = f"{{{NS['r']}}}id"
 
 BLOCKED_URL_SUBSTRINGS = ("chatgpt.com/library",)
 
-# Official KNTT Grade 7 chapter mapping (11 chapters, 42 lessons)
+# Official KNTT Grade 7 chapter mapping matching Word doc (Mở đầu + Chương I–X, 42 lessons)
 CHAPTER_META: dict[int, dict[str, str]] = {
     1: {
-        "code": "CHUONG_I",
-        "title_vi": "Chương I. Mở đầu",
-        "title_en": "Chapter I. Scientific Inquiry Skills",
+        "code": "MO_DAU",
+        "title_vi": "Mở đầu",
+        "title_en": "Introduction",
         "discipline": "general_lab",
     },
     2: {
-        "code": "CHUONG_II",
-        "title_vi": "Chương II. Nguyên tử. Bảng tuần hoàn các nguyên tố hóa học",
-        "title_en": "Chapter II. Atoms and the Periodic Table (IUPAC)",
+        "code": "CHUONG_I",
+        "title_vi": "Chương I. Nguyên tử và bảng tuần hoàn",
+        "title_en": "Chapter I. Atoms and the Periodic Table (IUPAC)",
         "discipline": "chemistry",
     },
     3: {
-        "code": "CHUONG_III",
-        "title_vi": "Chương III. Phân tử. Liên kết hóa học",
-        "title_en": "Chapter III. Molecules and Chemical Bonding",
+        "code": "CHUONG_II",
+        "title_vi": "Chương II. Phân tử và liên kết hóa học",
+        "title_en": "Chapter II. Molecules and Bonding",
         "discipline": "chemistry",
     },
     4: {
-        "code": "CHUONG_IV",
-        "title_vi": "Chương IV. Tốc độ",
-        "title_en": "Chapter IV. Speed of Motion (SI)",
+        "code": "CHUONG_III",
+        "title_vi": "Chương III. Tốc độ",
+        "title_en": "Chapter III. Speed (SI)",
         "discipline": "physics",
     },
     5: {
-        "code": "CHUONG_V",
-        "title_vi": "Chương V. Âm thanh",
-        "title_en": "Chapter V. Sound Waves",
+        "code": "CHUONG_IV",
+        "title_vi": "Chương IV. Âm thanh",
+        "title_en": "Chapter IV. Sound",
         "discipline": "physics",
     },
     6: {
-        "code": "CHUONG_VI",
-        "title_vi": "Chương VI. Ánh sáng",
-        "title_en": "Chapter VI. Light and Reflection",
+        "code": "CHUONG_V",
+        "title_vi": "Chương V. Ánh sáng",
+        "title_en": "Chapter V. Light",
         "discipline": "physics",
     },
     7: {
-        "code": "CHUONG_VII",
-        "title_vi": "Chương VII. Từ",
-        "title_en": "Chapter VII. Magnetism and Electromagnets",
+        "code": "CHUONG_VI",
+        "title_vi": "Chương VI. Từ",
+        "title_en": "Chapter VI. Magnetism",
         "discipline": "physics",
     },
     8: {
-        "code": "CHUONG_VIII",
-        "title_vi": "Chương VIII. Trao đổi chất và chuyển hóa năng lượng ở sinh vật",
-        "title_en": "Chapter VIII. Metabolism and Energy Conversion in Organisms",
+        "code": "CHUONG_VII",
+        "title_vi": "Chương VII. Trao đổi chất và chuyển hóa năng lượng",
+        "title_en": "Chapter VII. Matter and Energy in Organisms",
         "discipline": "biology",
     },
     9: {
-        "code": "CHUONG_IX",
-        "title_vi": "Chương IX. Cảm ứng ở sinh vật",
-        "title_en": "Chapter IX. Sensitivity, Tropisms and Behaviour",
+        "code": "CHUONG_VIII",
+        "title_vi": "Chương VIII. Cảm ứng ở sinh vật",
+        "title_en": "Chapter VIII. Responses in Organisms",
         "discipline": "biology",
     },
     10: {
-        "code": "CHUONG_X",
-        "title_vi": "Chương X. Sinh trưởng và phát triển ở sinh vật",
-        "title_en": "Chapter X. Growth and Development in Organisms",
+        "code": "CHUONG_IX",
+        "title_vi": "Chương IX. Sinh trưởng và phát triển",
+        "title_en": "Chapter IX. Growth and Development",
         "discipline": "biology",
     },
     11: {
-        "code": "CHUONG_XI",
-        "title_vi": "Chương XI. Sinh sản ở sinh vật và Cơ thể là thể thống nhất",
-        "title_en": "Chapter XI. Reproduction and Integration of the Organism",
+        "code": "CHUONG_X",
+        "title_vi": "Chương X. Sinh sản ở sinh vật và bài tổng kết",
+        "title_en": "Chapter X. Reproduction and Integration",
         "discipline": "biology",
     },
 }
@@ -818,11 +818,12 @@ def _build_aligned_curriculum_json(book: dict[str, Any]) -> dict[str, Any]:
         ch_no = L["chapter_no"]
         disc = CHAPTER_META[ch_no]["discipline"]
 
-        # Map old metadata carefully (for 32/33 where numbering shifted)
-        if lno == 32:
+        # Map old metadata carefully (only merge old L32 into L33 if migrating from legacy 43-lesson file)
+        is_legacy_43 = int(existing["metadata"].get("total_lessons", 42)) == 43
+        if lno == 32 and is_legacy_43:
             old_terms: list[dict[str, Any]] = []
             old_links = custom_links[32]
-        elif lno == 33:
+        elif lno == 33 and is_legacy_43:
             old_terms = [
                 *old_by_no.get(32, {}).get("glossary_seed", []),
                 *old_by_no.get(33, {}).get("glossary_seed", []),

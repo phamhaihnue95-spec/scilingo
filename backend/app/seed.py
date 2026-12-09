@@ -94,6 +94,8 @@ def seed_curriculum(db: Session, data_dir: Path) -> tuple[int, int, int]:
                 chapter_by_id[chapter.id] = chapter
                 chapters_created += 1
             else:
+                if chapter.code != ch_data["code"]:
+                    chapter.code = ch_data["code"]
                 if chapter.title_vi != ch_data["title_vi"]:
                     chapter.title_vi = ch_data["title_vi"]
                 if chapter.title_en != ch_data["title_en"]:

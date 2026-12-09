@@ -286,10 +286,14 @@ export function CurriculumQuestMap({ chapters, lessonStars, onSelectLesson }: Pr
                           <div className="line-clamp-2 text-xs font-extrabold text-slate-900">
                             {lesson.title_vi}
                           </div>
-                          <div className="mt-1 flex items-center justify-between text-[10px] font-semibold text-slate-500">
-                            <span>
-                              {lesson.term_count} từ
-                              {lesson.has_rich_content ? " · 45 BT & STEM" : ""}
+                          <div className="mt-1.5 flex flex-wrap items-center justify-between gap-1 text-[10px] font-semibold text-slate-500">
+                            <span className="flex items-center gap-1">
+                              <span>{lesson.term_count} từ</span>
+                              {lesson.has_rich_content && (
+                                <span className="rounded-full bg-indigo-600 px-1.5 py-0.5 text-[9px] font-extrabold text-white">
+                                  4 bước · 45 BT
+                                </span>
+                              )}
                             </span>
                             {lesson.integration_count > 0 && (
                               <span className="inline-flex items-center gap-0.5 text-sky-700">

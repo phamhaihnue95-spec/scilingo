@@ -16,9 +16,9 @@
   "chapters": [
     {
       "chapter_no": 1,
-      "code": "CHUONG_I",
-      "title_vi": "Chương I. Mở đầu",
-      "title_en": "Chapter I. Scientific Inquiry Skills",
+      "code": "MO_DAU",
+      "title_vi": "Mở đầu",
+      "title_en": "Introduction",
       "discipline": "general_lab",
       "lessons": [
         {
@@ -102,9 +102,9 @@
     },
     {
       "chapter_no": 2,
-      "code": "CHUONG_II",
-      "title_vi": "Chương II. Nguyên tử. Bảng tuần hoàn các nguyên tố hóa học",
-      "title_en": "Chapter II. Atoms and the Periodic Table (IUPAC)",
+      "code": "CHUONG_I",
+      "title_vi": "Chương I. Nguyên tử và bảng tuần hoàn",
+      "title_en": "Chapter I. Atoms and the Periodic Table (IUPAC)",
       "discipline": "chemistry",
       "lessons": [
         {
@@ -292,9 +292,9 @@
     },
     {
       "chapter_no": 3,
-      "code": "CHUONG_III",
-      "title_vi": "Chương III. Phân tử. Liên kết hóa học",
-      "title_en": "Chapter III. Molecules and Chemical Bonding",
+      "code": "CHUONG_II",
+      "title_vi": "Chương II. Phân tử và liên kết hóa học",
+      "title_en": "Chapter II. Molecules and Bonding",
       "discipline": "chemistry",
       "lessons": [
         {
@@ -471,9 +471,9 @@
     },
     {
       "chapter_no": 4,
-      "code": "CHUONG_IV",
-      "title_vi": "Chương IV. Tốc độ",
-      "title_en": "Chapter IV. Speed of Motion (SI)",
+      "code": "CHUONG_III",
+      "title_vi": "Chương III. Tốc độ",
+      "title_en": "Chapter III. Speed (SI)",
       "discipline": "physics",
       "lessons": [
         {
@@ -737,9 +737,9 @@
     },
     {
       "chapter_no": 5,
-      "code": "CHUONG_V",
-      "title_vi": "Chương V. Âm thanh",
-      "title_en": "Chapter V. Sound Waves",
+      "code": "CHUONG_IV",
+      "title_vi": "Chương IV. Âm thanh",
+      "title_en": "Chapter IV. Sound",
       "discipline": "physics",
       "lessons": [
         {
@@ -930,9 +930,9 @@
     },
     {
       "chapter_no": 6,
-      "code": "CHUONG_VI",
-      "title_vi": "Chương VI. Ánh sáng",
-      "title_en": "Chapter VI. Light and Reflection",
+      "code": "CHUONG_V",
+      "title_vi": "Chương V. Ánh sáng",
+      "title_en": "Chapter V. Light",
       "discipline": "physics",
       "lessons": [
         {
@@ -1109,9 +1109,9 @@
     },
     {
       "chapter_no": 7,
-      "code": "CHUONG_VII",
-      "title_vi": "Chương VII. Từ",
-      "title_en": "Chapter VII. Magnetism and Electromagnets",
+      "code": "CHUONG_VI",
+      "title_vi": "Chương VI. Từ",
+      "title_en": "Chapter VI. Magnetism",
       "discipline": "physics",
       "lessons": [
         {
@@ -1309,9 +1309,9 @@
     },
     {
       "chapter_no": 8,
-      "code": "CHUONG_VIII",
-      "title_vi": "Chương VIII. Trao đổi chất và chuyển hóa năng lượng ở sinh vật",
-      "title_en": "Chapter VIII. Metabolism and Energy Conversion in Organisms",
+      "code": "CHUONG_VII",
+      "title_vi": "Chương VII. Trao đổi chất và chuyển hóa năng lượng",
+      "title_en": "Chapter VII. Matter and Energy in Organisms",
       "discipline": "biology",
       "lessons": [
         {
@@ -2065,9 +2065,9 @@
     },
     {
       "chapter_no": 9,
-      "code": "CHUONG_IX",
-      "title_vi": "Chương IX. Cảm ứng ở sinh vật",
-      "title_en": "Chapter IX. Sensitivity, Tropisms and Behaviour",
+      "code": "CHUONG_VIII",
+      "title_vi": "Chương VIII. Cảm ứng ở sinh vật",
+      "title_en": "Chapter VIII. Responses in Organisms",
       "discipline": "biology",
       "lessons": [
         {
@@ -2283,9 +2283,9 @@
     },
     {
       "chapter_no": 10,
-      "code": "CHUONG_X",
-      "title_vi": "Chương X. Sinh trưởng và phát triển ở sinh vật",
-      "title_en": "Chapter X. Growth and Development in Organisms",
+      "code": "CHUONG_IX",
+      "title_vi": "Chương IX. Sinh trưởng và phát triển",
+      "title_en": "Chapter IX. Growth and Development",
       "discipline": "biology",
       "lessons": [
         {
@@ -2476,9 +2476,9 @@
     },
     {
       "chapter_no": 11,
-      "code": "CHUONG_XI",
-      "title_vi": "Chương XI. Sinh sản ở sinh vật và Cơ thể là thể thống nhất",
-      "title_en": "Chapter XI. Reproduction and Integration of the Organism",
+      "code": "CHUONG_X",
+      "title_vi": "Chương X. Sinh sản ở sinh vật và bài tổng kết",
+      "title_en": "Chapter X. Reproduction and Integration",
       "discipline": "biology",
       "lessons": [
         {

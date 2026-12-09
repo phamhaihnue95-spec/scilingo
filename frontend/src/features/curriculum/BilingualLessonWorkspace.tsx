@@ -1,5 +1,7 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
+  ArrowLeft,
+  ArrowRight,
   BookOpen,
   Check,
   CheckCircle2,
@@ -139,7 +141,7 @@ interface Props {
 export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
   const colCount = Math.max(3, content.stem.worksheet_columns.length);
   const [langMode, setLangMode] = useState<DisplayLangMode>("bilingual");
-  const [activeTab, setActiveTab] = useState<MainSectionTab>("core");
+  const [activeTab, setActiveTab] = useState<MainSectionTab>("vocab");
   const [practicePart, setPracticePart] = useState<PracticePartTab>("mcq");
   const [progress, setProgress] = useState<SavedLessonProgress>(() =>
     loadSavedProgress(content.grade, content.lesson_no, colCount)
@@ -149,6 +151,8 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
   const [copiedId, setCopiedId] = useState<string | null>(null);
 
   useEffect(() => {
+    setActiveTab("vocab");
+    setPracticePart("mcq");
     setProgress(loadSavedProgress(content.grade, content.lesson_no, colCount));
     setRevealedShort({});
     setRevealedExt({});
@@ -280,6 +284,14 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
     icon: typeof BookOpen;
   }> = [
     {
+      id: "vocab",
+      num: "01",
+      labelVi: "Từ vựng & IPA",
+      labelEn: "Vocabulary",
+      badge: `${content.vocabulary.length} từ khóa`,
+      icon: Languages,
+    },
+    {
       id: "core",
       num: "02",
       labelVi: "Kiến thức cần nhớ",
@@ -288,19 +300,11 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
       icon: BookOpen,
     },
     {
-      id: "vocab",
-      num: "01",
-      labelVi: "Từ vựng & IPA",
-      labelEn: "Vocabulary",
-      badge: `${content.vocabulary.length} trọng tâm`,
-      icon: Languages,
-    },
-    {
       id: "practice",
       num: "03",
       labelVi: "Bài tập thực hành",
       labelEn: "Practice",
-      badge: `${answeredCount}/${totalPractice}`,
+      badge: `${answeredCount}/${totalPractice} câu`,
       icon: ClipboardCheck,
     },
     {
@@ -308,60 +312,81 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
       num: "04",
       labelVi: "Vận dụng, STEM & Nghề",
       labelEn: "STEM & Careers",
+      badge: "Phiếu nhóm",
       icon: FlaskConical,
     },
   ];
 
+  const activeTabIndex = mainTabs.findIndex((t) => t.id === activeTab);
+  const prevTab = activeTabIndex > 0 ? mainTabs[activeTabIndex - 1] : null;
+  const nextTab = activeTabIndex < mainTabs.length - 1 ? mainTabs[activeTabIndex + 1] : null;
+
+  const jumpToTab = (tabId: MainSectionTab) => {
+    playClickSound();
+    setActiveTab(tabId);
+    window.scrollTo({ top: 180, behavior: "smooth" });
+  };
+
   return (
     <div className="space-y-5">
-      {/* Unified Bilingual Navigation & Language Mode Bar */}
-      <div className="rounded-2xl border border-indigo-200/80 bg-white p-4 shadow-sm">
-        <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
-          <div className="flex flex-wrap items-center gap-2">
-            <span className="inline-flex items-center gap-1.5 rounded-full bg-indigo-100 px-3 py-1 text-xs font-extrabold text-indigo-800">
-              <Sparkles className="h-3.5 w-3.5" />
-              Bài học Song ngữ KHTN {content.grade}
-            </span>
-            <span className="text-xs font-medium text-slate-500">
-              {content.kicker_vi} · {content.kicker_en}
-            </span>
-          </div>
+      {/* Prominent 4-Step Bilingual Lesson Roadmap Header */}
+      <div className="overflow-hidden rounded-3xl border-2 border-indigo-200 bg-white shadow-md">
+        <div className="bg-gradient-to-r from-indigo-600 via-sky-600 to-teal-500 px-5 py-4 text-white">
+          <div className="flex flex-col gap-3 lg:flex-row lg:items-center lg:justify-between">
+            <div className="space-y-1">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-amber-300 px-3 py-0.5 text-[11px] font-black uppercase tracking-wide text-slate-900 shadow-sm">
+                  <Sparkles className="h-3.5 w-3.5" />
+                  Lộ trình bài học song ngữ KHTN {content.grade}
+                </span>
+                <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-xs font-bold text-white backdrop-blur-sm">
+                  {content.kicker_vi} · {content.kicker_en}
+                </span>
+              </div>
+              <p className="text-xs text-sky-50">
+                Học lần lượt từ <strong>01 Từ vựng</strong> → <strong>02 Kiến thức cần nhớ</strong>{" "}
+                → <strong>03 Bài tập (45 câu)</strong> → <strong>04 Vận dụng, STEM &amp; Nghề</strong>
+                .
+              </p>
+            </div>
 
-          <div
-            role="group"
-            aria-label="Chế độ hiển thị ngôn ngữ"
-            className="inline-flex self-start rounded-xl border border-slate-200 bg-slate-50 p-1 text-xs font-bold"
-          >
-            {(
-              [
-                { id: "bilingual", label: "Song ngữ VI + EN" },
-                { id: "vi", label: "Tiếng Việt" },
-                { id: "en", label: "English Only" },
-              ] as const
-            ).map((opt) => (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => {
-                  playClickSound();
-                  setLangMode(opt.id);
-                }}
-                className={`rounded-lg px-2.5 py-1.5 transition ${
-                  langMode === opt.id
-                    ? "bg-indigo-600 text-white shadow-sm"
-                    : "text-slate-600 hover:bg-white hover:text-slate-900"
-                }`}
-              >
-                {opt.label}
-              </button>
-            ))}
+            <div
+              role="group"
+              aria-label="Chế độ hiển thị ngôn ngữ"
+              className="inline-flex self-start rounded-xl bg-white/15 p-1 text-xs font-bold backdrop-blur-sm"
+            >
+              {(
+                [
+                  { id: "bilingual", label: "Song ngữ VI + EN" },
+                  { id: "vi", label: "Tiếng Việt" },
+                  { id: "en", label: "English Only" },
+                ] as const
+              ).map((opt) => (
+                <button
+                  key={opt.id}
+                  type="button"
+                  onClick={() => {
+                    playClickSound();
+                    setLangMode(opt.id);
+                  }}
+                  className={`rounded-lg px-2.5 py-1.5 transition ${
+                    langMode === opt.id
+                      ? "bg-white text-indigo-700 shadow-sm"
+                      : "text-white/90 hover:bg-white/15 hover:text-white"
+                  }`}
+                >
+                  {opt.label}
+                </button>
+              ))}
+            </div>
           </div>
         </div>
 
-        <div className="mt-3 grid grid-cols-2 gap-2 lg:grid-cols-4">
-          {mainTabs.map((tab) => {
+        <div className="grid grid-cols-2 gap-2.5 bg-slate-50/80 p-3.5 lg:grid-cols-4">
+          {mainTabs.map((tab, idx) => {
             const Icon = tab.icon;
             const active = activeTab === tab.id;
+            const completed = idx < activeTabIndex;
             return (
               <button
                 key={tab.id}
@@ -370,28 +395,42 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                   playClickSound();
                   setActiveTab(tab.id);
                 }}
-                className={`flex items-start gap-2.5 rounded-xl border p-3 text-left transition ${
+                className={`relative flex items-start gap-2.5 rounded-2xl border-2 p-3 text-left transition ${
                   active
-                    ? "border-indigo-500 bg-gradient-to-br from-indigo-50 via-sky-50 to-white shadow-sm"
-                    : "border-slate-200 bg-white hover:border-indigo-300 hover:bg-slate-50"
+                    ? "border-indigo-500 bg-white shadow-md ring-2 ring-indigo-200/80"
+                    : completed
+                      ? "border-teal-200 bg-teal-50/40 hover:border-indigo-300 hover:bg-white"
+                      : "border-slate-200 bg-white/90 hover:border-indigo-300 hover:bg-white"
                 }`}
               >
                 <div
-                  className={`flex h-9 w-9 shrink-0 items-center justify-center rounded-xl text-xs font-extrabold ${
+                  className={`flex h-10 w-10 shrink-0 flex-col items-center justify-center rounded-xl text-xs font-black ${
                     active
-                      ? "bg-indigo-600 text-white shadow-sm"
-                      : "bg-slate-100 text-slate-600"
+                      ? "bg-gradient-to-br from-indigo-600 to-sky-500 text-white shadow-sm"
+                      : completed
+                        ? "bg-teal-600 text-white"
+                        : "bg-slate-100 text-slate-600"
                   }`}
                 >
                   <Icon className="h-4 w-4" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center justify-between gap-1">
-                    <span className="text-[10px] font-extrabold uppercase tracking-wider text-indigo-600">
-                      Phần {tab.num}
+                    <span
+                      className={`text-[10px] font-black uppercase tracking-wider ${
+                        active ? "text-indigo-600" : "text-slate-500"
+                      }`}
+                    >
+                      Bước {tab.num}
                     </span>
                     {tab.badge && (
-                      <span className="rounded-full bg-slate-100 px-1.5 py-0.5 text-[10px] font-bold text-slate-600">
+                      <span
+                        className={`rounded-full px-1.5 py-0.5 text-[10px] font-bold ${
+                          active
+                            ? "bg-indigo-100 text-indigo-800"
+                            : "bg-slate-100 text-slate-600"
+                        }`}
+                      >
                         {tab.badge}
                       </span>
                     )}
@@ -399,7 +438,9 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                   <div className="truncate text-xs font-extrabold text-slate-900 sm:text-sm">
                     {tab.labelVi}
                   </div>
-                  <div className="truncate text-[11px] text-slate-500">{tab.labelEn}</div>
+                  <div className="truncate text-[11px] font-medium text-slate-500">
+                    {tab.labelEn}
+                  </div>
                 </div>
               </button>
             );
@@ -1412,6 +1453,42 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
           )}
         </div>
       )}
+      {/* Guided 01 -> 02 -> 03 -> 04 Stepper Footer */}
+      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-indigo-100 bg-gradient-to-r from-slate-50 via-white to-indigo-50/70 p-4 shadow-sm">
+        <div>
+          {prevTab ? (
+            <button
+              type="button"
+              onClick={() => jumpToTab(prevTab.id)}
+              className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white px-4 py-2 text-xs font-bold text-slate-700 shadow-sm hover:bg-slate-50 sm:text-sm"
+            >
+              <ArrowLeft className="h-4 w-4" />
+              Quay lại Bước {prevTab.num}: {prevTab.labelVi}
+            </button>
+          ) : (
+            <span className="text-xs font-semibold text-slate-500">
+              Bước 01/04 · Hoàn thành từ vựng để chuyển sang Kiến thức cần nhớ
+            </span>
+          )}
+        </div>
+        <div>
+          {nextTab ? (
+            <button
+              type="button"
+              onClick={() => jumpToTab(nextTab.id)}
+              className="btn-tactile inline-flex items-center gap-2 rounded-xl border-indigo-800 bg-gradient-to-r from-indigo-600 to-sky-500 px-4 py-2 text-xs font-extrabold text-white shadow hover:opacity-95 sm:text-sm"
+            >
+              Tiếp tục Bước {nextTab.num}: {nextTab.labelVi}
+              <ArrowRight className="h-4 w-4" />
+            </button>
+          ) : (
+            <span className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-100 px-3.5 py-2 text-xs font-extrabold text-emerald-800">
+              <CheckCircle2 className="h-4 w-4" />
+              Đã hoàn thành đủ 4 bước của Bài {content.lesson_no}!
+            </span>
+          )}
+        </div>
+      </div>
     </div>
   );
 }
