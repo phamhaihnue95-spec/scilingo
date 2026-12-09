@@ -34,10 +34,12 @@ def test_settings_parses_csv_and_json_cors_origins() -> None:
 
 def test_default_cors_and_render_yaml_use_cloudflare_worker_origin() -> None:
     default_settings = Settings()
+    assert "https://scilingo-edu.pages.dev" in default_settings.cors_origins
     assert "https://khtn.scilingo-edu.workers.dev" in default_settings.cors_origins
     assert all("phamhaihnue95-spec" not in origin for origin in default_settings.cors_origins)
 
     render_text = (REPO_ROOT / "render.yaml").read_text(encoding="utf-8")
+    assert "https://scilingo-edu.pages.dev" in render_text
     assert "https://khtn.scilingo-edu.workers.dev" in render_text
     assert "phamhaihnue95-spec" not in render_text
 
@@ -49,4 +51,5 @@ def test_production_deploy_files_exist() -> None:
     assert (REPO_ROOT / "backend" / "entrypoint.sh").is_file()
     assert (REPO_ROOT / ".github" / "workflows" / "deploy-cloudflare.yml").is_file()
     assert (REPO_ROOT / "scripts" / "deploy_cloudflare_worker.mjs").is_file()
+    assert (REPO_ROOT / "scripts" / "deploy_cloudflare_pages.mjs").is_file()
     assert not (REPO_ROOT / ".github" / "workflows" / "deploy-pages.yml").exists()

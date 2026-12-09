@@ -46,6 +46,7 @@ class Settings(BaseSettings):
     cors_origins: Annotated[list[str], NoDecode] = [
         "http://localhost:5173",
         "http://127.0.0.1:5173",
+        "https://scilingo-edu.pages.dev",
         "https://khtn.scilingo-edu.workers.dev",
     ]
     data_dir: Path = REPO_ROOT / "data"

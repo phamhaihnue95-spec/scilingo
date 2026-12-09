@@ -28,9 +28,13 @@ def create_app() -> FastAPI:
         ),
     )
 
+    allowed_origins = list(
+        dict.fromkeys([*settings.cors_origins, "https://scilingo-edu.pages.dev"])
+    )
     app.add_middleware(
         CORSMiddleware,
-        allow_origins=settings.cors_origins,
+        allow_origins=allowed_origins,
+        allow_origin_regex=r"^https://[a-z0-9-]+\.scilingo-edu\.pages\.dev$",
         allow_credentials=True,
         allow_methods=["*"],
         allow_headers=["*"],
