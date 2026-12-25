@@ -54,12 +54,11 @@ class Settings(BaseSettings):
     @field_validator("database_url", mode="before")
     @classmethod
     def _normalize_database_url(cls, value: str) -> str:
-        """Convert Render/Heroku postgres:// or postgresql:// URLs to psycopg v3 dialect."""
-        raw = str(value).strip()
-        if raw.startswith("postgres://"):
-            return "postgresql+psycopg://" + raw.removeprefix("postgres://")
-        if raw.startswith("postgresql://"):
-            return "postgresql+psycopg://" + raw.removeprefix("postgresql://")
+        """Convert Render/Heroku/Supabase postgres URLs to psycopg v3 dialect."""
+        raw = str(value).strip().strip('"').strip("'")
+        for prefix in ("postgres://", "postgresql://", "postgresql+psycopg2://"):
+            if raw.startswith(prefix):
+                return "postgresql+psycopg://" + raw.removeprefix(prefix)
         return raw
 
     @field_validator("cors_origins", mode="before")

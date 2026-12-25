@@ -6,6 +6,7 @@ from collections.abc import Generator
 from typing import Any
 
 from sqlalchemy import Engine, create_engine, event
+from sqlalchemy.engine import make_url
 from sqlalchemy.orm import DeclarativeBase, Session, sessionmaker
 
 from app.core.config import get_settings
@@ -20,6 +21,36 @@ SCHEMA_TRANSLATION_MAP: dict[str, str | None] = {
 
 class Base(DeclarativeBase):
     """Shared declarative base for all Bounded Context ORM models."""
+
+
+def build_postgres_engine_kwargs(database_url: str, kwargs: dict[str, Any]) -> dict[str, Any]:
+    """Build SQLAlchemy engine kwargs hardened for Supabase poolers and SSL."""
+    engine_kwargs = dict(kwargs)
+    connect_args = dict(engine_kwargs.pop("connect_args", None) or {})
+    parsed = make_url(database_url)
+    host = (parsed.host or "").lower()
+    port = parsed.port
+    query = parsed.query
+
+    connect_args.setdefault("connect_timeout", 10)
+
+    is_supabase = host.endswith(".supabase.co") or host.endswith(".supabase.com")
+    if is_supabase and "sslmode" not in query and "sslmode" not in connect_args:
+        connect_args["sslmode"] = "require"
+
+    is_pooler = "pooler.supabase.com" in host or port == 6543
+    if is_pooler and "prepare_threshold" not in connect_args:
+        connect_args["prepare_threshold"] = None
+
+    engine_kwargs.setdefault("pool_pre_ping", True)
+    if "poolclass" not in engine_kwargs:
+        engine_kwargs.setdefault("pool_size", 5)
+        engine_kwargs.setdefault("max_overflow", 5)
+        engine_kwargs.setdefault("pool_recycle", 300)
+        engine_kwargs.setdefault("pool_timeout", 20)
+
+    engine_kwargs["connect_args"] = connect_args
+    return engine_kwargs
 
 
 def create_engine_for_url(database_url: str, **kwargs: Any) -> Engine:
@@ -37,7 +68,7 @@ def create_engine_for_url(database_url: str, **kwargs: Any) -> Engine:
 
         return engine
 
-    return create_engine(database_url, pool_pre_ping=True, **kwargs)
+    return create_engine(database_url, **build_postgres_engine_kwargs(database_url, kwargs))
 
 
 _engine: Engine | None = None
