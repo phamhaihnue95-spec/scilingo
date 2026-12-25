@@ -83,6 +83,16 @@ const AUTH_NO_RETRY_PATHS = new Set([
 
 export const AUTH_EXPIRED_EVENT = "scilingo:auth-expired";
 export const API_COLD_START_EVENT = "scilingo:cold-start";
+export const API_UNREACHABLE_EVENT = "scilingo:api-unreachable";
+
+interface RequestBehaviorOptions {
+  silent?: boolean;
+  timeoutMs?: number;
+}
+
+const DEFAULT_REQUEST_TIMEOUT_MS = 35000;
+const COLD_START_DELAY_MS = 4000;
+const TIMEOUT_ERROR_MESSAGE = "Máy chủ phản hồi quá lâu (hết thời gian chờ). Vui lòng thử lại.";
 
 let slowRequestCount = 0;
 let refreshPromise: Promise<string | null> | null = null;
@@ -110,6 +120,11 @@ function emitColdStart(active: boolean): void {
   window.dispatchEvent(new CustomEvent(API_COLD_START_EVENT, { detail: { active } }));
 }
 
+function emitApiUnreachable(message: string | null): void {
+  if (typeof window === "undefined") return;
+  window.dispatchEvent(new CustomEvent(API_UNREACHABLE_EVENT, { detail: { message } }));
+}
+
 function emitAuthExpired(): void {
   if (typeof window === "undefined") return;
   window.dispatchEvent(new CustomEvent(AUTH_EXPIRED_EVENT));
@@ -119,24 +134,62 @@ function sleep(ms: number): Promise<void> {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-async function fetchWithColdStartTracking(url: string, init: RequestInit): Promise<Response> {
+async function fetchWithColdStartTracking(
+  url: string,
+  init: RequestInit,
+  options: RequestBehaviorOptions = {}
+): Promise<Response> {
+  const silent = Boolean(options.silent);
+  const timeoutMs = options.timeoutMs ?? DEFAULT_REQUEST_TIMEOUT_MS;
   let markedSlow = false;
-  const timer =
-    typeof window !== "undefined"
+  let abortedByTimeout = false;
+
+  const controller = new AbortController();
+  const externalSignal = init.signal;
+  const onExternalAbort = () => controller.abort();
+  if (externalSignal) {
+    if (externalSignal.aborted) {
+      controller.abort();
+    } else {
+      externalSignal.addEventListener("abort", onExternalAbort, { once: true });
+    }
+  }
+
+  const slowTimer =
+    !silent && typeof window !== "undefined"
       ? window.setTimeout(() => {
           markedSlow = true;
           slowRequestCount += 1;
           if (slowRequestCount === 1) {
             emitColdStart(true);
           }
-        }, 3500)
+        }, COLD_START_DELAY_MS)
+      : undefined;
+
+  const timeoutTimer =
+    typeof window !== "undefined"
+      ? window.setTimeout(() => {
+          abortedByTimeout = true;
+          controller.abort();
+        }, timeoutMs)
       : undefined;
 
   try {
-    return await fetch(url, init);
+    return await fetch(url, { ...init, signal: controller.signal });
+  } catch (err) {
+    if (abortedByTimeout) {
+      throw new Error(TIMEOUT_ERROR_MESSAGE);
+    }
+    throw err;
   } finally {
-    if (timer !== undefined) {
-      window.clearTimeout(timer);
+    if (slowTimer !== undefined) {
+      window.clearTimeout(slowTimer);
+    }
+    if (timeoutTimer !== undefined) {
+      window.clearTimeout(timeoutTimer);
+    }
+    if (externalSignal) {
+      externalSignal.removeEventListener("abort", onExternalAbort);
     }
     if (markedSlow) {
       slowRequestCount = Math.max(0, slowRequestCount - 1);
@@ -147,23 +200,69 @@ async function fetchWithColdStartTracking(url: string, init: RequestInit): Promi
   }
 }
 
-async function fetchWithColdStartAndRetry(url: string, init: RequestInit): Promise<Response> {
+async function fetchWithColdStartAndRetry(
+  url: string,
+  init: RequestInit,
+  options: RequestBehaviorOptions = {}
+): Promise<Response> {
   const method = (init.method ?? "GET").toUpperCase();
   const canRetry = method === "GET";
+  const silent = Boolean(options.silent);
+
+  const reportServerUnavailable = (status?: number) => {
+    if (silent) return;
+    if (status === 502 || status === 503 || status === 504) {
+      emitApiUnreachable(
+        `Máy chủ SciLingo tạm thời chưa sẵn sàng (HTTP ${status}). Vui lòng thử lại sau ít giây.`
+      );
+      return;
+    }
+    emitApiUnreachable(
+      "Không thể kết nối tới máy chủ SciLingo. Vui lòng kiểm tra mạng hoặc bấm Thử lại."
+    );
+  };
+
+  let res: Response;
   try {
-    const res = await fetchWithColdStartTracking(url, init);
+    res = await fetchWithColdStartTracking(url, init, options);
     if (canRetry && (res.status === 502 || res.status === 503 || res.status === 504)) {
       await sleep(1800);
-      return await fetchWithColdStartTracking(url, init);
+      res = await fetchWithColdStartTracking(url, init, options);
     }
-    return res;
   } catch (err) {
+    const isTimeout = err instanceof Error && err.message === TIMEOUT_ERROR_MESSAGE;
     if (canRetry && err instanceof TypeError) {
       await sleep(1800);
-      return await fetchWithColdStartTracking(url, init);
+      try {
+        res = await fetchWithColdStartTracking(url, init, options);
+      } catch (retryErr) {
+        if (!silent) {
+          emitApiUnreachable(
+            retryErr instanceof Error && retryErr.message === TIMEOUT_ERROR_MESSAGE
+              ? retryErr.message
+              : "Không thể kết nối tới máy chủ SciLingo. Vui lòng kiểm tra mạng hoặc bấm Thử lại."
+          );
+        }
+        throw retryErr;
+      }
+    } else {
+      if (isTimeout) {
+        if (!silent) emitApiUnreachable(TIMEOUT_ERROR_MESSAGE);
+      } else if (err instanceof TypeError) {
+        reportServerUnavailable();
+      }
+      throw err;
     }
-    throw err;
   }
+
+  if (!silent) {
+    if (res.ok) {
+      emitApiUnreachable(null);
+    } else if (res.status === 502 || res.status === 503 || res.status === 504) {
+      reportServerUnavailable(res.status);
+    }
+  }
+  return res;
 }
 
 export async function refreshAccessToken(): Promise<string | null> {
@@ -231,7 +330,12 @@ async function downloadCsvFile(path: string, filename: string): Promise<void> {
   URL.revokeObjectURL(objectUrl);
 }
 
-async function request<T>(path: string, init: RequestInit = {}, retried = false): Promise<T> {
+async function request<T>(
+  path: string,
+  init: RequestInit = {},
+  retried = false,
+  options: RequestBehaviorOptions = {}
+): Promise<T> {
   const headers = new Headers(init.headers);
   if (!headers.has("Content-Type") && init.body) {
     headers.set("Content-Type", "application/json");
@@ -241,14 +345,14 @@ async function request<T>(path: string, init: RequestInit = {}, retried = false)
     headers.set("Authorization", `Bearer ${token}`);
   }
 
-  const res = await fetchWithColdStartAndRetry(`${API_BASE}${path}`, { ...init, headers });
+  const res = await fetchWithColdStartAndRetry(`${API_BASE}${path}`, { ...init, headers }, options);
   const basePath = path.split("?")[0];
   if (res.status === 401 && !retried && token && !AUTH_NO_RETRY_PATHS.has(basePath)) {
     const newAccessToken = await refreshAccessToken();
     if (newAccessToken) {
       const retryHeaders = new Headers(init.headers);
       retryHeaders.delete("Authorization");
-      return request<T>(path, { ...init, headers: retryHeaders }, true);
+      return request<T>(path, { ...init, headers: retryHeaders }, true, options);
     }
   }
 
@@ -1050,10 +1154,15 @@ export const api = {
     device_type: "mobile" | "tablet" | "desktop";
     referrer?: string | null;
   }): Promise<{ status: string; id: string }> {
-    return request<{ status: string; id: string }>("/analytics/track", {
-      method: "POST",
-      body: JSON.stringify(payload),
-    });
+    return request<{ status: string; id: string }>(
+      "/analytics/track",
+      {
+        method: "POST",
+        body: JSON.stringify(payload),
+      },
+      false,
+      { silent: true, timeoutMs: 8000 }
+    );
   },
 
   cmsGetTraffic(days = 14): Promise<CmsTrafficAnalytics> {

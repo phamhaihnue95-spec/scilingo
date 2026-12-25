@@ -17,6 +17,7 @@ import {
 
 import {
   API_COLD_START_EVENT,
+  API_UNREACHABLE_EVENT,
   AUTH_EXPIRED_EVENT,
   api,
   clearAuthTokens,
@@ -98,6 +99,8 @@ export function App() {
   const [selectedGrade, setSelectedGrade] = useState<GradeLevel>(() => getSavedGrade());
   const [soundOn, setSoundOn] = useState<boolean>(() => isSoundEnabled());
   const [isColdStarting, setIsColdStarting] = useState(false);
+  const [coldStartDismissed, setColdStartDismissed] = useState(false);
+  const [apiErrorNotice, setApiErrorNotice] = useState<string | null>(null);
   const [authNotice, setAuthNotice] = useState<string | null>(null);
 
   const handleGradeChange = (nextGrade: GradeLevel) => {
@@ -133,7 +136,15 @@ export function App() {
   useEffect(() => {
     const onColdStart = (ev: Event) => {
       const detail = (ev as CustomEvent<{ active?: boolean }>).detail;
-      setIsColdStarting(Boolean(detail?.active));
+      const active = Boolean(detail?.active);
+      setIsColdStarting(active);
+      if (active) {
+        setColdStartDismissed(false);
+      }
+    };
+    const onApiUnreachable = (ev: Event) => {
+      const detail = (ev as CustomEvent<{ message?: string | null }>).detail;
+      setApiErrorNotice(detail?.message ?? null);
     };
     const onAuthExpired = () => {
       setSession((prev) => {
@@ -144,9 +155,11 @@ export function App() {
       });
     };
     window.addEventListener(API_COLD_START_EVENT, onColdStart);
+    window.addEventListener(API_UNREACHABLE_EVENT, onApiUnreachable);
     window.addEventListener(AUTH_EXPIRED_EVENT, onAuthExpired);
     return () => {
       window.removeEventListener(API_COLD_START_EVENT, onColdStart);
+      window.removeEventListener(API_UNREACHABLE_EVENT, onApiUnreachable);
       window.removeEventListener(AUTH_EXPIRED_EVENT, onAuthExpired);
     };
   }, []);
@@ -462,12 +475,44 @@ export function App() {
           </div>
         </header>
 
-        {(isColdStarting || authNotice) && (
+        {((isColdStarting && !coldStartDismissed) || apiErrorNotice || authNotice) && (
           <div className="mx-auto mt-3 flex w-full max-w-6xl flex-col gap-2 px-3 sm:px-6">
-            {isColdStarting && (
-              <div className="flex items-center gap-2 rounded-2xl border border-amber-200 bg-amber-50/90 px-4 py-2.5 text-xs font-semibold text-amber-800 shadow-sm">
-                <Loader2 className="h-4 w-4 shrink-0 animate-spin text-amber-600" />
-                <span>Đang đánh thức máy chủ SciLingo... vui lòng chờ vài giây.</span>
+            {isColdStarting && !coldStartDismissed && (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-amber-200 bg-amber-50/90 px-4 py-2.5 text-xs font-semibold text-amber-800 shadow-sm">
+                <div className="flex items-center gap-2">
+                  <Loader2 className="h-4 w-4 shrink-0 animate-spin text-amber-600" />
+                  <span>
+                    Đang đánh thức máy chủ SciLingo... (có thể mất 20–40 giây nếu máy chủ vừa ngủ)
+                  </span>
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setColdStartDismissed(true)}
+                  className="rounded-lg px-2 py-1 text-amber-700 hover:bg-amber-100"
+                >
+                  Đóng
+                </button>
+              </div>
+            )}
+            {apiErrorNotice && !isColdStarting && (
+              <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-orange-200 bg-orange-50 px-4 py-2.5 text-xs font-semibold text-orange-900 shadow-sm">
+                <span>{apiErrorNotice}</span>
+                <div className="flex items-center gap-2">
+                  <button
+                    type="button"
+                    onClick={() => window.location.reload()}
+                    className="rounded-lg bg-orange-600 px-3 py-1 font-bold text-white hover:bg-orange-700"
+                  >
+                    Thử lại
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setApiErrorNotice(null)}
+                    className="rounded-lg px-2 py-1 text-orange-700 hover:bg-orange-100"
+                  >
+                    Đóng
+                  </button>
+                </div>
               </div>
             )}
             {authNotice && (
