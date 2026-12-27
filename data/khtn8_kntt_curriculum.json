@@ -1,50 +1,113 @@
 {
   "metadata": {
-    "subject": "Khoa học tự nhiên",
-    "subject_en": "Natural Sciences",
     "grade": 8,
     "textbook_series": "Kết nối tri thức với cuộc sống",
-    "publisher": "Nhà xuất bản Giáo dục Việt Nam",
     "legal_basis": [
-      "Thông tư 32/2018/TT-BGDĐT",
-      "Quyết định 3588/QĐ-BGDĐT",
-      "Thông tư 94/2026/TT-BGDĐT",
-      "Công văn 5208/BGDĐT-GDPT"
+      "Thông tư 32/2018/TT-BGDĐT (CT GDPT 2018 môn KHTN)",
+      "Công văn 5208/BGDĐT-GDPT (Dạy học tích hợp KHTN)",
+      "Thông tư 94/2026/TT-BGDĐT (Dạy học song ngữ/tiếng Anh)"
     ],
-    "total_lessons": 47
+    "total_chapters": 9,
+    "total_lessons": 47,
+    "source_book": "data/SciLingo_KHTN8_Viet_Anh.docx"
   },
   "chapters": [
     {
-      "chapter_no": 0,
+      "chapter_no": 1,
       "code": "MO_DAU",
       "title_vi": "Mở đầu",
-      "title_en": "Introduction to Laboratory Safety & Equipment",
+      "title_en": "Introduction",
       "discipline": "general_lab",
       "lessons": [
         {
           "lesson_no": 1,
           "title_vi": "Sử dụng một số hóa chất, thiết bị cơ bản trong phòng thí nghiệm",
-          "title_en": "Using Basic Chemicals and Laboratory Equipment",
+          "title_en": "Laboratory chemicals and equipment",
           "discipline": "general_lab",
           "is_practical": true,
+          "summary_vi": "Đọc nhãn, chọn dụng cụ đúng chức năng và ghi đơn vị. Khi đo thể tích nước, để ống đong thẳng và đọc đáy mặt khum ngang tầm mắt. Thao tác với hoá chất dưới hướng dẫn của giáo viên.",
+          "summary_en": "Read labels, select suitable equipment and record units. Read the bottom of the water meniscus at eye level with the cylinder upright. Follow teacher instructions when handling chemicals.",
           "integration_links": [
-            { "target_lesson_no": 8, "note_vi": "An toàn hóa chất áp dụng trực tiếp khi pha loãng và sử dụng Acid." },
-            { "target_lesson_no": 25, "note_vi": "Quy tắc an toàn điện áp dụng khi đo bằng ammeter và voltmeter." }
+            {
+              "target_lesson_no": 8,
+              "note_vi": "An toàn hóa chất áp dụng trực tiếp khi pha loãng và sử dụng Acid."
+            },
+            {
+              "target_lesson_no": 25,
+              "note_vi": "Quy tắc an toàn điện áp dụng khi đo bằng ammeter và voltmeter."
+            }
           ],
           "glossary_seed": [
-            { "en": "Laboratory", "vi": "Phòng thí nghiệm", "ipa": "/ˈlæb.rə.tɔːr.i/", "symbol_or_formula": "", "note": "Thường viết tắt là Lab" },
-            { "en": "Test tube", "vi": "Ống nghiệm", "ipa": "/ˈtest tjuːb/", "symbol_or_formula": "", "note": "" },
-            { "en": "Beaker", "vi": "Cốc thủy tinh chia vạch", "ipa": "/ˈbiː.kər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Conical flask", "vi": "Bình tam giác (bình nón)", "ipa": "/ˈkɒn.ɪ.kəl flɑːsk/", "symbol_or_formula": "", "note": "" },
-            { "en": "Graduated cylinder", "vi": "Ống đong", "ipa": "/ˈɡrædʒ.u.eɪ.tɪd ˈsɪl.ɪn.dər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Dropper", "vi": "Ống hút nhỏ giọt", "ipa": "/ˈdrɒp.ər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Hazard symbol", "vi": "Ký hiệu cảnh báo nguy hiểm", "ipa": "/ˈhæz.əd ˈsɪm.bəl/", "symbol_or_formula": "", "note": "Corrosive (ăn mòn), Flammable (dễ cháy), Toxic (độc)" }
+            {
+              "en": "Laboratory",
+              "vi": "Phòng thí nghiệm",
+              "ipa": "/ˈlæb.rə.tɔːr.i/",
+              "symbol_or_formula": "",
+              "note": "Thường viết tắt là Lab"
+            },
+            {
+              "en": "Test tube",
+              "vi": "Ống nghiệm",
+              "ipa": "/ˈtest tjuːb/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Beaker",
+              "vi": "Cốc thủy tinh chia vạch",
+              "ipa": "/ˈbiː.kər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Conical flask",
+              "vi": "Bình tam giác (bình nón)",
+              "ipa": "/ˈkɒn.ɪ.kəl flɑːsk/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Graduated cylinder",
+              "vi": "Ống đong",
+              "ipa": "/ˈɡrædʒ.u.eɪ.tɪd ˈsɪl.ɪn.dər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Dropper",
+              "vi": "Ống hút nhỏ giọt",
+              "ipa": "/ˈdrɒp.ər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Hazard symbol",
+              "vi": "Ký hiệu cảnh báo nguy hiểm",
+              "ipa": "/ˈhæz.əd ˈsɪm.bəl/",
+              "symbol_or_formula": "",
+              "note": "Corrosive (ăn mòn), Flammable (dễ cháy), Toxic (độc)"
+            },
+            {
+              "en": "Measuring cylinder",
+              "vi": "Ống đong",
+              "ipa": "/ˈmeʒ.ə.rɪŋ ˈsɪl.ɪn.dər/"
+            },
+            {
+              "en": "Safety goggles",
+              "vi": "Kính bảo hộ",
+              "ipa": "/ˈseɪf.ti ˈɡɒɡ.əlz/"
+            },
+            {
+              "en": "Chemical label",
+              "vi": "Nhãn hoá chất",
+              "ipa": "/ˈkem.ɪ.kəl ˈleɪ.bəl/"
+            }
           ]
         }
       ]
     },
     {
-      "chapter_no": 1,
+      "chapter_no": 2,
       "code": "CHUONG_I",
       "title_vi": "Chương I. Phản ứng hóa học",
       "title_en": "Chapter I. Chemical Reactions",
@@ -53,100 +116,357 @@
         {
           "lesson_no": 2,
           "title_vi": "Phản ứng hóa học",
-          "title_en": "Chemical Reactions",
+          "title_en": "Chemical reactions",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Biến đổi vật lí không tạo chất mới; phản ứng hoá học tạo sản phẩm do các nguyên tử sắp xếp lại. Khí, chất rắn mới, đổi màu hoặc nhiệt độ có thể là dấu hiệu; cần xét bối cảnh. Phản ứng toả nhiệt truyền năng lượng ra môi trường, phản ứng thu nhiệt nhận năng lượng.",
+          "summary_en": "A physical change forms no new substance. In reactions atoms rearrange. Gas, new solids, colour or temperature changes may provide evidence in context. Exothermic reactions transfer energy out; endothermic reactions take it in.",
           "integration_links": [
-            { "target_lesson_no": 26, "note_vi": "Phản ứng tỏa nhiệt và thu nhiệt liên hệ trực tiếp đến sự biến đổi năng lượng nhiệt." }
+            {
+              "target_lesson_no": 26,
+              "note_vi": "Phản ứng tỏa nhiệt và thu nhiệt liên hệ trực tiếp đến sự biến đổi năng lượng nhiệt."
+            }
           ],
           "glossary_seed": [
-            { "en": "Physical change", "vi": "Biến đổi vật lí", "ipa": "/ˈfɪz.ɪ.kəl tʃeɪndʒ/", "symbol_or_formula": "", "note": "Không tạo chất mới" },
-            { "en": "Chemical change", "vi": "Biến đổi hóa học", "ipa": "/ˈkem.ɪ.kəl tʃeɪndʒ/", "symbol_or_formula": "", "note": "Tạo thành chất mới" },
-            { "en": "Chemical reaction", "vi": "Phản ứng hóa học", "ipa": "/ˈkem.ɪ.kəl riˈæk.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Reactant", "vi": "Chất phản ứng (chất tham gia)", "ipa": "/riˈæk.tənt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Product", "vi": "Chất sản phẩm", "ipa": "/ˈprɒd.ʌkt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Exothermic reaction", "vi": "Phản ứng tỏa nhiệt", "ipa": "/ˌek.səʊˈθɜː.mɪk riˈæk.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Endothermic reaction", "vi": "Phản ứng thu nhiệt", "ipa": "/ˌen.dəʊˈθɜː.mɪk riˈæk.ʃən/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Physical change",
+              "vi": "Biến đổi vật lí",
+              "ipa": "/ˈfɪz.ɪ.kəl tʃeɪndʒ/",
+              "symbol_or_formula": "",
+              "note": "Không tạo chất mới"
+            },
+            {
+              "en": "Chemical change",
+              "vi": "Biến đổi hóa học",
+              "ipa": "/ˈkem.ɪ.kəl tʃeɪndʒ/",
+              "symbol_or_formula": "",
+              "note": "Tạo thành chất mới"
+            },
+            {
+              "en": "Chemical reaction",
+              "vi": "Phản ứng hóa học",
+              "ipa": "/ˈkem.ɪ.kəl riˈæk.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Reactant",
+              "vi": "Chất phản ứng (chất tham gia)",
+              "ipa": "/riˈæk.tənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Product",
+              "vi": "Chất sản phẩm",
+              "ipa": "/ˈprɒd.ʌkt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Exothermic reaction",
+              "vi": "Phản ứng tỏa nhiệt",
+              "ipa": "/ˌek.səʊˈθɜː.mɪk riˈæk.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Endothermic reaction",
+              "vi": "Phản ứng thu nhiệt",
+              "ipa": "/ˌen.dəʊˈθɜː.mɪk riˈæk.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Exothermic",
+              "vi": "Toả nhiệt",
+              "ipa": "/ˌek.səʊˈθɜː.mɪk/"
+            },
+            {
+              "en": "Endothermic",
+              "vi": "Thu nhiệt",
+              "ipa": "/ˌen.dəʊˈθɜː.mɪk/"
+            }
           ]
         },
         {
           "lesson_no": 3,
           "title_vi": "Mol và tỉ khối chất khí",
-          "title_en": "Mole and Relative Gas Density",
+          "title_en": "Moles and relative gas density",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "1 mol chứa khoảng 6,022 × 10²³ hạt xác định. n = m/M; ở 25 °C và 1 bar, thể tích mol khí xấp xỉ 24,79 L/mol. d(A/B) = M(A)/M(B); d(A/không khí) ≈ M(A)/29.",
+          "summary_en": "One mole contains about 6.022 × 10²³ specified entities. Use n = m/M. At 25 °C and 1 bar molar gas volume is about 24.79 L/mol. Compare molar masses to find relative gas density.",
           "integration_links": [
-            { "target_lesson_no": 13, "note_vi": "Khối lượng riêng của chất khí liên hệ mật thiết với khái niệm khối lượng riêng trong Vật lí." }
+            {
+              "target_lesson_no": 13,
+              "note_vi": "Khối lượng riêng của chất khí liên hệ mật thiết với khái niệm khối lượng riêng trong Vật lí."
+            }
           ],
           "glossary_seed": [
-            { "en": "Mole", "vi": "Mol", "ipa": "/məʊl/", "symbol_or_formula": "mol", "note": "1 mol chứa 6.022 × 10²³ hạt (hằng số Avogadro)" },
-            { "en": "Molar mass", "vi": "Khối lượng mol", "ipa": "/ˈməʊ.lər mæs/", "symbol_or_formula": "M (g/mol)", "note": "" },
-            { "en": "Molar volume", "vi": "Thể tích mol của chất khí", "ipa": "/ˈməʊ.lər ˈvɒl.juːm/", "symbol_or_formula": "24.79 L/mol (25°C, 1 bar)", "note": "Điều kiện chuẩn (đkc)" },
-            { "en": "Relative gas density", "vi": "Tỉ khối của chất khí", "ipa": "/ˈrel.ə.tɪv ɡæs ˈden.sɪ.ti/", "symbol_or_formula": "d_A/B = M_A / M_B", "note": "" }
+            {
+              "en": "Mole",
+              "vi": "Mol",
+              "ipa": "/məʊl/",
+              "symbol_or_formula": "mol",
+              "note": "1 mol chứa 6.022 × 10²³ hạt (hằng số Avogadro)"
+            },
+            {
+              "en": "Molar mass",
+              "vi": "Khối lượng mol",
+              "ipa": "/ˈməʊ.lər mæs/",
+              "symbol_or_formula": "M (g/mol)",
+              "note": ""
+            },
+            {
+              "en": "Molar volume",
+              "vi": "Thể tích mol của chất khí",
+              "ipa": "/ˈməʊ.lər ˈvɒl.juːm/",
+              "symbol_or_formula": "24.79 L/mol (25°C, 1 bar)",
+              "note": "Điều kiện chuẩn (đkc)"
+            },
+            {
+              "en": "Relative gas density",
+              "vi": "Tỉ khối của chất khí",
+              "ipa": "/ˈrel.ə.tɪv ɡæs ˈden.sɪ.ti/",
+              "symbol_or_formula": "d_A/B = M_A / M_B",
+              "note": ""
+            },
+            {
+              "en": "Relative density",
+              "vi": "Tỉ khối",
+              "ipa": "/ˈrel.ə.tɪv ˈden.sə.ti/"
+            },
+            {
+              "en": "Particle count",
+              "vi": "Số hạt",
+              "ipa": "/ˈpɑː.tɪ.kəl kaʊnt/"
+            }
           ]
         },
         {
           "lesson_no": 4,
           "title_vi": "Dung dịch và nồng độ",
-          "title_en": "Solutions and Concentration",
+          "title_en": "Solutions and concentration",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Dung dịch là hỗn hợp đồng nhất. Độ tan thường biểu diễn số gam chất tan trong 100 g nước để tạo dung dịch bão hoà tại một nhiệt độ. C% = m chất tan/m dung dịch × 100%; Cₘ = n/V, V tính bằng lít dung dịch.",
+          "summary_en": "A solution is homogeneous. Solubility may be expressed as grams of solute per 100 g water at a stated temperature. Mass percentage uses solution mass; molarity uses litres of solution.",
           "integration_links": [
-            { "target_lesson_no": 36, "note_vi": "Nồng độ chất tan liên quan đến cân bằng áp suất thẩm thấu trong môi trường trong cơ thể." }
+            {
+              "target_lesson_no": 36,
+              "note_vi": "Nồng độ chất tan liên quan đến cân bằng áp suất thẩm thấu trong môi trường trong cơ thể."
+            }
           ],
           "glossary_seed": [
-            { "en": "Solution", "vi": "Dung dịch", "ipa": "/səˈluː.ʃən/", "symbol_or_formula": "", "note": "Hỗn hợp đồng nhất của dung môi và chất tan" },
-            { "en": "Solute", "vi": "Chất tan", "ipa": "/ˈsɒl.juːt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Solvent", "vi": "Dung môi", "ipa": "/ˈsɒl.vənt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Solubility", "vi": "Độ tan", "ipa": "/ˌsɒl.jʊˈbɪl.ə.ti/", "symbol_or_formula": "S (g/100 g nước)", "note": "" },
-            { "en": "Concentration", "vi": "Nồng độ", "ipa": "/ˌkɒn.sənˈtreɪ.ʃən/", "symbol_or_formula": "C%, C_M (mol/L)", "note": "Mass concentration (C%) & Molar concentration (C_M)" }
+            {
+              "en": "Solution",
+              "vi": "Dung dịch",
+              "ipa": "/səˈluː.ʃən/",
+              "symbol_or_formula": "",
+              "note": "Hỗn hợp đồng nhất của dung môi và chất tan"
+            },
+            {
+              "en": "Solute",
+              "vi": "Chất tan",
+              "ipa": "/ˈsɒl.juːt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Solvent",
+              "vi": "Dung môi",
+              "ipa": "/ˈsɒl.vənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Solubility",
+              "vi": "Độ tan",
+              "ipa": "/ˌsɒl.jʊˈbɪl.ə.ti/",
+              "symbol_or_formula": "S (g/100 g nước)",
+              "note": ""
+            },
+            {
+              "en": "Concentration",
+              "vi": "Nồng độ",
+              "ipa": "/ˌkɒn.sənˈtreɪ.ʃən/",
+              "symbol_or_formula": "C%, C_M (mol/L)",
+              "note": "Mass concentration (C%) & Molar concentration (C_M)"
+            },
+            {
+              "en": "Molar concentration",
+              "vi": "Nồng độ mol",
+              "ipa": "[ˈməʊ.lər ˌkɑːn.sənˈtreɪ.ʃən]"
+            },
+            {
+              "en": "Mass percentage",
+              "vi": "Nồng độ phần trăm",
+              "ipa": "[mæs pərˈsɛn.tɪʤ]"
+            }
           ]
         },
         {
           "lesson_no": 5,
           "title_vi": "Định luật bảo toàn khối lượng và phương trình hóa học",
-          "title_en": "Law of Conservation of Mass and Chemical Equations",
+          "title_en": "Conservation of mass and chemical equations",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Tổng khối lượng các chất được bảo toàn. Cân bằng phương trình bằng hệ số, giữ nguyên chỉ số công thức. Đếm nguyên tử từng nguyên tố trước và sau phản ứng; hệ mở có thể trao đổi vật chất với môi trường.",
+          "summary_en": "Total mass is conserved. Balance equations using coefficients without changing subscripts. Count atoms of each element. Open systems can exchange matter.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Law of conservation of mass", "vi": "Định luật bảo toàn khối lượng", "ipa": "/lɔː əv ˌkɒn.səˈveɪ.ʃən əv mæs/", "symbol_or_formula": "∑m_reactants = ∑m_products", "note": "" },
-            { "en": "Chemical equation", "vi": "Phương trình hóa học", "ipa": "/ˈkem.ɪ.kəl ɪˈkweɪ.ʒən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Coefficient", "vi": "Hệ số cân bằng", "ipa": "/ˌkəʊ.ɪˈfɪʃ.ənt/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Law of conservation of mass",
+              "vi": "Định luật bảo toàn khối lượng",
+              "ipa": "/lɔː əv ˌkɒn.səˈveɪ.ʃən əv mæs/",
+              "symbol_or_formula": "∑m_reactants = ∑m_products",
+              "note": ""
+            },
+            {
+              "en": "Chemical equation",
+              "vi": "Phương trình hóa học",
+              "ipa": "/ˈkem.ɪ.kəl ɪˈkweɪ.ʒən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Coefficient",
+              "vi": "Hệ số cân bằng",
+              "ipa": "/ˌkəʊ.ɪˈfɪʃ.ənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Closed system",
+              "vi": "Hệ kín",
+              "ipa": "/kləʊzd ˈsɪs.təm/"
+            },
+            {
+              "en": "Subscript",
+              "vi": "Chỉ số",
+              "ipa": "/ˈsʌb.skrɪpt/"
+            },
+            {
+              "en": "Open system",
+              "vi": "Hệ mở",
+              "ipa": "/ˈəʊ.pən ˈsɪs.təm/"
+            },
+            {
+              "en": "Atom conservation",
+              "vi": "Bảo toàn nguyên tử",
+              "ipa": "/ˈæt.əm ˌkɒn.səˈveɪ.ʃən/"
+            }
           ]
         },
         {
           "lesson_no": 6,
           "title_vi": "Tính theo phương trình hóa học",
-          "title_en": "Calculations from Chemical Equations",
+          "title_en": "Stoichiometry",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Đổi dữ kiện sang mol, dùng hệ số cân bằng để suy lượng chất rồi đổi theo yêu cầu. Khi có hai chất phản ứng, so sánh n/hệ số để tìm chất giới hạn. H% = lượng thực tế/lượng lí thuyết × 100% với cùng đơn vị.",
+          "summary_en": "Convert to moles, use balanced coefficients, then convert to the requested unit. Compare n/coefficient to find the limiting reactant. Percentage yield compares actual and theoretical amounts.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Stoichiometry", "vi": "Tính toán hóa học theo tỉ lệ mol", "ipa": "/ˌstɔɪ.kiˈɒm.ə.tri/", "symbol_or_formula": "", "note": "" },
-            { "en": "Percentage yield", "vi": "Hiệu suất phản ứng", "ipa": "/pəˈsen.tɪdʒ jiːld/", "symbol_or_formula": "H (%)", "note": "" },
-            { "en": "Excess reactant", "vi": "Chất dư", "ipa": "/ˈek.ses riˈæk.tənt/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Stoichiometry",
+              "vi": "Tính toán hóa học theo tỉ lệ mol",
+              "ipa": "/ˌstɔɪ.kiˈɒm.ə.tri/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Percentage yield",
+              "vi": "Hiệu suất phản ứng",
+              "ipa": "/pəˈsen.tɪdʒ jiːld/",
+              "symbol_or_formula": "H (%)",
+              "note": ""
+            },
+            {
+              "en": "Excess reactant",
+              "vi": "Chất dư",
+              "ipa": "/ˈek.ses riˈæk.tənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Mole ratio",
+              "vi": "Tỉ lệ mol",
+              "ipa": "/məʊl ˈreɪ.ʃi.əʊ/"
+            },
+            {
+              "en": "Limiting reactant",
+              "vi": "Chất giới hạn",
+              "ipa": "[ˈlɪ.mɪ.tɪŋ riˈæk.tənt]"
+            },
+            {
+              "en": "Yield",
+              "vi": "Hiệu suất",
+              "ipa": "/jiːld/"
+            },
+            {
+              "en": "Theoretical yield",
+              "vi": "Lượng lí thuyết",
+              "ipa": "/ˌθɪəˈret.ɪ.kəl jiːld/"
+            }
           ]
         },
         {
           "lesson_no": 7,
           "title_vi": "Tốc độ phản ứng và chất xúc tác",
-          "title_en": "Reaction Rate and Catalysts",
+          "title_en": "Reaction rate and catalysts",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Tốc độ phản ánh phản ứng xảy ra nhanh hay chậm. Nhiệt độ, nồng độ và diện tích tiếp xúc thường ảnh hưởng tốc độ. Chất xúc tác làm tăng tốc độ và được tái tạo trong quá trình phản ứng.",
+          "summary_en": "Rate describes how fast a reaction occurs. Temperature, concentration and surface area often affect it. A catalyst increases rate and is regenerated in the process.",
           "integration_links": [
-            { "target_lesson_no": 32, "note_vi": "Enzyme tiêu hóa là chất xúc tác sinh học làm tăng tốc độ phản ứng phân giải thức ăn." }
+            {
+              "target_lesson_no": 32,
+              "note_vi": "Enzyme tiêu hóa là chất xúc tác sinh học làm tăng tốc độ phản ứng phân giải thức ăn."
+            }
           ],
           "glossary_seed": [
-            { "en": "Reaction rate", "vi": "Tốc độ phản ứng", "ipa": "/riˈæk.ʃən reɪt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Catalyst", "vi": "Chất xúc tác", "ipa": "/ˈkæt.əl.ɪst/", "symbol_or_formula": "", "note": "Làm tăng tốc độ phản ứng nhưng còn lại sau phản ứng" },
-            { "en": "Surface area", "vi": "Diện tích bề mặt tiếp xúc", "ipa": "/ˈsɜː.fɪs ˈeə.ri.ə/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Reaction rate",
+              "vi": "Tốc độ phản ứng",
+              "ipa": "/riˈæk.ʃən reɪt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Catalyst",
+              "vi": "Chất xúc tác",
+              "ipa": "/ˈkæt.əl.ɪst/",
+              "symbol_or_formula": "",
+              "note": "Làm tăng tốc độ phản ứng nhưng còn lại sau phản ứng"
+            },
+            {
+              "en": "Surface area",
+              "vi": "Diện tích bề mặt tiếp xúc",
+              "ipa": "/ˈsɜː.fɪs ˈeə.ri.ə/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Temperature",
+              "vi": "Nhiệt độ",
+              "ipa": "/ˈtem.prə.tʃər/",
+              "symbol_or_formula": "T / t"
+            },
+            {
+              "en": "Concentration",
+              "vi": "Nồng độ",
+              "ipa": "/ˌkɒn.sənˈtreɪ.ʃən/",
+              "symbol_or_formula": "C%, C_M (mol/L)",
+              "note": "Mass concentration (C%) & Molar concentration (C_M)"
+            }
           ]
         }
       ]
     },
     {
-      "chapter_no": 2,
+      "chapter_no": 3,
       "code": "CHUONG_II",
       "title_vi": "Chương II. Một số hợp chất thông dụng",
       "title_en": "Chapter II. Common Chemical Compounds",
@@ -158,30 +478,118 @@
           "title_en": "Acids",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Acid trong nước tạo H⁺ theo cách viết phổ thông và làm quỳ tím hoá đỏ. Một số kim loại phản ứng với acid thích hợp tạo muối và H₂. Acid còn có thể tham gia phản ứng trung hoà.",
+          "summary_en": "Acids produce H⁺ in water in standard school notation and turn litmus red. Suitable acids react with some metals to form salt and hydrogen. Acids can also be neutralised.",
           "integration_links": [
-            { "target_lesson_no": 32, "note_vi": "Hydrochloric acid (HCl) có trong dịch vị dạ dày giúp tiêu hóa protein và diệt khuẩn." }
+            {
+              "target_lesson_no": 32,
+              "note_vi": "Hydrochloric acid (HCl) có trong dịch vị dạ dày giúp tiêu hóa protein và diệt khuẩn."
+            }
           ],
           "glossary_seed": [
-            { "en": "Acid", "vi": "Acid (hợp chất chứa H+)", "ipa": "/ˈæs.ɪd/", "symbol_or_formula": "HCl, H₂SO₄", "note": "Bắt buộc viết Acid (không viết Axit)" },
-            { "en": "Hydrochloric acid", "vi": "Hydrochloric acid", "ipa": "/ˌhaɪ.drəˈklɒr.ɪk ˈæs.ɪd/", "symbol_or_formula": "HCl", "note": "Chuẩn IUPAC" },
-            { "en": "Sulfuric acid", "vi": "Sulfuric acid", "ipa": "/sʌlˈfjʊə.rɪk ˈæs.ɪd/", "symbol_or_formula": "H₂SO₄", "note": "Chuẩn IUPAC (dùng chữ f trong Sulfur)" },
-            { "en": "Litmus paper", "vi": "Giấy quỳ tím", "ipa": "/ˈlɪt.məs ˈpeɪ.pər/", "symbol_or_formula": "", "note": "Chuyển màu đỏ trong dung dịch acid" }
+            {
+              "en": "Acid",
+              "vi": "Acid (hợp chất chứa H+)",
+              "ipa": "/ˈæs.ɪd/",
+              "symbol_or_formula": "HCl, H₂SO₄",
+              "note": "Bắt buộc viết Acid (không viết Axit)"
+            },
+            {
+              "en": "Hydrochloric acid",
+              "vi": "Hydrochloric acid",
+              "ipa": "/ˌhaɪ.drəˈklɒr.ɪk ˈæs.ɪd/",
+              "symbol_or_formula": "HCl",
+              "note": "Chuẩn IUPAC"
+            },
+            {
+              "en": "Sulfuric acid",
+              "vi": "Sulfuric acid",
+              "ipa": "/sʌlˈfjʊə.rɪk ˈæs.ɪd/",
+              "symbol_or_formula": "H₂SO₄",
+              "note": "Chuẩn IUPAC (dùng chữ f trong Sulfur)"
+            },
+            {
+              "en": "Litmus paper",
+              "vi": "Giấy quỳ tím",
+              "ipa": "/ˈlɪt.məs ˈpeɪ.pər/",
+              "symbol_or_formula": "",
+              "note": "Chuyển màu đỏ trong dung dịch acid"
+            },
+            {
+              "en": "Hydrogen ion",
+              "vi": "Ion hydrogen",
+              "ipa": "/ˈhaɪ.drə.dʒən ˈaɪ.ɒn/"
+            },
+            {
+              "en": "Litmus",
+              "vi": "Quỳ tím",
+              "ipa": "/ˈlɪt.məs/"
+            },
+            {
+              "en": "Acid residue",
+              "vi": "Gốc acid",
+              "ipa": "/ˈæs.ɪd ˈrez.ɪ.djuː/"
+            },
+            {
+              "en": "Hydrogen gas",
+              "vi": "Khí hydrogen",
+              "ipa": "/ˈhaɪ.drə.dʒən ɡæs/"
+            }
           ]
         },
         {
           "lesson_no": 9,
           "title_vi": "Base – Thang pH",
-          "title_en": "Bases and the pH Scale",
+          "title_en": "Bases and the pH scale",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Base thường được học dưới dạng hydroxide kim loại; base tan là kiềm. Dung dịch kiềm làm quỳ tím hoá xanh. Ở khoảng 25 °C, pH dưới 7 là acid, bằng 7 là trung tính, trên 7 là kiềm. Acid + base có thể tạo muối và nước.",
+          "summary_en": "Many school examples of bases are metal hydroxides; a soluble base is an alkali. Alkalis turn litmus blue. Near 25 °C, pH below 7 is acidic, 7 neutral, and above 7 alkaline. Neutralisation can form salt and water.",
           "integration_links": [
-            { "target_lesson_no": 36, "note_vi": "pH máu người được duy trì ổn định trong khoảng 7.35 - 7.45 nhờ cân bằng nội môi." }
+            {
+              "target_lesson_no": 36,
+              "note_vi": "pH máu người được duy trì ổn định trong khoảng 7.35 - 7.45 nhờ cân bằng nội môi."
+            }
           ],
           "glossary_seed": [
-            { "en": "Base", "vi": "Base", "ipa": "/beɪs/", "symbol_or_formula": "NaOH, Ca(OH)₂", "note": "Bắt buộc viết Base (không viết Bazơ)" },
-            { "en": "Alkali", "vi": "Kiềm (base tan trong nước)", "ipa": "/ˈæl.kə.laɪ/", "symbol_or_formula": "", "note": "" },
-            { "en": "Sodium hydroxide", "vi": "Sodium hydroxide", "ipa": "/ˈsəʊ.di.əm haɪˈdrɒk.saɪd/", "symbol_or_formula": "NaOH", "note": "Chuẩn IUPAC" },
-            { "en": "pH scale", "vi": "Thang pH", "ipa": "/ˌpiːˈeɪtʃ skeɪl/", "symbol_or_formula": "0 – 14", "note": "pH < 7: acid; pH = 7: neutral; pH > 7: base" }
+            {
+              "en": "Base",
+              "vi": "Base",
+              "ipa": "/beɪs/",
+              "symbol_or_formula": "NaOH, Ca(OH)₂",
+              "note": "Bắt buộc viết Base (không viết Bazơ)"
+            },
+            {
+              "en": "Alkali",
+              "vi": "Kiềm (base tan trong nước)",
+              "ipa": "/ˈæl.kə.laɪ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Sodium hydroxide",
+              "vi": "Sodium hydroxide",
+              "ipa": "/ˈsəʊ.di.əm haɪˈdrɒk.saɪd/",
+              "symbol_or_formula": "NaOH",
+              "note": "Chuẩn IUPAC"
+            },
+            {
+              "en": "pH scale",
+              "vi": "Thang pH",
+              "ipa": "/ˌpiːˈeɪtʃ skeɪl/",
+              "symbol_or_formula": "0 – 14",
+              "note": "pH < 7: acid; pH = 7: neutral; pH > 7: base"
+            },
+            {
+              "en": "Neutralisation",
+              "vi": "Trung hoà",
+              "ipa": "/ˌnjuː.trə.laɪˈzeɪ.ʃən/"
+            },
+            {
+              "en": "Hydroxide ion",
+              "vi": "Ion hydroxide",
+              "ipa": "[haɪˈdrɑːk.saɪd ˈaɪ.ɑːn]"
+            }
           ]
         },
         {
@@ -190,14 +598,48 @@
           "title_en": "Oxides",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Oxide gồm hai nguyên tố trong đó có oxygen. Một số oxide acid phản ứng với base; oxide base phản ứng với acid. Al₂O₃ là oxide lưỡng tính; CO là ví dụ oxide trung tính. Không suy loại oxide chỉ từ tên nguyên tố.",
+          "summary_en": "A binary oxide contains oxygen and one other element. Acidic oxides can react with bases and basic oxides with acids. Al₂O₃ is amphoteric; CO is neutral. Classification depends on chemical behaviour.",
           "integration_links": [
-            { "target_lesson_no": 47, "note_vi": "Carbon dioxide (CO₂) và Sulfur dioxide (SO₂) liên quan đến hiệu ứng nhà kính và mưa acid." }
+            {
+              "target_lesson_no": 47,
+              "note_vi": "Carbon dioxide (CO₂) và Sulfur dioxide (SO₂) liên quan đến hiệu ứng nhà kính và mưa acid."
+            }
           ],
           "glossary_seed": [
-            { "en": "Oxide", "vi": "Oxide", "ipa": "/ˈɒk.saɪd/", "symbol_or_formula": "CO₂, CaO, Fe₂O₃", "note": "Bắt buộc viết Oxide (không viết Oxit)" },
-            { "en": "Basic oxide", "vi": "Oxide base", "ipa": "/ˈbeɪ.sɪk ˈɒk.saɪd/", "symbol_or_formula": "CaO, CuO", "note": "" },
-            { "en": "Acidic oxide", "vi": "Oxide acid", "ipa": "/əˈsɪd.ɪk ˈɒk.saɪd/", "symbol_or_formula": "CO₂, SO₂", "note": "" },
-            { "en": "Amphoteric oxide", "vi": "Oxide lưỡng tính", "ipa": "/ˌæm.fəˈter.ɪk ˈɒk.saɪd/", "symbol_or_formula": "Al₂O₃, ZnO", "note": "" }
+            {
+              "en": "Oxide",
+              "vi": "Oxide",
+              "ipa": "/ˈɒk.saɪd/",
+              "symbol_or_formula": "CO₂, CaO, Fe₂O₃",
+              "note": "Bắt buộc viết Oxide (không viết Oxit)"
+            },
+            {
+              "en": "Basic oxide",
+              "vi": "Oxide base",
+              "ipa": "/ˈbeɪ.sɪk ˈɒk.saɪd/",
+              "symbol_or_formula": "CaO, CuO",
+              "note": ""
+            },
+            {
+              "en": "Acidic oxide",
+              "vi": "Oxide acid",
+              "ipa": "/əˈsɪd.ɪk ˈɒk.saɪd/",
+              "symbol_or_formula": "CO₂, SO₂",
+              "note": ""
+            },
+            {
+              "en": "Amphoteric oxide",
+              "vi": "Oxide lưỡng tính",
+              "ipa": "/ˌæm.fəˈter.ɪk ˈɒk.saɪd/",
+              "symbol_or_formula": "Al₂O₃, ZnO",
+              "note": ""
+            },
+            {
+              "en": "Neutral oxide",
+              "vi": "Oxide trung tính",
+              "ipa": "/ˈnjuː.trəl ˈɒk.saɪd/"
+            }
           ]
         },
         {
@@ -206,34 +648,130 @@
           "title_en": "Salts",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Muối gồm cation kim loại hoặc NH₄⁺ và anion gốc acid. Dùng bảng tính tan để dự đoán kết tủa. Một số phản ứng trao đổi xảy ra khi tạo kết tủa, khí hoặc nước; cân bằng phương trình.",
+          "summary_en": "Salts contain metal or ammonium cations with acid-derived anions. Use solubility data to predict a precipitate. Some exchange reactions proceed when a solid, gas or water forms.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Salt", "vi": "Muối", "ipa": "/sɔːlt/", "symbol_or_formula": "NaCl, CuSO₄", "note": "" },
-            { "en": "Sodium chloride", "vi": "Sodium chloride", "ipa": "/ˈsəʊ.di.əm ˈklɔː.raɪd/", "symbol_or_formula": "NaCl", "note": "Chuẩn IUPAC" },
-            { "en": "Neutralization", "vi": "Phản ứng trung hòa", "ipa": "/ˌnjuː.trəl.aɪˈzeɪ.ʃən/", "symbol_or_formula": "Acid + Base → Salt + H₂O", "note": "" },
-            { "en": "Precipitate", "vi": "Chất kết tủa", "ipa": "/prɪˈsɪp.ɪ.teɪt/", "symbol_or_formula": "↓", "note": "" }
+            {
+              "en": "Salt",
+              "vi": "Muối",
+              "ipa": "/sɔːlt/",
+              "symbol_or_formula": "NaCl, CuSO₄",
+              "note": ""
+            },
+            {
+              "en": "Sodium chloride",
+              "vi": "Sodium chloride",
+              "ipa": "/ˈsəʊ.di.əm ˈklɔː.raɪd/",
+              "symbol_or_formula": "NaCl",
+              "note": "Chuẩn IUPAC"
+            },
+            {
+              "en": "Neutralization",
+              "vi": "Phản ứng trung hòa",
+              "ipa": "/ˌnjuː.trəl.aɪˈzeɪ.ʃən/",
+              "symbol_or_formula": "Acid + Base → Salt + H₂O",
+              "note": ""
+            },
+            {
+              "en": "Precipitate",
+              "vi": "Chất kết tủa",
+              "ipa": "/prɪˈsɪp.ɪ.teɪt/",
+              "symbol_or_formula": "↓",
+              "note": ""
+            },
+            {
+              "en": "Solubility",
+              "vi": "Độ tan",
+              "ipa": "/ˌsɒl.jʊˈbɪl.ə.ti/",
+              "symbol_or_formula": "S (g/100 g nước)"
+            },
+            {
+              "en": "Cation",
+              "vi": "Ion dương",
+              "ipa": "[ˈkæt.aɪ.ɑːn]"
+            },
+            {
+              "en": "Anion",
+              "vi": "Ion âm",
+              "ipa": "[ˈæn.aɪ.ɑːn]"
+            }
           ]
         },
         {
           "lesson_no": 12,
           "title_vi": "Phân bón hóa học",
-          "title_en": "Chemical Fertilizers",
+          "title_en": "Chemical fertilisers",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Phân bón cung cấp nguyên tố dinh dưỡng. Các nhóm đạm, lân, kali bổ sung N, P, K tương ứng; phân hỗn hợp cung cấp nhiều chất. Bón phù hợp đất, cây và thời điểm giúp hạn chế lãng phí và ô nhiễm.",
+          "summary_en": "Fertilisers supply nutrients. Nitrogen, phosphate and potassium fertilisers supply N, P and K respectively; mixed fertilisers supply several nutrients. Match application to soil, crop and timing.",
           "integration_links": [
-            { "target_lesson_no": 47, "note_vi": "Sử dụng phân bón hợp lí để tránh ô nhiễm đất và nguồn nước." }
+            {
+              "target_lesson_no": 47,
+              "note_vi": "Sử dụng phân bón hợp lí để tránh ô nhiễm đất và nguồn nước."
+            }
           ],
           "glossary_seed": [
-            { "en": "Fertilizer", "vi": "Phân bón", "ipa": "/ˈfɜː.tɪ.laɪ.zər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Nitrogenous fertilizer", "vi": "Phân đạm", "ipa": "/naɪˈtrɒdʒ.ɪ.nəs ˈfɜː.tɪ.laɪ.zər/", "symbol_or_formula": "N", "note": "" },
-            { "en": "Phosphate fertilizer", "vi": "Phân lân", "ipa": "/ˈfɒs.feɪt ˈfɜː.tɪ.laɪ.zər/", "symbol_or_formula": "P", "note": "" },
-            { "en": "Potassium fertilizer", "vi": "Phân kali", "ipa": "/pəˈtæs.i.əm ˈfɜː.tɪ.laɪ.zər/", "symbol_or_formula": "K", "note": "" }
+            {
+              "en": "Fertilizer",
+              "vi": "Phân bón",
+              "ipa": "/ˈfɜː.tɪ.laɪ.zər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Nitrogenous fertilizer",
+              "vi": "Phân đạm",
+              "ipa": "/naɪˈtrɒdʒ.ɪ.nəs ˈfɜː.tɪ.laɪ.zər/",
+              "symbol_or_formula": "N",
+              "note": ""
+            },
+            {
+              "en": "Phosphate fertilizer",
+              "vi": "Phân lân",
+              "ipa": "/ˈfɒs.feɪt ˈfɜː.tɪ.laɪ.zər/",
+              "symbol_or_formula": "P",
+              "note": ""
+            },
+            {
+              "en": "Potassium fertilizer",
+              "vi": "Phân kali",
+              "ipa": "/pəˈtæs.i.əm ˈfɜː.tɪ.laɪ.zər/",
+              "symbol_or_formula": "K",
+              "note": ""
+            },
+            {
+              "en": "Nitrogen fertiliser",
+              "vi": "Phân đạm",
+              "ipa": "/ˈnaɪ.trə.dʒən ˈfɜː.tɪ.laɪ.zər/"
+            },
+            {
+              "en": "Phosphate fertiliser",
+              "vi": "Phân lân",
+              "ipa": "/ˈfɒs.feɪt ˈfɜː.tɪ.laɪ.zər/"
+            },
+            {
+              "en": "Potassium fertiliser",
+              "vi": "Phân kali",
+              "ipa": "/pəˈtæs.i.əm ˈfɜː.tɪ.laɪ.zər/"
+            },
+            {
+              "en": "Compound blend",
+              "vi": "Phân hỗn hợp",
+              "ipa": "/ˈkɒm.paʊnd blend/"
+            },
+            {
+              "en": "Eutrophication",
+              "vi": "Phú dưỡng",
+              "ipa": "/juːˌtrɒf.ɪˈkeɪ.ʃən/"
+            }
           ]
         }
       ]
     },
     {
-      "chapter_no": 3,
+      "chapter_no": 4,
       "code": "CHUONG_III",
       "title_vi": "Chương III. Khối lượng riêng và áp suất",
       "title_en": "Chapter III. Density and Pressure",
@@ -245,114 +783,392 @@
           "title_en": "Density",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "D = m/V; đơn vị SI là kg/m³. 1 g/cm³ = 1.000 kg/m³. Các mẫu đồng chất khác kích thước có thể có cùng khối lượng riêng ở cùng điều kiện.",
+          "summary_en": "Density equals mass divided by volume. The SI unit is kg/m³. One g/cm³ equals 1,000 kg/m³. Samples of the same material can have equal density.",
           "integration_links": [
-            { "target_lesson_no": 3, "note_vi": "Liên hệ khái niệm khối lượng riêng của chất với tỉ khối chất khí." }
+            {
+              "target_lesson_no": 3,
+              "note_vi": "Liên hệ khái niệm khối lượng riêng của chất với tỉ khối chất khí."
+            }
           ],
           "glossary_seed": [
-            { "en": "Density", "vi": "Khối lượng riêng", "ipa": "/ˈden.sɪ.ti/", "symbol_or_formula": "D = m / V (kg/m³)", "note": "Quốc tế thường ký hiệu ρ" },
-            { "en": "Mass", "vi": "Khối lượng", "ipa": "/mæs/", "symbol_or_formula": "m (kg)", "note": "" },
-            { "en": "Volume", "vi": "Thể tích", "ipa": "/ˈvɒl.juːm/", "symbol_or_formula": "V (m³)", "note": "" }
+            {
+              "en": "Density",
+              "vi": "Khối lượng riêng",
+              "ipa": "/ˈden.sɪ.ti/",
+              "symbol_or_formula": "D = m / V (kg/m³)",
+              "note": "Quốc tế thường ký hiệu ρ"
+            },
+            {
+              "en": "Mass",
+              "vi": "Khối lượng",
+              "ipa": "/mæs/",
+              "symbol_or_formula": "m (kg)",
+              "note": ""
+            },
+            {
+              "en": "Volume",
+              "vi": "Thể tích",
+              "ipa": "/ˈvɒl.juːm/",
+              "symbol_or_formula": "V (m³)",
+              "note": ""
+            },
+            {
+              "en": "Homogeneous body",
+              "vi": "Vật đồng chất",
+              "ipa": "/ˌhɒm.əˈdʒiː.ni.əs ˈbɒd.i/"
+            },
+            {
+              "en": "Average density",
+              "vi": "Khối lượng riêng trung bình",
+              "ipa": "/ˈæv.ər.ɪdʒ ˈden.sə.ti/"
+            }
           ]
         },
         {
           "lesson_no": 14,
           "title_vi": "Thực hành xác định khối lượng riêng",
-          "title_en": "Experiment: Measuring Density",
+          "title_en": "Measuring density",
           "discipline": "physics",
           "is_practical": true,
+          "summary_vi": "Đo khối lượng bằng cân. Với vật hộp, tính V từ kích thước; với vật rắn chìm, không thấm nước, có thể dùng thể tích nước dâng. Với chất lỏng, lấy khối lượng bình có mẫu trừ khối lượng bình rỗng.",
+          "summary_en": "Measure mass using a balance. Calculate a block’s volume from dimensions or use water displacement for a submerged non-absorbent solid. Subtract the empty container mass for a liquid.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Electronic balance", "vi": "Cân điện tử", "ipa": "/ˌel.ekˈtrɒn.ɪk ˈbæl.əns/", "symbol_or_formula": "", "note": "" },
-            { "en": "Overflow can", "vi": "Bình tràn", "ipa": "/ˈəʊ.və.fləʊ kæn/", "symbol_or_formula": "", "note": "Dùng đo thể tích vật rắn không thấm nước có hình dạng bất kỳ" }
+            {
+              "en": "Electronic balance",
+              "vi": "Cân điện tử",
+              "ipa": "/ˌel.ekˈtrɒn.ɪk ˈbæl.əns/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Overflow can",
+              "vi": "Bình tràn",
+              "ipa": "/ˈəʊ.və.fləʊ kæn/",
+              "symbol_or_formula": "",
+              "note": "Dùng đo thể tích vật rắn không thấm nước có hình dạng bất kỳ"
+            },
+            {
+              "en": "Balance",
+              "vi": "Cân",
+              "ipa": "/ˈbæl.əns/"
+            },
+            {
+              "en": "Displacement",
+              "vi": "Dời chỗ",
+              "ipa": "/dɪsˈpleɪs.mənt/"
+            },
+            {
+              "en": "Repeated measurement",
+              "vi": "Đo lặp",
+              "ipa": "/rɪˈpiː.tɪd ˈmeʒ.ə.mənt/"
+            },
+            {
+              "en": "Taring",
+              "vi": "Trừ bì",
+              "ipa": "/ˈteə.rɪŋ/"
+            },
+            {
+              "en": "Parallax",
+              "vi": "Thị sai",
+              "ipa": "/ˈpær.ə.læks/"
+            }
           ]
         },
         {
           "lesson_no": 15,
           "title_vi": "Áp suất trên một bề mặt",
-          "title_en": "Pressure on a Surface",
+          "title_en": "Pressure on a surface",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Áp lực tác dụng vuông góc bề mặt. p = F/S; 1 Pa = 1 N/m². Với cùng lực, diện tích nhỏ hơn cho áp suất lớn hơn.",
+          "summary_en": "Pressure is the normal force divided by the contact area. One pascal equals one N/m². For the same force, a smaller area gives greater pressure.",
           "integration_links": [
-            { "target_lesson_no": 31, "note_vi": "Diện tích tiếp xúc của bàn chân và cấu tạo xương bàn chân giúp giảm áp suất khi di chuyển." }
+            {
+              "target_lesson_no": 31,
+              "note_vi": "Diện tích tiếp xúc của bàn chân và cấu tạo xương bàn chân giúp giảm áp suất khi di chuyển."
+            }
           ],
           "glossary_seed": [
-            { "en": "Pressure", "vi": "Áp suất", "ipa": "/ˈpreʃ.ər/", "symbol_or_formula": "p = F / S (Pa)", "note": "1 Pa = 1 N/m²" },
-            { "en": "Normal force", "vi": "Áp lực (lực vuông góc bề mặt)", "ipa": "/ˈnɔː.məl fɔːs/", "symbol_or_formula": "F (N)", "note": "" },
-            { "en": "Pascal", "vi": "Đơn vị Pascal", "ipa": "/ˈpæs.kəl/", "symbol_or_formula": "Pa", "note": "" }
+            {
+              "en": "Pressure",
+              "vi": "Áp suất",
+              "ipa": "/ˈpreʃ.ər/",
+              "symbol_or_formula": "p = F / S (Pa)",
+              "note": "1 Pa = 1 N/m²"
+            },
+            {
+              "en": "Normal force",
+              "vi": "Áp lực (lực vuông góc bề mặt)",
+              "ipa": "/ˈnɔː.məl fɔːs/",
+              "symbol_or_formula": "F (N)",
+              "note": ""
+            },
+            {
+              "en": "Pascal",
+              "vi": "Đơn vị Pascal",
+              "ipa": "/ˈpæs.kəl/",
+              "symbol_or_formula": "Pa",
+              "note": ""
+            },
+            {
+              "en": "Contact area",
+              "vi": "Diện tích tiếp xúc",
+              "ipa": "/ˈkɒn.tækt ˈeə.ri.ə/"
+            },
+            {
+              "en": "Load spreading",
+              "vi": "Phân bố tải",
+              "ipa": "/ləʊd ˈspred.ɪŋ/"
+            }
           ]
         },
         {
           "lesson_no": 16,
           "title_vi": "Áp suất chất lỏng. Áp suất khí quyển",
-          "title_en": "Liquid Pressure and Atmospheric Pressure",
+          "title_en": "Liquid and atmospheric pressure",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Ở chất lỏng đứng yên, áp suất tăng theo độ sâu; phần áp suất do chất lỏng là ρgh nếu khối lượng riêng không đổi. Chất lỏng tác dụng áp suất theo nhiều hướng. Không khí có trọng lượng và gây áp suất khí quyển.",
+          "summary_en": "In a static liquid, pressure increases with depth. The liquid contribution is ρgh for constant density. Liquid pressure acts in all directions. Air has weight and exerts atmospheric pressure.",
           "integration_links": [
-            { "target_lesson_no": 33, "note_vi": "Huyết áp là áp suất của máu tác dụng lên thành mạch." },
-            { "target_lesson_no": 34, "note_vi": "Hoạt động hít vào và thở ra dựa trên sự thay đổi áp suất không khí trong phổi." }
+            {
+              "target_lesson_no": 33,
+              "note_vi": "Huyết áp là áp suất của máu tác dụng lên thành mạch."
+            },
+            {
+              "target_lesson_no": 34,
+              "note_vi": "Hoạt động hít vào và thở ra dựa trên sự thay đổi áp suất không khí trong phổi."
+            }
           ],
           "glossary_seed": [
-            { "en": "Liquid pressure", "vi": "Áp suất chất lỏng", "ipa": "/ˈlɪk.wɪd ˈpreʃ.ər/", "symbol_or_formula": "p = d · h", "note": "" },
-            { "en": "Atmospheric pressure", "vi": "Áp suất khí quyển", "ipa": "/ˌæt.məsˈfer.ɪk ˈpreʃ.ər/", "symbol_or_formula": "atm / Pa", "note": "" },
-            { "en": "Communicating vessels", "vi": "Bình thông nhau", "ipa": "/kəˈmjuː.nɪ.keɪ.tɪŋ ˈves.əlz/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Liquid pressure",
+              "vi": "Áp suất chất lỏng",
+              "ipa": "/ˈlɪk.wɪd ˈpreʃ.ər/",
+              "symbol_or_formula": "p = d · h",
+              "note": ""
+            },
+            {
+              "en": "Atmospheric pressure",
+              "vi": "Áp suất khí quyển",
+              "ipa": "/ˌæt.məsˈfer.ɪk ˈpreʃ.ər/",
+              "symbol_or_formula": "atm / Pa",
+              "note": ""
+            },
+            {
+              "en": "Communicating vessels",
+              "vi": "Bình thông nhau",
+              "ipa": "/kəˈmjuː.nɪ.keɪ.tɪŋ ˈves.əlz/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Depth",
+              "vi": "Độ sâu",
+              "ipa": "/depθ/"
+            },
+            {
+              "en": "Hydraulic press",
+              "vi": "Máy ép thuỷ lực",
+              "ipa": "/haɪˈdrɒl.ɪk pres/"
+            },
+            {
+              "en": "Gauge pressure",
+              "vi": "Áp suất dư",
+              "ipa": "/ɡeɪdʒ ˈpreʃ.ər/"
+            }
           ]
         },
         {
           "lesson_no": 17,
           "title_vi": "Lực đẩy Archimedes",
-          "title_en": "Archimedes' Principle and Buoyant Force",
+          "title_en": "Archimedes’ principle",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Lực đẩy hướng lên, có độ lớn bằng trọng lượng phần chất lỏng bị chiếm chỗ: Fₐ = ρgV chìm. Vật nổi cân bằng khi lực đẩy bằng trọng lượng; phần chìm mới quyết định thể tích chiếm chỗ.",
+          "summary_en": "Buoyant force acts upwards and equals the weight of displaced fluid: Fₐ = ρg times submerged volume. A floating object balances its weight with buoyancy.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Buoyant force", "vi": "Lực đẩy Archimedes (lực đẩy nổi)", "ipa": "/ˈbɔɪ.ənt fɔːs/", "symbol_or_formula": "F_A = d · V (N)", "note": "Còn gọi là Upthrust" },
-            { "en": "Archimedes' principle", "vi": "Định luật Archimedes", "ipa": "/ˌɑː.kɪˈmiː.diːz ˈprɪn.sə.pəl/", "symbol_or_formula": "", "note": "SGK KNTT giữ tên quốc tế Archimedes" },
-            { "en": "Float / Sink", "vi": "Nổi / Chìm", "ipa": "/fləʊt/ /sɪŋk/", "symbol_or_formula": "", "note": "" }
-          ]
-        }
-      ]
-    },
-    {
-      "chapter_no": 4,
-      "code": "CHUONG_IV",
-      "title_vi": "Chương IV. Tác dụng làm quay của lực",
-      "title_en": "Chapter IV. Turning Effect of a Force",
-      "discipline": "physics",
-      "lessons": [
-        {
-          "lesson_no": 18,
-          "title_vi": "Tác dụng làm quay của lực. Moment lực",
-          "title_en": "Turning Effect of a Force and Moment of Force",
-          "discipline": "physics",
-          "is_practical": false,
-          "integration_links": [
-            { "target_lesson_no": 31, "note_vi": "Khớp xương và cơ bắp trong hệ vận động hoạt động theo nguyên tắc moment lực." }
-          ],
-          "glossary_seed": [
-            { "en": "Moment of a force", "vi": "Moment lực", "ipa": "/ˈməʊ.mənt əv ə fɔːs/", "symbol_or_formula": "M = F · d (N·m)", "note": "SGK KNTT dùng trực tiếp từ Moment lực" },
-            { "en": "Pivot", "vi": "Trục quay / Điểm tựa", "ipa": "/ˈpɪv.ət/", "symbol_or_formula": "", "note": "Còn gọi là Fulcrum" },
-            { "en": "Clockwise / Anticlockwise", "vi": "Cùng chiều / Ngược chiều kim đồng hồ", "ipa": "/ˈklɒk.waɪz/", "symbol_or_formula": "", "note": "" }
-          ]
-        },
-        {
-          "lesson_no": 19,
-          "title_vi": "Đòn bẩy và ứng dụng",
-          "title_en": "Levers and Applications",
-          "discipline": "physics",
-          "is_practical": false,
-          "integration_links": [
-            { "target_lesson_no": 31, "note_vi": "Cánh tay, khớp khuỷu và khớp cổ là các đòn bẩy sinh học trong cơ thể người." }
-          ],
-          "glossary_seed": [
-            { "en": "Lever", "vi": "Đòn bẩy", "ipa": "/ˈliː.vər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Fulcrum", "vi": "Điểm tựa", "ipa": "/ˈfʊl.krəm/", "symbol_or_formula": "O", "note": "" },
-            { "en": "Effort / Load", "vi": "Lực tác dụng / Lực cản (tải)", "ipa": "/ˈef.ət/ /ləʊd/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Buoyant force",
+              "vi": "Lực đẩy Archimedes (lực đẩy nổi)",
+              "ipa": "/ˈbɔɪ.ənt fɔːs/",
+              "symbol_or_formula": "F_A = d · V (N)",
+              "note": "Còn gọi là Upthrust"
+            },
+            {
+              "en": "Archimedes' principle",
+              "vi": "Định luật Archimedes",
+              "ipa": "/ˌɑː.kɪˈmiː.diːz ˈprɪn.sə.pəl/",
+              "symbol_or_formula": "",
+              "note": "SGK KNTT giữ tên quốc tế Archimedes"
+            },
+            {
+              "en": "Float / Sink",
+              "vi": "Nổi / Chìm",
+              "ipa": "/fləʊt/ /sɪŋk/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Sinking",
+              "vi": "Chìm xuống",
+              "ipa": "/ˈsɪŋ.kɪŋ/"
+            },
+            {
+              "en": "Displaced liquid",
+              "vi": "Chất lỏng bị chiếm chỗ",
+              "ipa": "/dɪsˈpleɪst ˈlɪk.wɪd/"
+            },
+            {
+              "en": "Floating equilibrium",
+              "vi": "Nổi cân bằng",
+              "ipa": "/ˈfləʊ.tɪŋ ˌiː.kwɪˈlɪb.ri.əm/"
+            },
+            {
+              "en": "Apparent weight",
+              "vi": "Trọng lượng biểu kiến",
+              "ipa": "/əˈpær.ənt weɪt/"
+            }
           ]
         }
       ]
     },
     {
       "chapter_no": 5,
+      "code": "CHUONG_IV",
+      "title_vi": "Chương IV. Tác dụng làm quay của lực",
+      "title_en": "Chapter IV. Turning Effects of Forces",
+      "discipline": "physics",
+      "lessons": [
+        {
+          "lesson_no": 18,
+          "title_vi": "Tác dụng làm quay của lực. Moment lực",
+          "title_en": "Turning effects and moments",
+          "discipline": "physics",
+          "is_practical": false,
+          "summary_vi": "Moment bằng độ lớn lực nhân khoảng cách vuông góc từ trục đến giá của lực, M = Fd, đơn vị N·m. Chiều quay phụ thuộc phía đặt và hướng lực.",
+          "summary_en": "Moment equals force times the perpendicular distance from the pivot to the line of action. Its unit is N·m. Rotation direction depends on position and direction.",
+          "integration_links": [
+            {
+              "target_lesson_no": 31,
+              "note_vi": "Khớp xương và cơ bắp trong hệ vận động hoạt động theo nguyên tắc moment lực."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Moment of a force",
+              "vi": "Moment lực",
+              "ipa": "/ˈməʊ.mənt əv ə fɔːs/",
+              "symbol_or_formula": "M = F · d (N·m)",
+              "note": "SGK KNTT dùng trực tiếp từ Moment lực"
+            },
+            {
+              "en": "Pivot",
+              "vi": "Trục quay / Điểm tựa",
+              "ipa": "/ˈpɪv.ət/",
+              "symbol_or_formula": "",
+              "note": "Còn gọi là Fulcrum"
+            },
+            {
+              "en": "Clockwise / Anticlockwise",
+              "vi": "Cùng chiều / Ngược chiều kim đồng hồ",
+              "ipa": "/ˈklɒk.waɪz/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Axis of rotation",
+              "vi": "Trục quay",
+              "ipa": "/ˈæk.sɪs əv rəʊˈteɪ.ʃən/"
+            },
+            {
+              "en": "Moment arm",
+              "vi": "Cánh tay đòn",
+              "ipa": "/ˈməʊ.mənt ɑːm/"
+            },
+            {
+              "en": "Moment of force",
+              "vi": "Moment lực",
+              "ipa": "[ˈmoʊ.mənt əv fɔːrs]",
+              "note": "Chuẩn CT GDPT 2018 khuyên dùng 'moment' (SGK KHTN 8 KNTT (Bài 18) viết trực tiếp 'moment lực'.)"
+            },
+            {
+              "en": "Line of action",
+              "vi": "Giá của lực",
+              "ipa": "/laɪn əv ˈæk.ʃən/"
+            },
+            {
+              "en": "Rotational equilibrium",
+              "vi": "Cân bằng quay",
+              "ipa": "/rəʊˈteɪ.ʃən.əl ˌiː.kwɪˈlɪb.ri.əm/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 19,
+          "title_vi": "Đòn bẩy và ứng dụng",
+          "title_en": "Levers and applications",
+          "discipline": "physics",
+          "is_practical": false,
+          "summary_vi": "Đòn bẩy quay quanh điểm tựa. Khi cân bằng với hai lực tạo moment ngược chiều, F₁d₁ = F₂d₂. Tăng cánh tay đòn của lực tác dụng có thể giảm lực cần thiết.",
+          "summary_en": "A lever turns around a fulcrum. At balance, opposing moments are equal. A longer effort arm can reduce the required force.",
+          "integration_links": [
+            {
+              "target_lesson_no": 31,
+              "note_vi": "Cánh tay, khớp khuỷu và khớp cổ là các đòn bẩy sinh học trong cơ thể người."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Lever",
+              "vi": "Đòn bẩy",
+              "ipa": "/ˈliː.vər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Fulcrum",
+              "vi": "Điểm tựa",
+              "ipa": "/ˈfʊl.krəm/",
+              "symbol_or_formula": "O",
+              "note": ""
+            },
+            {
+              "en": "Effort / Load",
+              "vi": "Lực tác dụng / Lực cản (tải)",
+              "ipa": "/ˈef.ət/ /ləʊd/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Load",
+              "vi": "Tải",
+              "ipa": "/ləʊd/"
+            },
+            {
+              "en": "Effort",
+              "vi": "Lực tác dụng",
+              "ipa": "/ˈef.ət/"
+            },
+            {
+              "en": "Force advantage",
+              "vi": "Lợi về lực",
+              "ipa": "/fɔːs ədˈvɑːn.tɪdʒ/"
+            },
+            {
+              "en": "First-class lever",
+              "vi": "Đòn bẩy loại một",
+              "ipa": "/ˌfɜːst.klɑːs ˈliː.vər/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_no": 6,
       "code": "CHUONG_V",
       "title_vi": "Chương V. Điện",
       "title_en": "Chapter V. Electricity",
@@ -361,157 +1177,561 @@
         {
           "lesson_no": 20,
           "title_vi": "Hiện tượng nhiễm điện do cọ xát",
-          "title_en": "Charging by Friction",
+          "title_en": "Charging by friction",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Cọ xát có thể chuyển electron từ vật này sang vật khác. Điện tích cùng dấu đẩy nhau, trái dấu hút nhau. Vật nhiễm điện cũng có thể hút vật trung hoà do phân bố lại điện tích.",
+          "summary_en": "Rubbing can transfer electrons. Like charges repel and unlike charges attract. A charged object can attract a neutral one by redistributing its charge.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Electric charge", "vi": "Điện tích", "ipa": "/ɪˈlek.trɪk tʃɑːdʒ/", "symbol_or_formula": "+ / -", "note": "" },
-            { "en": "Static electricity", "vi": "Tĩnh điện", "ipa": "/ˈstæt.ɪk ɪˌlekˈtrɪs.ə.ti/", "symbol_or_formula": "", "note": "" },
-            { "en": "Electron", "vi": "Electron", "ipa": "/ɪˈlek.trɒn/", "symbol_or_formula": "e⁻", "note": "" }
+            {
+              "en": "Electric charge",
+              "vi": "Điện tích",
+              "ipa": "/ɪˈlek.trɪk tʃɑːdʒ/",
+              "symbol_or_formula": "+ / -",
+              "note": ""
+            },
+            {
+              "en": "Static electricity",
+              "vi": "Tĩnh điện",
+              "ipa": "/ˈstæt.ɪk ɪˌlekˈtrɪs.ə.ti/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Electron",
+              "vi": "Electron",
+              "ipa": "/ɪˈlek.trɒn/",
+              "symbol_or_formula": "e⁻",
+              "note": ""
+            },
+            {
+              "en": "Charge",
+              "vi": "Điện tích",
+              "ipa": "[ʧɑːrʤ]"
+            },
+            {
+              "en": "Electrostatic force",
+              "vi": "Lực điện",
+              "ipa": "/ɪˌlek.trəʊˈstæt.ɪk fɔːs/"
+            },
+            {
+              "en": "Electrical neutrality",
+              "vi": "Trung hoà điện",
+              "ipa": "/ɪˈlek.trɪ.kəl njuːˈtræl.ə.ti/"
+            },
+            {
+              "en": "Polarisation",
+              "vi": "Phân cực",
+              "ipa": "/ˌpəʊ.lə.raɪˈzeɪ.ʃən/"
+            }
           ]
         },
         {
           "lesson_no": 21,
           "title_vi": "Dòng điện, nguồn điện",
-          "title_en": "Electric Current and Power Sources",
+          "title_en": "Electric current and sources",
           "discipline": "physics",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Dòng điện là dòng chuyển dời có hướng của điện tích. Nguồn điện duy trì hiệu điện thế. Trong mạch ngoài, chiều quy ước từ cực dương qua mạch đến cực âm; kim loại có electron chuyển dời ngược chiều quy ước.",
+          "summary_en": "Electric current is directed charge flow. A source maintains a potential difference. Conventional current flows from positive to negative in the external circuit; metal electrons drift oppositely.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Electric current", "vi": "Dòng điện", "ipa": "/ɪˈlek.trɪk ˈkʌr.ənt/", "symbol_or_formula": "", "note": "Dòng chuyển dời có hướng của các hạt mang điện" },
-            { "en": "Conductor", "vi": "Vật dẫn điện", "ipa": "/kənˈdʌk.tər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Insulator", "vi": "Vật cách điện", "ipa": "/ˈɪn.sjʊ.leɪ.tər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Power source / Battery", "vi": "Nguồn điện / Pin, ắc quy", "ipa": "/ˈpaʊər sɔːs/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Electric current",
+              "vi": "Dòng điện",
+              "ipa": "/ɪˈlek.trɪk ˈkʌr.ənt/",
+              "symbol_or_formula": "",
+              "note": "Dòng chuyển dời có hướng của các hạt mang điện"
+            },
+            {
+              "en": "Conductor",
+              "vi": "Vật dẫn điện",
+              "ipa": "/kənˈdʌk.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Insulator",
+              "vi": "Vật cách điện",
+              "ipa": "/ˈɪn.sjʊ.leɪ.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Power source / Battery",
+              "vi": "Nguồn điện / Pin, ắc quy",
+              "ipa": "/ˈpaʊər sɔːs/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Power source",
+              "vi": "Nguồn điện",
+              "ipa": "/ˈpaʊ.ər sɔːs/"
+            },
+            {
+              "en": "Closed circuit",
+              "vi": "Mạch kín",
+              "ipa": "/kləʊzd ˈsɜː.kɪt/"
+            }
           ]
         },
         {
           "lesson_no": 22,
           "title_vi": "Mạch điện đơn giản",
-          "title_en": "Simple Electric Circuits",
+          "title_en": "Simple electric circuits",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Mạch cơ bản có nguồn, dây, tải và công tắc. Dùng kí hiệu quy ước để vẽ sơ đồ. Công tắc mở làm gián đoạn đường dẫn; tránh nối trực tiếp hai cực nguồn bằng dây.",
+          "summary_en": "A basic circuit includes a source, wires, load and switch. Use standard symbols in diagrams. An open switch breaks the path. Avoid shorting the source.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Electric circuit", "vi": "Mạch điện", "ipa": "/ɪˈlek.trɪk ˈsɜː.kɪt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Circuit diagram", "vi": "Sơ đồ mạch điện", "ipa": "/ˈsɜː.kɪt ˈdaɪ.ə.ɡræm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Switch", "vi": "Công tắc (khóa K)", "ipa": "/swɪtʃ/", "symbol_or_formula": "", "note": "" },
-            { "en": "Fuse / Circuit breaker", "vi": "Cầu chì / Cầu dao tự động", "ipa": "/fjuːz/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Electric circuit",
+              "vi": "Mạch điện",
+              "ipa": "/ɪˈlek.trɪk ˈsɜː.kɪt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Circuit diagram",
+              "vi": "Sơ đồ mạch điện",
+              "ipa": "/ˈsɜː.kɪt ˈdaɪ.ə.ɡræm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Switch",
+              "vi": "Công tắc (khóa K)",
+              "ipa": "/swɪtʃ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Fuse / Circuit breaker",
+              "vi": "Cầu chì / Cầu dao tự động",
+              "ipa": "/fjuːz/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Wire",
+              "vi": "Dây dẫn",
+              "ipa": "/waɪər/"
+            },
+            {
+              "en": "Circuit symbol",
+              "vi": "Kí hiệu mạch",
+              "ipa": "/ˈsɜː.kɪt ˈsɪm.bəl/"
+            },
+            {
+              "en": "Fuse",
+              "vi": "Cầu chì",
+              "ipa": "/fjuːz/"
+            },
+            {
+              "en": "Short circuit",
+              "vi": "Đoản mạch",
+              "ipa": "[ʃɔːrt ˈsɜr.kɪt]"
+            }
           ]
         },
         {
           "lesson_no": 23,
           "title_vi": "Tác dụng của dòng điện",
-          "title_en": "Effects of Electric Current",
+          "title_en": "Effects of electric current",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Dòng điện có thể gây tác dụng nhiệt, phát sáng, hoá học, từ và sinh lí. Một thiết bị có thể biểu hiện nhiều tác dụng. Chọn ví dụ phù hợp và dùng mô phỏng hoặc nguồn thấp áp theo hướng dẫn học đường.",
+          "summary_en": "Current can produce heating, light, chemical, magnetic and physiological effects. Several may occur in one device. Use a simulation or supervised low-voltage equipment.",
           "integration_links": [
-            { "target_lesson_no": 37, "note_vi": "Tác dụng sinh lí của dòng điện lên hệ thần kinh và cơ bắp." }
+            {
+              "target_lesson_no": 37,
+              "note_vi": "Tác dụng sinh lí của dòng điện lên hệ thần kinh và cơ bắp."
+            }
           ],
           "glossary_seed": [
-            { "en": "Thermal effect", "vi": "Tác dụng nhiệt", "ipa": "/ˈθɜː.məl ɪˈfekt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Luminous effect", "vi": "Tác dụng phát sáng", "ipa": "/ˈluː.mɪ.nəs ɪˈfekt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Chemical effect", "vi": "Tác dụng hóa học", "ipa": "/ˈkem.ɪ.kəl ɪˈfekt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Physiological effect", "vi": "Tác dụng sinh lí", "ipa": "/ˌfɪz.i.əˈlɒdʒ.ɪ.kəl ɪˈfekt/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Thermal effect",
+              "vi": "Tác dụng nhiệt",
+              "ipa": "/ˈθɜː.məl ɪˈfekt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Luminous effect",
+              "vi": "Tác dụng phát sáng",
+              "ipa": "/ˈluː.mɪ.nəs ɪˈfekt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Chemical effect",
+              "vi": "Tác dụng hóa học",
+              "ipa": "/ˈkem.ɪ.kəl ɪˈfekt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Physiological effect",
+              "vi": "Tác dụng sinh lí",
+              "ipa": "/ˌfɪz.i.əˈlɒdʒ.ɪ.kəl ɪˈfekt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Heating effect",
+              "vi": "Tác dụng nhiệt",
+              "ipa": "/ˈhiː.tɪŋ ɪˈfekt/"
+            },
+            {
+              "en": "Lighting effect",
+              "vi": "Tác dụng phát sáng",
+              "ipa": "/ˈlaɪ.tɪŋ ɪˈfekt/"
+            },
+            {
+              "en": "Magnetic effect",
+              "vi": "Tác dụng từ",
+              "ipa": "/mæɡˈnet.ɪk ɪˈfekt/"
+            }
           ]
         },
         {
           "lesson_no": 24,
           "title_vi": "Cường độ dòng điện và hiệu điện thế",
-          "title_en": "Current Intensity and Voltage",
+          "title_en": "Current and potential difference",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "I đo bằng ampe; U đo bằng vôn. Ampe kế mắc nối tiếp với phần mạch cần đo; vôn kế mắc song song giữa hai điểm. Chọn thang đo và cực tính phù hợp.",
+          "summary_en": "Current is measured in amperes and potential difference in volts. Connect an ammeter in series and a voltmeter across the two points. Select an appropriate range and polarity.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Current intensity", "vi": "Cường độ dòng điện", "ipa": "/ˈkʌr.ənt ɪnˈten.sɪ.ti/", "symbol_or_formula": "I (A)", "note": "Đơn vị Ampere (A)" },
-            { "en": "Voltage", "vi": "Hiệu điện thế", "ipa": "/ˈvəʊl.tɪdʒ/", "symbol_or_formula": "U / V (V)", "note": "Đơn vị Volt (V); SGK VN ký hiệu U, quốc tế hay ký hiệu V" },
-            { "en": "Ammeter", "vi": "Ampe kế", "ipa": "/ˈæm.iː.tər/", "symbol_or_formula": "A", "note": "Mắc nối tiếp (Series)" },
-            { "en": "Voltmeter", "vi": "Vôn kế", "ipa": "/ˈvəʊlt.miː.tər/", "symbol_or_formula": "V", "note": "Mắc song song (Parallel)" }
+            {
+              "en": "Current intensity",
+              "vi": "Cường độ dòng điện",
+              "ipa": "/ˈkʌr.ənt ɪnˈten.sɪ.ti/",
+              "symbol_or_formula": "I (A)",
+              "note": "Đơn vị Ampere (A)"
+            },
+            {
+              "en": "Voltage",
+              "vi": "Hiệu điện thế",
+              "ipa": "/ˈvəʊl.tɪdʒ/",
+              "symbol_or_formula": "U / V (V)",
+              "note": "Đơn vị Volt (V); SGK VN ký hiệu U, quốc tế hay ký hiệu V"
+            },
+            {
+              "en": "Ammeter",
+              "vi": "Ampe kế",
+              "ipa": "/ˈæm.iː.tər/",
+              "symbol_or_formula": "A",
+              "note": "Mắc nối tiếp (Series)"
+            },
+            {
+              "en": "Voltmeter",
+              "vi": "Vôn kế",
+              "ipa": "/ˈvəʊlt.miː.tər/",
+              "symbol_or_formula": "V",
+              "note": "Mắc song song (Parallel)"
+            },
+            {
+              "en": "Ampere",
+              "vi": "Ampe",
+              "ipa": "[ˈæmˌpɪr]"
+            },
+            {
+              "en": "Volt",
+              "vi": "Vôn",
+              "ipa": "[voʊlt]"
+            },
+            {
+              "en": "Potential difference",
+              "vi": "Hiệu điện thế",
+              "ipa": "/pəˈten.ʃəl ˈdɪf.ər.əns/"
+            },
+            {
+              "en": "Milliampere",
+              "vi": "Miliampe",
+              "ipa": "/ˌmɪl.iˈæm.peər/"
+            }
           ]
         },
         {
           "lesson_no": 25,
           "title_vi": "Thực hành đo cường độ dòng điện và hiệu điện thế",
-          "title_en": "Experiment: Measuring Current and Voltage",
+          "title_en": "Measuring current and voltage",
           "discipline": "physics",
           "is_practical": true,
+          "summary_vi": "Vẽ mạch rồi lắp khi công tắc mở. Mắc đồng hồ đúng vị trí và chọn thang đo phù hợp. Đọc và ghi I, U cùng đơn vị; kiểm tra lại nếu chỉ số bất thường.",
+          "summary_en": "Draw the circuit and assemble it with the switch open. Connect meters correctly, choose the range and record I and U with units. Recheck unusual readings.",
           "integration_links": [
-            { "target_lesson_no": 1, "note_vi": "Tuân thủ quy tắc an toàn điện trong phòng thí nghiệm." }
+            {
+              "target_lesson_no": 1,
+              "note_vi": "Tuân thủ quy tắc an toàn điện trong phòng thí nghiệm."
+            }
           ],
           "glossary_seed": [
-            { "en": "Series connection", "vi": "Mắc nối tiếp", "ipa": "/ˈsɪə.riːz kəˈnek.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Parallel connection", "vi": "Mắc song song", "ipa": "/ˈpær.ə.lel kəˈnek.ʃən/", "symbol_or_formula": "", "note": "" }
-          ]
-        }
-      ]
-    },
-    {
-      "chapter_no": 6,
-      "code": "CHUONG_VI",
-      "title_vi": "Chương VI. Nhiệt",
-      "title_en": "Chapter VI. Heat and Thermal Energy",
-      "discipline": "physics",
-      "lessons": [
-        {
-          "lesson_no": 26,
-          "title_vi": "Năng lượng nhiệt và nội năng",
-          "title_en": "Thermal Energy and Internal Energy",
-          "discipline": "physics",
-          "is_practical": false,
-          "integration_links": [
-            { "target_lesson_no": 2, "note_vi": "Sự truyền năng lượng nhiệt trong phản ứng tỏa nhiệt và thu nhiệt." }
-          ],
-          "glossary_seed": [
-            { "en": "Thermal energy", "vi": "Năng lượng nhiệt", "ipa": "/ˈθɜː.məl ˈen.ə.dʒi/", "symbol_or_formula": "J", "note": "" },
-            { "en": "Internal energy", "vi": "Nội năng", "ipa": "/ɪnˈtɜː.nəl ˈen.ə.dʒi/", "symbol_or_formula": "U (J)", "note": "" },
-            { "en": "Heat", "vi": "Nhiệt lượng", "ipa": "/hiːt/", "symbol_or_formula": "Q (J)", "note": "" },
-            { "en": "Temperature", "vi": "Nhiệt độ", "ipa": "/ˈtem.prə.tʃər/", "symbol_or_formula": "°C / K", "note": "" }
-          ]
-        },
-        {
-          "lesson_no": 27,
-          "title_vi": "Thực hành đo năng lượng nhiệt bằng joulemeter",
-          "title_en": "Experiment: Measuring Thermal Energy with a Joulemeter",
-          "discipline": "physics",
-          "is_practical": true,
-          "integration_links": [],
-          "glossary_seed": [
-            { "en": "Joulemeter", "vi": "Đồng hồ đo năng lượng nhiệt (Joulemeter)", "ipa": "/ˈdʒuːl.miː.tər/", "symbol_or_formula": "J", "note": "SGK KNTT giữ trực tiếp thuật ngữ joulemeter" },
-            { "en": "Calorimeter", "vi": "Nhiệt lượng kế", "ipa": "/ˌkæl.əˈrɪm.ɪ.tər/", "symbol_or_formula": "", "note": "" }
-          ]
-        },
-        {
-          "lesson_no": 28,
-          "title_vi": "Sự truyền nhiệt",
-          "title_en": "Heat Transfer",
-          "discipline": "physics",
-          "is_practical": false,
-          "integration_links": [
-            { "target_lesson_no": 39, "note_vi": "Da người điều hòa thân nhiệt qua bức xạ, dẫn nhiệt, đối lưu và bay hơi mồ hôi." }
-          ],
-          "glossary_seed": [
-            { "en": "Conduction", "vi": "Dẫn nhiệt", "ipa": "/kənˈdʌk.ʃən/", "symbol_or_formula": "", "note": "Chủ yếu trong chất rắn" },
-            { "en": "Convection", "vi": "Đối lưu", "ipa": "/kənˈvek.ʃən/", "symbol_or_formula": "", "note": "Trong chất lỏng và chất khí" },
-            { "en": "Thermal radiation", "vi": "Bức xạ nhiệt", "ipa": "/ˈθɜː.məl ˌreɪ.diˈeɪ.ʃən/", "symbol_or_formula": "", "note": "Truyền được trong chân không" },
-            { "en": "Greenhouse effect", "vi": "Hiệu ứng nhà kính", "ipa": "/ˈɡriːn.haʊs ɪˈfekt/", "symbol_or_formula": "", "note": "" }
-          ]
-        },
-        {
-          "lesson_no": 29,
-          "title_vi": "Sự nở vì nhiệt",
-          "title_en": "Thermal Expansion",
-          "discipline": "physics",
-          "is_practical": false,
-          "integration_links": [],
-          "glossary_seed": [
-            { "en": "Thermal expansion", "vi": "Sự nở vì nhiệt", "ipa": "/ˈθɜː.məl ɪkˈspæn.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Bimetallic strip", "vi": "Băng kép", "ipa": "/ˌbaɪ.məˈtæl.ɪk strɪp/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Series connection",
+              "vi": "Mắc nối tiếp",
+              "ipa": "/ˈsɪə.riːz kəˈnek.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Parallel connection",
+              "vi": "Mắc song song",
+              "ipa": "/ˈpær.ə.lel kəˈnek.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Ammeter",
+              "vi": "Ampe kế",
+              "ipa": "/ˈæm.iː.tər/",
+              "symbol_or_formula": "A",
+              "note": "Mắc nối tiếp (Series)"
+            },
+            {
+              "en": "Voltmeter",
+              "vi": "Vôn kế",
+              "ipa": "/ˈvəʊlt.miː.tər/",
+              "symbol_or_formula": "V",
+              "note": "Mắc song song (Parallel)"
+            },
+            {
+              "en": "Upper measurement limit",
+              "vi": "Giới hạn đo",
+              "ipa": "/ˈʌp.ər ˈmeʒ.ə.mənt ˈlɪm.ɪt/"
+            },
+            {
+              "en": "Scale interval",
+              "vi": "Độ chia nhỏ nhất",
+              "ipa": "/skeɪl ˈɪn.tə.vəl/"
+            },
+            {
+              "en": "Polarity",
+              "vi": "Cực tính",
+              "ipa": "/pəˈlær.ə.ti/"
+            }
           ]
         }
       ]
     },
     {
       "chapter_no": 7,
+      "code": "CHUONG_VI",
+      "title_vi": "Chương VI. Nhiệt",
+      "title_en": "Chapter VI. Thermal Physics",
+      "discipline": "physics",
+      "lessons": [
+        {
+          "lesson_no": 26,
+          "title_vi": "Năng lượng nhiệt và nội năng",
+          "title_en": "Thermal energy and internal energy",
+          "discipline": "physics",
+          "is_practical": false,
+          "summary_vi": "Năng lượng nhiệt gắn với chuyển động của các phân tử. Nội năng gồm động năng và thế năng tương tác vi mô. Nội năng có thể đổi do thực hiện công hoặc truyền nhiệt; nhiệt độ không nói lên toàn bộ nội năng.",
+          "summary_en": "Thermal energy is associated with particle motion. Internal energy includes microscopic kinetic and interaction energies. Work and heat transfer can change it. Temperature alone does not specify total internal energy.",
+          "integration_links": [
+            {
+              "target_lesson_no": 2,
+              "note_vi": "Sự truyền năng lượng nhiệt trong phản ứng tỏa nhiệt và thu nhiệt."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Thermal energy",
+              "vi": "Năng lượng nhiệt",
+              "ipa": "/ˈθɜː.məl ˈen.ə.dʒi/",
+              "symbol_or_formula": "J",
+              "note": ""
+            },
+            {
+              "en": "Internal energy",
+              "vi": "Nội năng",
+              "ipa": "/ɪnˈtɜː.nəl ˈen.ə.dʒi/",
+              "symbol_or_formula": "U (J)",
+              "note": ""
+            },
+            {
+              "en": "Heat",
+              "vi": "Nhiệt lượng",
+              "ipa": "/hiːt/",
+              "symbol_or_formula": "Q (J)",
+              "note": ""
+            },
+            {
+              "en": "Temperature",
+              "vi": "Nhiệt độ",
+              "ipa": "/ˈtem.prə.tʃər/",
+              "symbol_or_formula": "°C / K",
+              "note": ""
+            },
+            {
+              "en": "Heat transfer",
+              "vi": "Truyền nhiệt",
+              "ipa": "/hiːt ˈtræns.fɜːr/"
+            },
+            {
+              "en": "Doing work",
+              "vi": "Thực hiện công",
+              "ipa": "/ˈduː.ɪŋ wɜːk/"
+            },
+            {
+              "en": "Thermal equilibrium",
+              "vi": "Cân bằng nhiệt",
+              "ipa": "[ˈθɜːr.məl ˌɪ.kwəˈlɪb.ri.əm]"
+            }
+          ]
+        },
+        {
+          "lesson_no": 27,
+          "title_vi": "Thực hành đo năng lượng nhiệt bằng joulemeter",
+          "title_en": "Measuring thermal energy with a joulemeter",
+          "discipline": "physics",
+          "is_practical": true,
+          "summary_vi": "Ghi nhiệt độ đầu và cuối, đọc năng lượng cấp từ joulemeter. Giữ khối lượng nước và bố trí khi so sánh. Năng lượng điện cấp có thể làm nóng cả bình và môi trường.",
+          "summary_en": "Record initial and final temperatures and energy input from a joulemeter. Keep water mass and setup constant for comparisons. Some input also warms the container and surroundings.",
+          "integration_links": [],
+          "glossary_seed": [
+            {
+              "en": "Joulemeter",
+              "vi": "Đồng hồ đo năng lượng nhiệt (Joulemeter)",
+              "ipa": "/ˈdʒuːl.miː.tər/",
+              "symbol_or_formula": "J",
+              "note": "SGK KNTT giữ trực tiếp thuật ngữ joulemeter"
+            },
+            {
+              "en": "Calorimeter",
+              "vi": "Nhiệt lượng kế",
+              "ipa": "/ˌkæl.əˈrɪm.ɪ.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Energy input",
+              "vi": "Năng lượng cung cấp",
+              "ipa": "/ˈen.ə.dʒi ˈɪn.pʊt/"
+            },
+            {
+              "en": "Temperature rise",
+              "vi": "Độ tăng nhiệt độ",
+              "ipa": "/ˈtem.prə.tʃər raɪz/"
+            },
+            {
+              "en": "Specific heat capacity",
+              "vi": "Nhiệt dung riêng",
+              "ipa": "/spəˈsɪf.ɪk hiːt kəˈpæs.ə.ti/"
+            },
+            {
+              "en": "Heat loss",
+              "vi": "Thất thoát nhiệt",
+              "ipa": "/hiːt lɒs/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 28,
+          "title_vi": "Sự truyền nhiệt",
+          "title_en": "Heat transfer",
+          "discipline": "physics",
+          "is_practical": false,
+          "summary_vi": "Dẫn nhiệt truyền năng lượng qua tương tác vật chất; đối lưu gắn với chuyển động khối của chất lỏng hoặc khí. Bức xạ nhiệt truyền được qua chân không. Năng lượng truyền tự phát từ nơi nóng sang nơi lạnh.",
+          "summary_en": "Conduction transfers energy by interactions within matter. Convection involves bulk fluid movement. Thermal radiation travels through a vacuum. Heat flows spontaneously from warmer to cooler regions.",
+          "integration_links": [
+            {
+              "target_lesson_no": 39,
+              "note_vi": "Da người điều hòa thân nhiệt qua bức xạ, dẫn nhiệt, đối lưu và bay hơi mồ hôi."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Conduction",
+              "vi": "Dẫn nhiệt",
+              "ipa": "/kənˈdʌk.ʃən/",
+              "symbol_or_formula": "",
+              "note": "Chủ yếu trong chất rắn"
+            },
+            {
+              "en": "Convection",
+              "vi": "Đối lưu",
+              "ipa": "/kənˈvek.ʃən/",
+              "symbol_or_formula": "",
+              "note": "Trong chất lỏng và chất khí"
+            },
+            {
+              "en": "Thermal radiation",
+              "vi": "Bức xạ nhiệt",
+              "ipa": "/ˈθɜː.məl ˌreɪ.diˈeɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": "Truyền được trong chân không"
+            },
+            {
+              "en": "Greenhouse effect",
+              "vi": "Hiệu ứng nhà kính",
+              "ipa": "/ˈɡriːn.haʊs ɪˈfekt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Insulation",
+              "vi": "Cách nhiệt",
+              "ipa": "/ˌɪn.sjʊˈleɪ.ʃən/"
+            },
+            {
+              "en": "Radiation absorption",
+              "vi": "Hấp thụ bức xạ",
+              "ipa": "/ˌreɪ.diˈeɪ.ʃən əbˈzɔːp.ʃən/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 29,
+          "title_vi": "Sự nở vì nhiệt",
+          "title_en": "Thermal expansion",
+          "discipline": "physics",
+          "is_practical": false,
+          "summary_vi": "Phần lớn chất rắn, lỏng và khí nở khi nóng lên trong điều kiện khảo sát. Cần nêu điều kiện, chẳng hạn khí có thể tăng áp suất trong bình cứng thay vì tăng thể tích. Khe co giãn giảm ứng suất nhiệt.",
+          "summary_en": "Most solids, liquids and gases expand when heated under suitable conditions. In a rigid vessel a gas can increase pressure without expanding. Expansion gaps reduce thermal stress.",
+          "integration_links": [],
+          "glossary_seed": [
+            {
+              "en": "Thermal expansion",
+              "vi": "Sự nở vì nhiệt",
+              "ipa": "/ˈθɜː.məl ɪkˈspæn.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Bimetallic strip",
+              "vi": "Băng kép",
+              "ipa": "/ˌbaɪ.məˈtæl.ɪk strɪp/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Expansion gap",
+              "vi": "Khe giãn nở",
+              "ipa": "/ɪkˈspæn.ʃən ɡæp/"
+            },
+            {
+              "en": "Contraction",
+              "vi": "Co lại",
+              "ipa": "/kənˈtræk.ʃən/"
+            },
+            {
+              "en": "Gas pressure",
+              "vi": "Áp suất khí",
+              "ipa": "/ɡæs ˈpreʃ.ər/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_no": 8,
       "code": "CHUONG_VII",
       "title_vi": "Chương VII. Sinh học cơ thể người",
       "title_en": "Chapter VII. Human Biology",
@@ -520,163 +1740,605 @@
         {
           "lesson_no": 30,
           "title_vi": "Khái quát về cơ thể người",
-          "title_en": "Overview of the Human Body",
+          "title_en": "Overview of the human body",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tế bào tạo mô, mô tạo cơ quan, các cơ quan phối hợp trong hệ. Hệ tiêu hoá, hô hấp, tuần hoàn và bài tiết trao đổi vật chất. Hệ thần kinh và nội tiết tham gia điều hoà.",
+          "summary_en": "Cells form tissues, tissues form organs and organs cooperate in systems. Digestive, respiratory, circulatory and excretory systems exchange materials. Nervous and endocrine systems help regulate them.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Organ system", "vi": "Hệ cơ quan", "ipa": "/ˈɔː.ɡən ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Tissue", "vi": "Mô", "ipa": "/ˈtɪʃ.uː/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Organ system",
+              "vi": "Hệ cơ quan",
+              "ipa": "/ˈɔː.ɡən ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Tissue",
+              "vi": "Mô",
+              "ipa": "/ˈtɪʃ.uː/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Organ",
+              "vi": "Cơ quan",
+              "ipa": "/ˈɔː.ɡən/"
+            },
+            {
+              "en": "Coordination",
+              "vi": "Phối hợp",
+              "ipa": "/kəʊˌɔː.dɪˈneɪ.ʃən/"
+            },
+            {
+              "en": "Cell",
+              "vi": "Tế bào",
+              "ipa": "/sel/"
+            }
           ]
         },
         {
           "lesson_no": 31,
           "title_vi": "Hệ vận động ở người",
-          "title_en": "The Human Locomotor System",
+          "title_en": "The human musculoskeletal system",
           "discipline": "biology",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Bộ xương nâng đỡ, bảo vệ; khớp nối xương và cho phép vận động ở mức khác nhau. Cơ co tạo lực kéo qua gân. Nhiều vận động cần cặp cơ đối kháng.",
+          "summary_en": "The skeleton supports and protects the body. Joints connect bones and allow varying movement. Muscles pull through tendons, often working in opposing pairs.",
           "integration_links": [
-            { "target_lesson_no": 18, "note_vi": "Khớp xương và cơ bắp vận hành như hệ đòn bẩy và moment lực." }
+            {
+              "target_lesson_no": 18,
+              "note_vi": "Khớp xương và cơ bắp vận hành như hệ đòn bẩy và moment lực."
+            }
           ],
           "glossary_seed": [
-            { "en": "Skeletal system", "vi": "Hệ xương", "ipa": "/ˈskel.ɪ.təl ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Muscular system", "vi": "Hệ cơ", "ipa": "/ˈmʌs.kjə.lər ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Joint", "vi": "Khớp xương", "ipa": "/dʒɔɪnt/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Skeletal system",
+              "vi": "Hệ xương",
+              "ipa": "/ˈskel.ɪ.təl ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Muscular system",
+              "vi": "Hệ cơ",
+              "ipa": "/ˈmʌs.kjə.lər ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Joint",
+              "vi": "Khớp xương",
+              "ipa": "/dʒɔɪnt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Bone",
+              "vi": "Xương",
+              "ipa": "/bəʊn/"
+            },
+            {
+              "en": "Skeletal muscle",
+              "vi": "Cơ vân",
+              "ipa": "/ˈskel.ɪ.təl ˈmʌs.əl/"
+            },
+            {
+              "en": "Tendon",
+              "vi": "Gân",
+              "ipa": "/ˈten.dən/"
+            },
+            {
+              "en": "Ligament",
+              "vi": "Dây chằng",
+              "ipa": "/ˈlɪɡ.ə.mənt/"
+            }
           ]
         },
         {
           "lesson_no": 32,
           "title_vi": "Dinh dưỡng và tiêu hóa ở người",
-          "title_en": "Nutrition and Human Digestion",
+          "title_en": "Human nutrition and digestion",
           "discipline": "biology",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Tiêu hoá cơ học làm nhỏ thức ăn, tiêu hoá hoá học phân giải chất nhờ enzyme. Ruột non là nơi hấp thu phần lớn chất dinh dưỡng. Khẩu phần cần đa dạng và cân đối.",
+          "summary_en": "Mechanical digestion breaks food into smaller pieces; enzymes break down molecules. Most nutrients are absorbed in the small intestine. A varied, balanced diet supplies different needs.",
           "integration_links": [
-            { "target_lesson_no": 7, "note_vi": "Enzyme tiêu hóa là chất xúc tác sinh học." },
-            { "target_lesson_no": 8, "note_vi": "Acid HCl trong dạ dày." }
+            {
+              "target_lesson_no": 7,
+              "note_vi": "Enzyme tiêu hóa là chất xúc tác sinh học."
+            },
+            {
+              "target_lesson_no": 8,
+              "note_vi": "Acid HCl trong dạ dày."
+            }
           ],
           "glossary_seed": [
-            { "en": "Digestive system", "vi": "Hệ tiêu hóa", "ipa": "/daɪˈdʒes.tɪv ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Nutrient", "vi": "Chất dinh dưỡng", "ipa": "/ˈnjuː.tri.ənt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Enzyme", "vi": "Enzyme (men tiêu hóa)", "ipa": "/ˈen.zaɪm/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Digestive system",
+              "vi": "Hệ tiêu hóa",
+              "ipa": "/daɪˈdʒes.tɪv ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Nutrient",
+              "vi": "Chất dinh dưỡng",
+              "ipa": "/ˈnjuː.tri.ənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Enzyme",
+              "vi": "Enzyme (men tiêu hóa)",
+              "ipa": "/ˈen.zaɪm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Nutrition",
+              "vi": "Dinh dưỡng",
+              "ipa": "/njuːˈtrɪʃ.ən/"
+            },
+            {
+              "en": "Absorption",
+              "vi": "Hấp thu",
+              "ipa": "[əbˈzɔːrp.ʃən]"
+            },
+            {
+              "en": "Mechanical digestion",
+              "vi": "Tiêu hoá cơ học",
+              "ipa": "/məˈkæn.ɪ.kəl daɪˈdʒes.tʃən/"
+            },
+            {
+              "en": "Intestinal villi",
+              "vi": "Lông ruột",
+              "ipa": "/ɪnˈtes.tɪ.nəl ˈvɪl.aɪ/"
+            }
           ]
         },
         {
           "lesson_no": 33,
           "title_vi": "Máu và hệ tuần hoàn của cơ thể người",
-          "title_en": "Blood and the Human Circulatory System",
+          "title_en": "Blood and circulation",
           "discipline": "biology",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Máu gồm huyết tương và các tế bào hay thành phần hữu hình: hồng cầu, bạch cầu, tiểu cầu. Tim bơm máu qua vòng phổi và vòng cơ thể. Mao mạch là nơi trao đổi chất với mô.",
+          "summary_en": "Blood contains plasma and formed elements: red cells, white cells and platelets. The heart drives pulmonary and systemic circulation. Capillaries support exchange with tissues.",
           "integration_links": [
-            { "target_lesson_no": 16, "note_vi": "Huyết áp liên hệ đến áp suất chất lỏng trong mạch kín." }
+            {
+              "target_lesson_no": 16,
+              "note_vi": "Huyết áp liên hệ đến áp suất chất lỏng trong mạch kín."
+            }
           ],
           "glossary_seed": [
-            { "en": "Circulatory system", "vi": "Hệ tuần hoàn", "ipa": "/ˌsɜː.kjəˈleɪ.tər.i ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Red blood cell", "vi": "Hồng cầu", "ipa": "/red blʌd sel/", "symbol_or_formula": "", "note": "" },
-            { "en": "White blood cell", "vi": "Bạch cầu", "ipa": "/waɪt blʌd sel/", "symbol_or_formula": "", "note": "" },
-            { "en": "Blood pressure", "vi": "Huyết áp", "ipa": "/ˈblʌd ˌpreʃ.ər/", "symbol_or_formula": "mmHg", "note": "" }
+            {
+              "en": "Circulatory system",
+              "vi": "Hệ tuần hoàn",
+              "ipa": "/ˌsɜː.kjəˈleɪ.tər.i ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Red blood cell",
+              "vi": "Hồng cầu",
+              "ipa": "/red blʌd sel/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "White blood cell",
+              "vi": "Bạch cầu",
+              "ipa": "/waɪt blʌd sel/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Blood pressure",
+              "vi": "Huyết áp",
+              "ipa": "/ˈblʌd ˌpreʃ.ər/",
+              "symbol_or_formula": "mmHg",
+              "note": ""
+            },
+            {
+              "en": "Capillary",
+              "vi": "Mao mạch",
+              "ipa": "/kəˈpɪl.ər.i/"
+            },
+            {
+              "en": "Plasma",
+              "vi": "Huyết tương",
+              "ipa": "/ˈplæz.mə/"
+            },
+            {
+              "en": "Platelet",
+              "vi": "Tiểu cầu",
+              "ipa": "/ˈpleɪt.lət/"
+            }
           ]
         },
         {
           "lesson_no": 34,
           "title_vi": "Hệ hô hấp ở người",
-          "title_en": "The Human Respiratory System",
+          "title_en": "The human respiratory system",
           "discipline": "biology",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Thông khí đưa không khí vào và ra phổi. Phế nang có bề mặt lớn, thành mỏng và nhiều mao mạch để trao đổi O₂ và CO₂ bằng khuếch tán. Cơ hoành tham gia thay đổi thể tích lồng ngực.",
+          "summary_en": "Ventilation moves air into and out of lungs. Alveoli provide large, thin surfaces and capillaries for O₂ and CO₂ diffusion. The diaphragm helps change chest volume.",
           "integration_links": [
-            { "target_lesson_no": 16, "note_vi": "Thông khí ở phổi nhờ chênh lệch áp suất khí." }
+            {
+              "target_lesson_no": 16,
+              "note_vi": "Thông khí ở phổi nhờ chênh lệch áp suất khí."
+            }
           ],
           "glossary_seed": [
-            { "en": "Respiratory system", "vi": "Hệ hô hấp", "ipa": "/rɪˈspɪr.ə.tər.i ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Alveolus (Alveoli)", "vi": "Phế nang", "ipa": "/ælˈviː.ə.ləs/", "symbol_or_formula": "", "note": "" },
-            { "en": "Gas exchange", "vi": "Trao đổi khí", "ipa": "/ɡæs ɪksˈtʃeɪndʒ/", "symbol_or_formula": "O₂ / CO₂", "note": "" }
+            {
+              "en": "Respiratory system",
+              "vi": "Hệ hô hấp",
+              "ipa": "/rɪˈspɪr.ə.tər.i ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Alveolus (Alveoli)",
+              "vi": "Phế nang",
+              "ipa": "/ælˈviː.ə.ləs/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Gas exchange",
+              "vi": "Trao đổi khí",
+              "ipa": "/ɡæs ɪksˈtʃeɪndʒ/",
+              "symbol_or_formula": "O₂ / CO₂",
+              "note": ""
+            },
+            {
+              "en": "Trachea",
+              "vi": "Khí quản",
+              "ipa": "/trəˈkiː.ə/"
+            },
+            {
+              "en": "Alveolus",
+              "vi": "Phế nang",
+              "ipa": "/ˌæl.viˈəʊ.ləs/"
+            },
+            {
+              "en": "Diaphragm",
+              "vi": "Cơ hoành",
+              "ipa": "[ˈdaɪ.ə.fræɡm]"
+            },
+            {
+              "en": "Ventilation",
+              "vi": "Thông khí",
+              "ipa": "/ˌven.tɪˈleɪ.ʃən/"
+            },
+            {
+              "en": "Diffusion",
+              "vi": "Khuếch tán",
+              "ipa": "/dɪˈfjuː.ʒən/"
+            }
           ]
         },
         {
           "lesson_no": 35,
           "title_vi": "Hệ bài tiết ở người",
-          "title_en": "The Human Excretory System",
+          "title_en": "The human excretory system",
           "discipline": "biology",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Hệ tiết niệu gồm thận, niệu quản, bàng quang, niệu đạo. Đơn vị thận tham gia lọc, tái hấp thu và bài tiết tiếp để hình thành nước tiểu. Thận góp phần điều chỉnh nước và muối.",
+          "summary_en": "The urinary system includes kidneys, ureters, bladder and urethra. Nephrons filter, reabsorb and secrete substances to form urine. The kidneys regulate water and salts.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Excretory system", "vi": "Hệ bài tiết", "ipa": "/ɪkˈskriː.tər.i ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Kidney", "vi": "Thận", "ipa": "/ˈkɪd.ni/", "symbol_or_formula": "", "note": "" },
-            { "en": "Nephron", "vi": "Đơn vị chức năng thận (Nephron)", "ipa": "/ˈnef.rɒn/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Excretory system",
+              "vi": "Hệ bài tiết",
+              "ipa": "/ɪkˈskriː.tər.i ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Kidney",
+              "vi": "Thận",
+              "ipa": "/ˈkɪd.ni/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Nephron",
+              "vi": "Đơn vị chức năng thận (Nephron)",
+              "ipa": "/ˈnef.rɒn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Urine",
+              "vi": "Nước tiểu",
+              "ipa": "[ˈjʊr.ɪn]"
+            },
+            {
+              "en": "Ureter",
+              "vi": "Niệu quản",
+              "ipa": "/jʊˈriː.tər/"
+            },
+            {
+              "en": "Urethra",
+              "vi": "Niệu đạo",
+              "ipa": "/jʊˈriː.θrə/"
+            }
           ]
         },
         {
           "lesson_no": 36,
           "title_vi": "Điều hòa môi trường trong của cơ thể người",
-          "title_en": "Homeostasis in the Human Body",
+          "title_en": "Human homeostasis",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Môi trường trong gồm máu, dịch mô và bạch huyết. Điều hoà giúp duy trì các chỉ số trong khoảng phù hợp. Phản hồi âm tạo đáp ứng có xu hướng chống lại thay đổi ban đầu.",
+          "summary_en": "The internal environment includes blood, tissue fluid and lymph. Regulation keeps conditions within workable ranges. Negative feedback counteracts a change.",
           "integration_links": [
-            { "target_lesson_no": 9, "note_vi": "Duy trì pH máu ổn định quanh mức 7.35 - 7.45." }
+            {
+              "target_lesson_no": 9,
+              "note_vi": "Duy trì pH máu ổn định quanh mức 7.35 - 7.45."
+            }
           ],
           "glossary_seed": [
-            { "en": "Homeostasis", "vi": "Cân bằng môi trường trong (nội môi)", "ipa": "/ˌhəʊ.mi.əʊˈsteɪ.sɪs/", "symbol_or_formula": "", "note": "" },
-            { "en": "Internal environment", "vi": "Môi trường trong cơ thể", "ipa": "/ɪnˈtɜː.nəl ɪnˈvaɪ.rən.mənt/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Homeostasis",
+              "vi": "Cân bằng môi trường trong (nội môi)",
+              "ipa": "/ˌhəʊ.mi.əʊˈsteɪ.sɪs/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Internal environment",
+              "vi": "Môi trường trong cơ thể",
+              "ipa": "/ɪnˈtɜː.nəl ɪnˈvaɪ.rən.mənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Negative feedback",
+              "vi": "Phản hồi âm",
+              "ipa": "/ˈneɡ.ə.tɪv ˈfiːd.bæk/"
+            },
+            {
+              "en": "Tissue fluid",
+              "vi": "Dịch mô",
+              "ipa": "/ˈtɪʃ.uː ˈfluː.ɪd/"
+            },
+            {
+              "en": "Lymph",
+              "vi": "Bạch huyết",
+              "ipa": "/lɪmf/"
+            }
           ]
         },
         {
           "lesson_no": 37,
           "title_vi": "Hệ thần kinh và các giác quan ở người",
-          "title_en": "The Nervous System and Sensory Organs",
+          "title_en": "The nervous system and senses",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Hệ thần kinh trung ương gồm não và tuỷ sống; hệ ngoại biên gồm dây và hạch thần kinh. Thụ thể tiếp nhận kích thích, tín hiệu được xử lí để tạo đáp ứng. Mắt và tai tiếp nhận các dạng kích thích khác nhau.",
+          "summary_en": "The central nervous system includes brain and spinal cord. Peripheral nerves and ganglia link the body to them. Receptors detect stimuli and signals are processed to produce responses.",
           "integration_links": [
-            { "target_lesson_no": 23, "note_vi": "Xung thần kinh là tín hiệu điện sinh học." }
+            {
+              "target_lesson_no": 23,
+              "note_vi": "Xung thần kinh là tín hiệu điện sinh học."
+            }
           ],
           "glossary_seed": [
-            { "en": "Nervous system", "vi": "Hệ thần kinh", "ipa": "/ˈnɜː.vəs ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Neuron", "vi": "Tế bào thần kinh (Nơ-ron)", "ipa": "/ˈnjʊə.rɒn/", "symbol_or_formula": "", "note": "" },
-            { "en": "Reflex", "vi": "Phản xạ", "ipa": "/ˈriː.fleks/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Nervous system",
+              "vi": "Hệ thần kinh",
+              "ipa": "/ˈnɜː.vəs ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Neuron",
+              "vi": "Tế bào thần kinh (Nơ-ron)",
+              "ipa": "/ˈnjʊə.rɒn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Reflex",
+              "vi": "Phản xạ",
+              "ipa": "/ˈriː.fleks/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Brain",
+              "vi": "Não",
+              "ipa": "[breɪn]"
+            },
+            {
+              "en": "Spinal cord",
+              "vi": "Tuỷ sống",
+              "ipa": "[ˈspaɪn.əl kɔːrd]"
+            },
+            {
+              "en": "Receptor",
+              "vi": "Thụ thể",
+              "ipa": "[rɪˈsɛp.tər]"
+            },
+            {
+              "en": "Sensory nerve",
+              "vi": "Dây cảm giác",
+              "ipa": "[ˈsɛn.sə.ri nɜːrv]"
+            },
+            {
+              "en": "Motor nerve",
+              "vi": "Dây vận động",
+              "ipa": "[ˈmoʊ.tər nɜːrv]"
+            }
           ]
         },
         {
           "lesson_no": 38,
           "title_vi": "Hệ nội tiết ở người",
-          "title_en": "The Human Endocrine System",
+          "title_en": "The human endocrine system",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tuyến nội tiết tiết hormone vào máu. Hormone tác động lên tế bào đích có thụ thể phù hợp. Insulin góp phần giảm glucose máu; glucagon góp phần tăng glucose máu.",
+          "summary_en": "Endocrine glands release hormones into the blood. Target cells have suitable receptors. Insulin helps lower blood glucose; glucagon helps raise it.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Endocrine system", "vi": "Hệ nội tiết", "ipa": "/ˈen.dəʊ.kraɪn ˈsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Hormone", "vi": "Hoocmôn (Hormone)", "ipa": "/ˈhɔː.məʊn/", "symbol_or_formula": "", "note": "" },
-            { "en": "Insulin", "vi": "Insulin", "ipa": "/ˈɪn.sjʊ.lɪn/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Endocrine system",
+              "vi": "Hệ nội tiết",
+              "ipa": "/ˈen.dəʊ.kraɪn ˈsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Hormone",
+              "vi": "Hoocmôn (Hormone)",
+              "ipa": "/ˈhɔː.məʊn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Insulin",
+              "vi": "Insulin",
+              "ipa": "/ˈɪn.sjʊ.lɪn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Endocrine gland",
+              "vi": "Tuyến nội tiết",
+              "ipa": "/ˈen.dəʊ.kraɪn ɡlænd/"
+            },
+            {
+              "en": "Target organ",
+              "vi": "Cơ quan đích",
+              "ipa": "/ˈtɑː.ɡɪt ˈɔː.ɡən/"
+            },
+            {
+              "en": "Specific receptor",
+              "vi": "Thụ thể đặc hiệu",
+              "ipa": "/spəˈsɪf.ɪk rɪˈsep.tər/"
+            },
+            {
+              "en": "Exocrine gland",
+              "vi": "Tuyến ngoại tiết",
+              "ipa": "/ˈek.sə.kraɪn ɡlænd/"
+            }
           ]
         },
         {
           "lesson_no": 39,
           "title_vi": "Da và điều hòa thân nhiệt ở người",
-          "title_en": "Skin and Thermoregulation",
+          "title_en": "Skin and temperature regulation",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Da bảo vệ, cảm nhận và hỗ trợ điều hoà nhiệt. Khi nóng, tăng tiết mồ hôi và tăng lưu lượng máu qua da hỗ trợ mất nhiệt; khi lạnh, co mạch da và run có thể giúp giữ hoặc sinh nhiệt.",
+          "summary_en": "Skin protects, senses and helps regulate temperature. Sweating and increased skin blood flow help lose heat; reduced skin blood flow and shivering help retain or generate heat.",
           "integration_links": [
-            { "target_lesson_no": 28, "note_vi": "Cơ chế tỏa nhiệt của da dựa trên dẫn nhiệt, đối lưu, bức xạ nhiệt và bay hơi." }
+            {
+              "target_lesson_no": 28,
+              "note_vi": "Cơ chế tỏa nhiệt của da dựa trên dẫn nhiệt, đối lưu, bức xạ nhiệt và bay hơi."
+            }
           ],
           "glossary_seed": [
-            { "en": "Thermoregulation", "vi": "Điều hòa thân nhiệt", "ipa": "/ˌθɜː.məʊˌreɡ.jəˈleɪ.ʃən/", "symbol_or_formula": "37°C", "note": "" },
-            { "en": "Sweat gland", "vi": "Tuyến mồ hôi", "ipa": "/swet ɡlænd/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Thermoregulation",
+              "vi": "Điều hòa thân nhiệt",
+              "ipa": "/ˌθɜː.məʊˌreɡ.jəˈleɪ.ʃən/",
+              "symbol_or_formula": "37°C",
+              "note": ""
+            },
+            {
+              "en": "Sweat gland",
+              "vi": "Tuyến mồ hôi",
+              "ipa": "/swet ɡlænd/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Epidermis",
+              "vi": "Biểu bì",
+              "ipa": "/ˌep.ɪˈdɜː.mɪs/"
+            },
+            {
+              "en": "Vasodilation",
+              "vi": "Giãn mạch",
+              "ipa": "/ˌveɪ.zəʊ.daɪˈleɪ.ʃən/"
+            },
+            {
+              "en": "Vasoconstriction",
+              "vi": "Co mạch",
+              "ipa": "/ˌveɪ.zəʊ.kənˈstrɪk.ʃən/"
+            },
+            {
+              "en": "Evaporation",
+              "vi": "Bay hơi",
+              "ipa": "/ɪˌvæp.əˈreɪ.ʃən/"
+            }
           ]
         },
         {
           "lesson_no": 40,
           "title_vi": "Sinh sản ở người",
-          "title_en": "Human Reproduction",
+          "title_en": "Human reproduction",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tinh trùng và trứng là giao tử. Thụ tinh tạo hợp tử, thường ở ống dẫn trứng. Phôi làm tổ và phát triển trong tử cung. Dậy thì có thay đổi sinh lí; giáo dục sức khoẻ sinh sản cần chính xác và tôn trọng riêng tư.",
+          "summary_en": "Sperm and egg cells are gametes. Fertilisation usually occurs in an oviduct and forms a zygote. An embryo implants and develops in the uterus. Puberty involves physiological changes.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Reproduction", "vi": "Sinh sản", "ipa": "/ˌriː.prəˈdʌk.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Fertilization", "vi": "Sự thụ tinh", "ipa": "/ˌfɜː.tɪ.laɪˈzeɪ.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Puberty", "vi": "Tuổi dậy thì", "ipa": "/ˈpjuː.bə.ti/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Reproduction",
+              "vi": "Sinh sản",
+              "ipa": "/ˌriː.prəˈdʌk.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Fertilization",
+              "vi": "Sự thụ tinh",
+              "ipa": "/ˌfɜː.tɪ.laɪˈzeɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Puberty",
+              "vi": "Tuổi dậy thì",
+              "ipa": "/ˈpjuː.bə.ti/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Gamete",
+              "vi": "Giao tử",
+              "ipa": "/ˈɡæm.iːt/"
+            },
+            {
+              "en": "Fertilisation",
+              "vi": "Thụ tinh",
+              "ipa": "/ˌfɜː.tɪ.laɪˈzeɪ.ʃən/"
+            },
+            {
+              "en": "Implantation",
+              "vi": "Làm tổ",
+              "ipa": "/ˌɪm.plɑːnˈteɪ.ʃən/"
+            },
+            {
+              "en": "Zygote",
+              "vi": "Hợp tử",
+              "ipa": "/ˈzaɪ.ɡəʊt/"
+            }
           ]
         }
       ]
     },
     {
-      "chapter_no": 8,
+      "chapter_no": 9,
       "code": "CHUONG_VIII",
       "title_vi": "Chương VIII. Sinh vật và môi trường",
       "title_en": "Chapter VIII. Organisms and the Environment",
@@ -685,14 +2347,44 @@
         {
           "lesson_no": 41,
           "title_vi": "Môi trường và các nhân tố sinh thái",
-          "title_en": "Habitats and Ecological Factors",
+          "title_en": "Environment and ecological factors",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nhân tố vô sinh gồm ánh sáng, nhiệt độ, nước; nhân tố hữu sinh gồm tác động từ các sinh vật. Mỗi loài có khoảng chịu đựng đối với từng nhân tố; trong khoảng đó có vùng thuận lợi.",
+          "summary_en": "Abiotic factors include light, temperature and water; biotic factors involve living organisms. A species has a tolerance range, often with an optimum zone.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Habitat", "vi": "Môi trường sống / Nơi ở", "ipa": "/ˈhæb.ɪ.tæt/", "symbol_or_formula": "", "note": "" },
-            { "en": "Abiotic factor", "vi": "Nhân tố vô sinh", "ipa": "/ˌeɪ.baɪˈɒt.ɪk ˈfæk.tər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Biotic factor", "vi": "Nhân tố hữu sinh", "ipa": "/baɪˈɒt.ɪk ˈfæk.tər/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Habitat",
+              "vi": "Môi trường sống / Nơi ở",
+              "ipa": "/ˈhæb.ɪ.tæt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Abiotic factor",
+              "vi": "Nhân tố vô sinh",
+              "ipa": "/ˌeɪ.baɪˈɒt.ɪk ˈfæk.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Biotic factor",
+              "vi": "Nhân tố hữu sinh",
+              "ipa": "/baɪˈɒt.ɪk ˈfæk.tər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Tolerance range",
+              "vi": "Giới hạn sinh thái",
+              "ipa": "/ˈtɒl.ər.əns reɪndʒ/"
+            },
+            {
+              "en": "Optimal range",
+              "vi": "Khoảng thuận lợi",
+              "ipa": "/ˈɒp.tɪ.məl reɪndʒ/"
+            }
           ]
         },
         {
@@ -701,22 +2393,92 @@
           "title_en": "Populations",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Quần thể gồm cá thể cùng loài trong khu vực và thời điểm xác định. Đặc trưng có mật độ, kích thước, thành phần tuổi và tỉ lệ giới tính. Sinh, tử, nhập cư và xuất cư làm thay đổi kích thước.",
+          "summary_en": "A population comprises members of one species in a specified area and time. Characteristics include density, size, age structure and sex ratio. Births, deaths and migration change size.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Population", "vi": "Quần thể sinh vật", "ipa": "/ˌpɒp.jəˈleɪ.ʃən/", "symbol_or_formula": "", "note": "Lưu ý không dịch là dân số trong ngữ cảnh sinh thái" },
-            { "en": "Population density", "vi": "Mật độ cá thể của quần thể", "ipa": "/ˌpɒp.jəˈleɪ.ʃən ˈden.sɪ.ti/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Population",
+              "vi": "Quần thể sinh vật",
+              "ipa": "/ˌpɒp.jəˈleɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": "Lưu ý không dịch là dân số trong ngữ cảnh sinh thái"
+            },
+            {
+              "en": "Population density",
+              "vi": "Mật độ cá thể của quần thể",
+              "ipa": "/ˌpɒp.jəˈleɪ.ʃən ˈden.sɪ.ti/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Density",
+              "vi": "Mật độ",
+              "ipa": "/ˈden.sɪ.ti/",
+              "symbol_or_formula": "D = m / V (kg/m³)",
+              "note": "Quốc tế thường ký hiệu ρ"
+            },
+            {
+              "en": "Sex ratio",
+              "vi": "Tỉ lệ giới tính",
+              "ipa": "/seks ˈreɪ.ʃi.əʊ/"
+            },
+            {
+              "en": "Population size",
+              "vi": "Kích thước quần thể",
+              "ipa": "[ˌpɑː.pjəˈleɪ.ʃən saɪz]"
+            },
+            {
+              "en": "Age structure",
+              "vi": "Cấu trúc tuổi",
+              "ipa": "/eɪdʒ ˈstrʌk.tʃər/"
+            }
           ]
         },
         {
           "lesson_no": 43,
           "title_vi": "Quần xã sinh vật",
-          "title_en": "Biological Communities",
+          "title_en": "Communities",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Quần xã gồm nhiều quần thể khác loài cùng sống và tương tác tại một khu vực. Độ đa dạng và loài ưu thế phản ánh cấu trúc; quan hệ có thể hỗ trợ hoặc đối kháng.",
+          "summary_en": "A community contains interacting populations of different species in an area. Diversity and dominant species describe structure. Interactions can be beneficial or antagonistic.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Community", "vi": "Quần xã sinh vật", "ipa": "/kəˈmjuː.nə.ti/", "symbol_or_formula": "", "note": "" },
-            { "en": "Biodiversity", "vi": "Đa dạng sinh học", "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Community",
+              "vi": "Quần xã sinh vật",
+              "ipa": "/kəˈmjuː.nə.ti/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Biodiversity",
+              "vi": "Đa dạng sinh học",
+              "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Diversity",
+              "vi": "Độ đa dạng",
+              "ipa": "/daɪˈvɜː.sə.ti/"
+            },
+            {
+              "en": "Dominant species",
+              "vi": "Loài ưu thế",
+              "ipa": "/ˈdɒm.ɪ.nənt ˈspiː.ʃiːz/"
+            },
+            {
+              "en": "Mutualistic symbiosis",
+              "vi": "Cộng sinh",
+              "ipa": "/ˌmjuː.tʃu.əˈlɪs.tɪk ˌsɪm.baɪˈəʊ.sɪs/"
+            },
+            {
+              "en": "Parasitism",
+              "vi": "Kí sinh",
+              "ipa": "/ˈpær.ə.sɪ.tɪ.zəm/"
+            }
           ]
         },
         {
@@ -725,52 +2487,207 @@
           "title_en": "Ecosystems",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Hệ sinh thái gồm quần xã và môi trường vô sinh tương tác. Mũi tên thức ăn chỉ chiều truyền vật chất và năng lượng từ sinh vật bị ăn sang sinh vật ăn. Vật chất tuần hoàn; năng lượng truyền qua và suy giảm dần giữa các bậc.",
+          "summary_en": "An ecosystem includes a community and its abiotic environment. Food arrows point from resource to consumer. Matter cycles, while energy flows through trophic levels and decreases between them.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Ecosystem", "vi": "Hệ sinh thái", "ipa": "/ˈiː.kəʊˌsɪs.təm/", "symbol_or_formula": "", "note": "" },
-            { "en": "Producer", "vi": "Sinh vật sản xuất", "ipa": "/prəˈdʒuː.sər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Consumer", "vi": "Sinh vật tiêu thụ", "ipa": "/kənˈsjuː.mər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Decomposer", "vi": "Sinh vật phân giải", "ipa": "/ˌdiː.kəmˈpəʊ.zər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Food chain / Food web", "vi": "Chuỗi thức ăn / Lưới thức ăn", "ipa": "/fuːd tʃeɪn/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Ecosystem",
+              "vi": "Hệ sinh thái",
+              "ipa": "/ˈiː.kəʊˌsɪs.təm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Producer",
+              "vi": "Sinh vật sản xuất",
+              "ipa": "/prəˈdʒuː.sər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Consumer",
+              "vi": "Sinh vật tiêu thụ",
+              "ipa": "/kənˈsjuː.mər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Decomposer",
+              "vi": "Sinh vật phân giải",
+              "ipa": "/ˌdiː.kəmˈpəʊ.zər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Food chain / Food web",
+              "vi": "Chuỗi thức ăn / Lưới thức ăn",
+              "ipa": "/fuːd tʃeɪn/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Food chain",
+              "vi": "Chuỗi thức ăn",
+              "ipa": "[fuːd ʧeɪn]"
+            },
+            {
+              "en": "Food web",
+              "vi": "Lưới thức ăn",
+              "ipa": "[fuːd wɛb]"
+            }
           ]
         },
         {
           "lesson_no": 45,
           "title_vi": "Sinh quyển",
-          "title_en": "The Biosphere",
+          "title_en": "The biosphere",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh quyển bao gồm những phần của Trái Đất có sự sống và các hệ sinh thái ở đó. Khí hậu và đặc trưng môi trường chi phối sự phân bố của các khu sinh học. Khu sinh học trên cạn và dưới nước có điều kiện khác nhau.",
+          "summary_en": "The biosphere includes Earth’s life-supporting regions and ecosystems. Climate and environmental conditions shape biome distribution. Terrestrial and aquatic biomes differ.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Biosphere", "vi": "Sinh quyển", "ipa": "/ˈbaɪ.əʊ.sfɪər/", "symbol_or_formula": "", "note": "" },
-            { "en": "Biome", "vi": "Khu sinh học", "ipa": "/ˈbaɪ.əʊm/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Biosphere",
+              "vi": "Sinh quyển",
+              "ipa": "/ˈbaɪ.əʊ.sfɪər/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Biome",
+              "vi": "Khu sinh học",
+              "ipa": "/ˈbaɪ.əʊm/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Climate",
+              "vi": "Khí hậu",
+              "ipa": "/ˈklaɪ.mət/"
+            },
+            {
+              "en": "Salinity",
+              "vi": "Độ mặn",
+              "ipa": "/səˈlɪn.ə.ti/"
+            },
+            {
+              "en": "Weather",
+              "vi": "Thời tiết",
+              "ipa": "/ˈweð.ər/"
+            }
           ]
         },
         {
           "lesson_no": 46,
           "title_vi": "Cân bằng tự nhiên",
-          "title_en": "Ecological Balance",
+          "title_en": "Natural balance",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Cân bằng tự nhiên có tính động: số lượng và quan hệ sinh vật vẫn thay đổi. Nhiễu động tự nhiên và hoạt động con người có thể làm biến đổi hệ. Phục hồi cần xét sinh cảnh, nguồn lực và quan hệ loài.",
+          "summary_en": "Natural balance is dynamic: populations and interactions still change. Natural disturbances and human activities can alter ecosystems. Recovery depends on habitat, resources and interactions.",
           "integration_links": [],
           "glossary_seed": [
-            { "en": "Ecological balance", "vi": "Cân bằng tự nhiên", "ipa": "/ˌiː.kəˈlɒdʒ.ɪ.kəl ˈbæl.əns/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Ecological balance",
+              "vi": "Cân bằng tự nhiên",
+              "ipa": "/ˌiː.kəˈlɒdʒ.ɪ.kəl ˈbæl.əns/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Dynamic balance",
+              "vi": "Cân bằng động",
+              "ipa": "/daɪˈnæm.ɪk ˈbæl.əns/"
+            },
+            {
+              "en": "Fluctuation",
+              "vi": "Biến động",
+              "ipa": "/ˌflʌk.tʃuˈeɪ.ʃən/"
+            },
+            {
+              "en": "Disturbance",
+              "vi": "Xáo trộn",
+              "ipa": "/dɪˈstɜː.bəns/"
+            },
+            {
+              "en": "Recovery",
+              "vi": "Phục hồi",
+              "ipa": "/rɪˈkʌv.ər.i/"
+            },
+            {
+              "en": "Biological control",
+              "vi": "Khống chế sinh học",
+              "ipa": "/ˌbaɪ.əˈlɒdʒ.ɪ.kəl kənˈtrəʊl/"
+            }
           ]
         },
         {
           "lesson_no": 47,
           "title_vi": "Bảo vệ môi trường",
-          "title_en": "Environmental Protection",
+          "title_en": "Environmental protection",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nhận diện nguồn ô nhiễm và đường tác động đến môi trường. Ưu tiên giảm chất thải tại nguồn, phân loại phù hợp, bảo vệ sinh cảnh và sử dụng tài nguyên hợp lí. Đánh giá giải pháp bằng chỉ số trước–sau.",
+          "summary_en": "Identify pollution sources and pathways. Reduce waste at source, sort appropriately, protect habitat and use resources wisely. Evaluate measures with before-and-after indicators.",
           "integration_links": [
-            { "target_lesson_no": 10, "note_vi": "Khí thải oxide (CO₂, SO₂) gây mưa acid và biến đổi khí hậu." },
-            { "target_lesson_no": 12, "note_vi": "Dư lượng phân bón hóa học gây phú dưỡng nguồn nước." }
+            {
+              "target_lesson_no": 10,
+              "note_vi": "Khí thải oxide (CO₂, SO₂) gây mưa acid và biến đổi khí hậu."
+            },
+            {
+              "target_lesson_no": 12,
+              "note_vi": "Dư lượng phân bón hóa học gây phú dưỡng nguồn nước."
+            }
           ],
           "glossary_seed": [
-            { "en": "Environmental pollution", "vi": "Ô nhiễm môi trường", "ipa": "/ɪnˌvaɪ.rənˈmen.təl pəˈluː.ʃən/", "symbol_or_formula": "", "note": "" },
-            { "en": "Climate change", "vi": "Biến đổi khí hậu", "ipa": "/ˈklaɪ.mət tʃeɪndʒ/", "symbol_or_formula": "", "note": "" },
-            { "en": "Sustainable development", "vi": "Phát triển bền vững", "ipa": "/səˈsteɪ.nə.bəl dɪˈvel.əp.mənt/", "symbol_or_formula": "", "note": "" }
+            {
+              "en": "Environmental pollution",
+              "vi": "Ô nhiễm môi trường",
+              "ipa": "/ɪnˌvaɪ.rənˈmen.təl pəˈluː.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Climate change",
+              "vi": "Biến đổi khí hậu",
+              "ipa": "/ˈklaɪ.mət tʃeɪndʒ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Sustainable development",
+              "vi": "Phát triển bền vững",
+              "ipa": "/səˈsteɪ.nə.bəl dɪˈvel.əp.mənt/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Pollution",
+              "vi": "Ô nhiễm",
+              "ipa": "/pəˈluː.ʃən/"
+            },
+            {
+              "en": "Biodiversity",
+              "vi": "Đa dạng sinh học",
+              "ipa": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/"
+            },
+            {
+              "en": "Reduction",
+              "vi": "Giảm thiểu",
+              "ipa": "/rɪˈdʌk.ʃən/"
+            },
+            {
+              "en": "Reuse",
+              "vi": "Tái sử dụng",
+              "ipa": "/ˌriːˈjuːz/"
+            },
+            {
+              "en": "Recycling",
+              "vi": "Tái chế",
+              "ipa": "/ˌriːˈsaɪ.klɪŋ/"
+            }
           ]
         }
       ]

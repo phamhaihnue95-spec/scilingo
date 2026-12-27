@@ -1,8 +1,10 @@
 import { useEffect, useMemo, useState, type ReactNode } from "react";
 import {
+  AlertTriangle,
   ArrowLeft,
   ArrowRight,
   BookOpen,
+  Calculator,
   Check,
   CheckCircle2,
   ClipboardCheck,
@@ -471,12 +473,25 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                     <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-xs font-extrabold text-indigo-700">
                       {idx + 1}
                     </span>
-                    <div>
+                    <div className="space-y-0.5">
                       {(langMode === "bilingual" || langMode === "en") && (
                         <div className="text-sm font-bold text-slate-900">{row.en}</div>
                       )}
                       {(langMode === "bilingual" || langMode === "vi") && (
                         <div className="text-sm text-teal-800">{row.vi}</div>
+                      )}
+                      {(row.example_vi || row.example_en) && (
+                        <div className="pt-0.5 text-xs text-slate-500">
+                          {(langMode === "bilingual" || langMode === "vi") && row.example_vi && (
+                            <span>Ví dụ: {row.example_vi}</span>
+                          )}
+                          {langMode === "bilingual" && row.example_vi && row.example_en && (
+                            <span className="mx-1.5 text-slate-300">·</span>
+                          )}
+                          {(langMode === "bilingual" || langMode === "en") && row.example_en && (
+                            <span className="italic text-teal-700/90">{row.example_en}</span>
+                          )}
+                        </div>
                       )}
                     </div>
                   </div>
@@ -517,17 +532,19 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                 Luyện ngay 45 câu hỏi
               </button>
             </div>
-            <div className="space-y-4 rounded-xl border border-indigo-100 bg-gradient-to-br from-indigo-50/50 via-white to-sky-50/50 p-4">
-              {content.core_knowledge.overview.map((para, idx) => (
-                <BilingualBlock
-                  key={idx}
-                  text={para}
-                  mode={langMode}
-                  viClassName="text-sm leading-7 text-slate-800 sm:text-base"
-                  enClassName="text-sm leading-7 text-teal-900/90 sm:text-[15px]"
-                />
-              ))}
-            </div>
+            {content.core_knowledge.overview.length > 0 && (
+              <div className="space-y-4 rounded-xl border border-indigo-100 bg-gradient-to-br from-indigo-50/50 via-white to-sky-50/50 p-4">
+                {content.core_knowledge.overview.map((para, idx) => (
+                  <BilingualBlock
+                    key={idx}
+                    text={para}
+                    mode={langMode}
+                    viClassName="text-sm leading-7 text-slate-800 sm:text-base"
+                    enClassName="text-sm leading-7 text-teal-900/90 sm:text-[15px]"
+                  />
+                ))}
+              </div>
+            )}
           </section>
 
           {/* Concept Cards */}
@@ -572,7 +589,7 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
             <section className="rounded-2xl border border-amber-200 bg-gradient-to-br from-amber-50/80 via-orange-50/40 to-white p-5 shadow-sm">
               <div className="mb-2.5 flex items-center gap-2 text-amber-900">
                 <Lightbulb className="h-5 w-5 text-amber-600" />
-                <h3 className="text-base font-extrabold">Mở rộng / Extension</h3>
+                <h3 className="text-base font-extrabold">Mở rộng &amp; Kết nối / Extension</h3>
               </div>
               <div className="space-y-3">
                 {content.core_knowledge.extension.map((para, idx) => (
@@ -584,6 +601,164 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                     enClassName="text-sm leading-relaxed text-amber-950/85 italic"
                   />
                 ))}
+              </div>
+              {content.core_knowledge.further_explanation &&
+                content.core_knowledge.further_explanation.length > 0 && (
+                  <div className="mt-3.5 space-y-2 border-t border-amber-200/70 pt-3">
+                    <div className="text-xs font-extrabold uppercase tracking-wide text-amber-800">
+                      Giải thích thêm &amp; Kiểm tra / Further Explanation
+                    </div>
+                    {content.core_knowledge.further_explanation.map((para, idx) => (
+                      <BilingualBlock
+                        key={idx}
+                        text={para}
+                        mode={langMode}
+                        viClassName="text-sm leading-relaxed text-slate-800"
+                        enClassName="text-sm leading-relaxed text-amber-950/85 italic"
+                      />
+                    ))}
+                  </div>
+                )}
+              {content.core_knowledge.reading_note && (
+                <div className="mt-3 rounded-lg bg-white/80 px-3 py-1.5 text-xs font-semibold text-amber-900">
+                  Đọc thêm / Further reading: {content.core_knowledge.reading_note}
+                </div>
+              )}
+            </section>
+          )}
+
+          {/* Misconception & Worked Example (Grades 8 & 9) */}
+          {(content.core_knowledge.misconception || content.core_knowledge.worked_example) && (
+            <section className="grid gap-4 md:grid-cols-2">
+              {content.core_knowledge.misconception && (
+                <div className="rounded-2xl border border-rose-200 bg-gradient-to-br from-rose-50/70 to-white p-5 shadow-sm">
+                  <div className="mb-2.5 flex items-center gap-2 text-rose-800">
+                    <AlertTriangle className="h-5 w-5 text-rose-600" />
+                    <h3 className="text-base font-extrabold">Dễ nhầm / Misconception</h3>
+                  </div>
+                  <div className="rounded-xl border border-rose-200/80 bg-rose-50/80 p-3">
+                    <div className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-rose-700">
+                      Nhận định dễ sai · Common Error
+                    </div>
+                    <BilingualBlock
+                      text={content.core_knowledge.misconception.claim}
+                      mode={langMode}
+                      viClassName="text-sm font-bold text-rose-950"
+                      enClassName="text-xs text-rose-800 italic"
+                    />
+                  </div>
+                  <div className="mt-2.5 rounded-xl border border-emerald-200 bg-emerald-50/70 p-3">
+                    <div className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-emerald-800">
+                      Hiểu đúng · Evidence-Based Correction
+                    </div>
+                    <BilingualBlock
+                      text={content.core_knowledge.misconception.correction}
+                      mode={langMode}
+                      viClassName="text-sm font-semibold text-emerald-950"
+                      enClassName="text-xs text-emerald-800 italic"
+                    />
+                  </div>
+                </div>
+              )}
+
+              {content.core_knowledge.worked_example && (
+                <div className="rounded-2xl border border-indigo-200 bg-gradient-to-br from-indigo-50/70 to-white p-5 shadow-sm">
+                  <div className="mb-2.5 flex items-center gap-2 text-indigo-900">
+                    <BookOpen className="h-5 w-5 text-indigo-600" />
+                    <h3 className="text-base font-extrabold">
+                      Ví dụ có lời giải / Worked Example
+                    </h3>
+                  </div>
+                  <div className="space-y-3">
+                    <div className="rounded-xl border border-indigo-100 bg-white p-3">
+                      <BilingualBlock
+                        text={content.core_knowledge.worked_example.problem}
+                        mode={langMode}
+                        viClassName="text-sm font-bold text-slate-900"
+                        enClassName="text-xs text-indigo-800 italic"
+                      />
+                    </div>
+                    <div className="rounded-xl border border-teal-200 bg-teal-50/60 p-3">
+                      <div className="mb-1 text-[11px] font-extrabold uppercase tracking-wide text-teal-800">
+                        Lời giải · Solution
+                      </div>
+                      <BilingualBlock
+                        text={content.core_knowledge.worked_example.solution}
+                        mode={langMode}
+                        viClassName="text-sm font-semibold text-slate-900"
+                        enClassName="text-xs text-teal-800 italic"
+                      />
+                    </div>
+                  </div>
+                </div>
+              )}
+            </section>
+          )}
+
+          {/* Quantitative Model (Grades 8 & 9) */}
+          {content.core_knowledge.quantitative_model && (
+            <section className="rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50/80 via-white to-indigo-50/40 p-5 shadow-sm">
+              <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                <div className="flex items-center gap-2 text-sky-950">
+                  <Calculator className="h-5 w-5 text-sky-600" />
+                  <h3 className="text-base font-extrabold">
+                    Mô hình định lượng / Quantitative Model
+                  </h3>
+                </div>
+                {content.core_knowledge.quantitative_model.formula && (
+                  <span className="rounded-xl bg-indigo-600 px-3.5 py-1.5 font-mono text-sm font-black text-white shadow-sm">
+                    {content.core_knowledge.quantitative_model.formula}
+                  </span>
+                )}
+              </div>
+              <div className="space-y-3">
+                <BilingualBlock
+                  text={content.core_knowledge.quantitative_model.description}
+                  mode={langMode}
+                />
+                {content.core_knowledge.quantitative_model.explanation.vi && (
+                  <BilingualBlock
+                    text={content.core_knowledge.quantitative_model.explanation}
+                    mode={langMode}
+                    viClassName="text-xs leading-relaxed text-slate-700"
+                    enClassName="text-xs leading-relaxed text-teal-800 italic"
+                  />
+                )}
+                {content.core_knowledge.quantitative_model.table_rows.length > 0 && (
+                  <div className="overflow-x-auto">
+                    <table className="w-full max-w-md border-collapse overflow-hidden rounded-xl border border-sky-200 bg-white text-center text-xs">
+                      <tbody>
+                        {content.core_knowledge.quantitative_model.table_rows.map((row, rIdx) => (
+                          <tr
+                            key={rIdx}
+                            className={rIdx === 0 ? "bg-sky-100/80 font-extrabold text-sky-950" : ""}
+                          >
+                            {row.map((cell, cIdx) => (
+                              <td
+                                key={cIdx}
+                                className={`border border-sky-200 px-3 py-1.5 font-mono ${
+                                  cIdx === 0 ? "bg-sky-100/80 font-extrabold text-sky-950" : ""
+                                }`}
+                              >
+                                {cell}
+                              </td>
+                            ))}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {content.core_knowledge.quantitative_model.note.vi && (
+                  <div className="rounded-lg border border-sky-200/80 bg-white/80 px-3 py-2 text-xs text-slate-600">
+                    <BilingualBlock
+                      text={content.core_knowledge.quantitative_model.note}
+                      mode={langMode}
+                      viClassName="text-xs font-medium text-slate-700"
+                      enClassName="text-[11px] text-slate-500 italic"
+                    />
+                  </div>
+                )}
               </div>
             </section>
           )}
@@ -741,101 +916,183 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                 {content.practice.mcq.map((item) => {
                   const chosen = progress.mcqAnswers[item.no];
                   const isCorrect = chosen === item.correct_label;
+                  const matchStartNo = content.practice.mcq_matching_start_no ?? 11;
+                  const dataStartNo = content.practice.mcq_data_start_no ?? 16;
+                  const showMatchingLegend =
+                    item.no === matchStartNo &&
+                    (content.practice.mcq_matching_codes?.length ?? 0) > 0;
+                  const showMcqData = item.no === dataStartNo && Boolean(content.practice.mcq_data);
+
                   return (
-                    <div
-                      key={item.no}
-                      className={`rounded-2xl border bg-white p-4 shadow-sm sm:p-5 ${
-                        progress.mcqGraded
-                          ? isCorrect
-                            ? "border-emerald-300 bg-emerald-50/20"
-                            : "border-rose-300 bg-rose-50/20"
-                          : "border-slate-200"
-                      }`}
-                    >
-                      <div className="flex items-start justify-between gap-3">
-                        <div className="space-y-1">
-                          {(langMode === "bilingual" || langMode === "vi") && (
-                            <p className="text-sm font-bold text-slate-900">
-                              <span className="mr-1.5 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-indigo-100 text-xs font-extrabold text-indigo-700">
-                                {item.no}
-                              </span>
-                              {item.question_vi}
-                            </p>
+                    <div key={item.no} className="space-y-3">
+                      {showMatchingLegend && (
+                        <div className="rounded-2xl border-2 border-indigo-200 bg-gradient-to-br from-indigo-50/80 to-sky-50/60 p-4 shadow-sm">
+                          <div className="mb-2 text-xs font-extrabold uppercase tracking-wide text-indigo-800">
+                            Bảng mã ghép nối · Matching Code Table (K – R)
+                          </div>
+                          {content.practice.mcq_matching_instruction && (
+                            <div className="mb-3">
+                              <BilingualBlock
+                                text={content.practice.mcq_matching_instruction}
+                                mode={langMode}
+                                viClassName="text-xs font-semibold text-slate-700"
+                                enClassName="text-xs text-indigo-800 italic"
+                              />
+                            </div>
                           )}
-                          {(langMode === "bilingual" || langMode === "en") && (
-                            <p className="text-sm text-teal-800">
-                              {langMode === "en" && (
+                          <div className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                            {(content.practice.mcq_matching_codes ?? []).map((mc) => (
+                              <div
+                                key={mc.code}
+                                className="flex items-start gap-2 rounded-xl border border-indigo-200/80 bg-white px-3 py-2 text-xs"
+                              >
+                                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-lg bg-indigo-600 font-black text-white">
+                                  {mc.code}
+                                </span>
+                                <div className="space-y-0.5">
+                                  {(langMode === "bilingual" || langMode === "vi") && (
+                                    <div className="font-bold text-slate-900">{mc.vi}</div>
+                                  )}
+                                  {(langMode === "bilingual" || langMode === "en") && (
+                                    <div className="text-[11px] italic text-teal-800">{mc.en}</div>
+                                  )}
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      {showMcqData && content.practice.mcq_data && (
+                        <div className="rounded-2xl border-2 border-amber-300 bg-gradient-to-br from-amber-50 to-orange-50/40 p-4 shadow-sm">
+                          <div className="mb-1.5 flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-amber-900">
+                            <FileText className="h-4 w-4 text-amber-600" />
+                            {content.practice.mcq_data.title_vi} ·{" "}
+                            {content.practice.mcq_data.title_en}
+                          </div>
+                          <div className="space-y-1.5">
+                            {content.practice.mcq_data.paragraphs.map((p, idx) => (
+                              <BilingualBlock
+                                key={idx}
+                                text={p}
+                                mode={langMode}
+                                viClassName="text-sm font-bold text-slate-900"
+                                enClassName="text-xs text-amber-900 italic"
+                              />
+                            ))}
+                          </div>
+                        </div>
+                      )}
+
+                      <div
+                        className={`rounded-2xl border bg-white p-4 shadow-sm sm:p-5 ${
+                          progress.mcqGraded
+                            ? isCorrect
+                              ? "border-emerald-300 bg-emerald-50/20"
+                              : "border-rose-300 bg-rose-50/20"
+                            : "border-slate-200"
+                        }`}
+                      >
+                        <div className="flex items-start justify-between gap-3">
+                          <div className="space-y-1">
+                            {(langMode === "bilingual" || langMode === "vi") && (
+                              <p className="text-sm font-bold text-slate-900">
                                 <span className="mr-1.5 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-indigo-100 text-xs font-extrabold text-indigo-700">
                                   {item.no}
                                 </span>
-                              )}
-                              {item.question_en}
-                            </p>
-                          )}
-                        </div>
-                        {progress.mcqGraded &&
-                          (isCorrect ? (
-                            <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600" />
-                          ) : (
-                            <XCircle className="h-5 w-5 shrink-0 text-rose-500" />
-                          ))}
-                      </div>
-
-                      <div className="mt-3 grid gap-2 sm:grid-cols-2">
-                        {item.options.map((opt) => {
-                          const selected = chosen === opt.label;
-                          const optIsCorrect = opt.label === item.correct_label;
-                          let cls =
-                            "border-slate-200 bg-slate-50/70 text-slate-800 hover:border-indigo-300 hover:bg-indigo-50/40";
-                          if (progress.mcqGraded) {
-                            if (optIsCorrect) {
-                              cls =
-                                "border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold";
-                            } else if (selected && !optIsCorrect) {
-                              cls = "border-rose-400 bg-rose-50 text-rose-900";
-                            } else {
-                              cls = "border-slate-200 bg-white text-slate-500 opacity-75";
-                            }
-                          } else if (selected) {
-                            cls = "border-indigo-500 bg-indigo-50 text-indigo-950 font-semibold";
-                          }
-                          return (
-                            <button
-                              key={opt.label}
-                              type="button"
-                              onClick={() => handleSelectMcq(item.no, opt.label)}
-                              className={`flex items-start gap-2.5 rounded-xl border p-3 text-left text-xs transition sm:text-sm ${cls}`}
-                            >
-                              <span
-                                className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${
-                                  progress.mcqGraded && optIsCorrect
-                                    ? "bg-emerald-600 text-white"
-                                    : selected
-                                      ? "bg-indigo-600 text-white"
-                                      : "bg-white text-slate-700 ring-1 ring-slate-200"
-                                }`}
-                              >
-                                {opt.label}
-                              </span>
-                              <span className="space-y-0.5">
-                                {(langMode === "bilingual" || langMode === "vi") && (
-                                  <span className="block">{opt.vi}</span>
-                                )}
-                                {(langMode === "bilingual" || langMode === "en") && (
-                                  <span
-                                    className={`block ${
-                                      langMode === "bilingual"
-                                        ? "text-xs text-slate-500 italic"
-                                        : ""
-                                    }`}
-                                  >
-                                    {opt.en}
+                                {item.question_vi}
+                              </p>
+                            )}
+                            {(langMode === "bilingual" || langMode === "en") && (
+                              <p className="text-sm text-teal-800">
+                                {langMode === "en" && (
+                                  <span className="mr-1.5 inline-flex h-6 w-6 items-center justify-center rounded-lg bg-indigo-100 text-xs font-extrabold text-indigo-700">
+                                    {item.no}
                                   </span>
                                 )}
-                              </span>
-                            </button>
-                          );
-                        })}
+                                {item.question_en}
+                              </p>
+                            )}
+                          </div>
+                          {progress.mcqGraded &&
+                            (isCorrect ? (
+                              <CheckCircle2 className="h-5 w-5 shrink-0 text-emerald-600" />
+                            ) : (
+                              <XCircle className="h-5 w-5 shrink-0 text-rose-500" />
+                            ))}
+                        </div>
+
+                        <div className="mt-3 grid gap-2 sm:grid-cols-2">
+                          {item.options.map((opt) => {
+                            const selected = chosen === opt.label;
+                            const optIsCorrect = opt.label === item.correct_label;
+                            let cls =
+                              "border-slate-200 bg-slate-50/70 text-slate-800 hover:border-indigo-300 hover:bg-indigo-50/40";
+                            if (progress.mcqGraded) {
+                              if (optIsCorrect) {
+                                cls =
+                                  "border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold";
+                              } else if (selected && !optIsCorrect) {
+                                cls = "border-rose-400 bg-rose-50 text-rose-900";
+                              } else {
+                                cls = "border-slate-200 bg-white text-slate-500 opacity-75";
+                              }
+                            } else if (selected) {
+                              cls = "border-indigo-500 bg-indigo-50 text-indigo-950 font-semibold";
+                            }
+                            return (
+                              <button
+                                key={opt.label}
+                                type="button"
+                                onClick={() => handleSelectMcq(item.no, opt.label)}
+                                className={`flex items-start gap-2.5 rounded-xl border p-3 text-left text-xs transition sm:text-sm ${cls}`}
+                              >
+                                <span
+                                  className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${
+                                    progress.mcqGraded && optIsCorrect
+                                      ? "bg-emerald-600 text-white"
+                                      : selected
+                                        ? "bg-indigo-600 text-white"
+                                        : "bg-white text-slate-700 ring-1 ring-slate-200"
+                                  }`}
+                                >
+                                  {opt.label}
+                                </span>
+                                <span className="space-y-0.5">
+                                  {(langMode === "bilingual" || langMode === "vi") && (
+                                    <span className="block">{opt.vi}</span>
+                                  )}
+                                  {(langMode === "bilingual" || langMode === "en") && (
+                                    <span
+                                      className={`block ${
+                                        langMode === "bilingual"
+                                          ? "text-xs text-slate-500 italic"
+                                          : ""
+                                      }`}
+                                    >
+                                      {opt.en}
+                                    </span>
+                                  )}
+                                </span>
+                              </button>
+                            );
+                          })}
+                        </div>
+
+                        {progress.mcqGraded && (item.explanation_vi || item.explanation_en) && (
+                          <div className="mt-3 rounded-xl border border-sky-200 bg-sky-50/70 p-3 text-xs text-slate-800">
+                            <span className="font-extrabold text-sky-900">Gợi ý / Note: </span>
+                            <BilingualBlock
+                              text={{
+                                vi: item.explanation_vi ?? "",
+                                en: item.explanation_en ?? "",
+                              }}
+                              mode={langMode}
+                              viClassName="inline text-xs font-medium text-slate-800"
+                              enClassName="text-xs italic text-teal-800"
+                            />
+                          </div>
+                        )}
                       </div>
                     </div>
                   );
@@ -902,17 +1159,40 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                 {content.practice.true_false.map((item) => {
                   const chosen = progress.tfAnswers[item.no];
                   const isCorrect = chosen === item.is_true;
+                  const tfDataStartNo = content.practice.true_false_data_start_no ?? 6;
+                  const showTfData =
+                    item.no === tfDataStartNo && Boolean(content.practice.true_false_data);
                   return (
-                    <div
-                      key={item.no}
-                      className={`rounded-2xl border bg-white p-4 shadow-sm ${
-                        progress.tfGraded
-                          ? isCorrect
-                            ? "border-emerald-300 bg-emerald-50/20"
-                            : "border-rose-300 bg-rose-50/20"
-                          : "border-slate-200"
-                      }`}
-                    >
+                    <div key={item.no} className="space-y-3">
+                      {showTfData && content.practice.true_false_data && (
+                        <div className="rounded-2xl border-2 border-amber-300 bg-gradient-to-br from-amber-50 to-orange-50/40 p-4 shadow-sm">
+                          <div className="mb-1.5 flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-amber-900">
+                            <FileText className="h-4 w-4 text-amber-600" />
+                            {content.practice.true_false_data.title_vi} ·{" "}
+                            {content.practice.true_false_data.title_en}
+                          </div>
+                          <div className="space-y-1.5">
+                            {content.practice.true_false_data.paragraphs.map((p, idx) => (
+                              <BilingualBlock
+                                key={idx}
+                                text={p}
+                                mode={langMode}
+                                viClassName="text-sm font-bold text-slate-900"
+                                enClassName="text-xs text-amber-900 italic"
+                              />
+                            ))}
+                          </div>
+                        </div>
+                      )}
+                      <div
+                        className={`rounded-2xl border bg-white p-4 shadow-sm ${
+                          progress.tfGraded
+                            ? isCorrect
+                              ? "border-emerald-300 bg-emerald-50/20"
+                              : "border-rose-300 bg-rose-50/20"
+                            : "border-slate-200"
+                        }`}
+                      >
                       <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
                         <div className="space-y-1">
                           {(langMode === "bilingual" || langMode === "vi") && (
@@ -980,6 +1260,7 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                           />
                         </div>
                       )}
+                      </div>
                     </div>
                   );
                 })}
@@ -990,6 +1271,17 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
           {/* PART C: SHORT ANSWER (10 items + Dataset) */}
           {practicePart === "short" && (
             <div className="space-y-4">
+              {content.practice.short_answer_instruction && (
+                <div className="rounded-2xl border border-indigo-100 bg-indigo-50/60 p-3.5">
+                  <BilingualBlock
+                    text={content.practice.short_answer_instruction}
+                    mode={langMode}
+                    viClassName="text-xs font-bold text-slate-800"
+                    enClassName="text-xs text-indigo-800 italic"
+                  />
+                </div>
+              )}
+
               {content.practice.short_answer_data.paragraphs.length > 0 && (
                 <div className="rounded-2xl border border-sky-200 bg-gradient-to-br from-sky-50 to-white p-4 shadow-sm">
                   <div className="mb-2 flex items-center gap-2 text-xs font-extrabold uppercase tracking-wide text-sky-800">
@@ -1148,6 +1440,20 @@ export function BilingualLessonWorkspace({ content, vocabSection }: Props) {
                       enClassName="text-xs text-teal-800 italic"
                     />
                   ))}
+                </div>
+              )}
+
+              {content.practice.extended_rubric && (
+                <div className="rounded-2xl border border-violet-200 bg-violet-50/70 p-3.5 text-xs">
+                  <div className="mb-1 font-extrabold text-violet-900">
+                    Tiêu chí chấm tự luận · Marking Rubric:
+                  </div>
+                  <BilingualBlock
+                    text={content.practice.extended_rubric}
+                    mode={langMode}
+                    viClassName="text-xs font-medium text-slate-800"
+                    enClassName="text-xs text-violet-800 italic"
+                  />
                 </div>
               )}
 

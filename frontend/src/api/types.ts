@@ -115,6 +115,8 @@ export interface BilingualResourceLink {
 export interface LessonVocabPair {
   vi: string;
   en: string;
+  example_vi?: string;
+  example_en?: string;
 }
 
 export interface LessonConceptCard {
@@ -124,15 +126,44 @@ export interface LessonConceptCard {
   explanation_en: string;
 }
 
+export interface LessonMisconception {
+  claim: BilingualText;
+  correction: BilingualText;
+}
+
+export interface LessonWorkedExample {
+  problem: BilingualText;
+  solution: BilingualText;
+}
+
+export interface LessonQuantModel {
+  description: BilingualText;
+  formula: string;
+  explanation: BilingualText;
+  table_rows: string[][];
+  note: BilingualText;
+}
+
 export interface LessonCoreKnowledge {
   overview: BilingualText[];
   concepts: LessonConceptCard[];
   extension: BilingualText[];
+  further_explanation?: BilingualText[];
+  misconception?: LessonMisconception | null;
+  worked_example?: LessonWorkedExample | null;
+  quantitative_model?: LessonQuantModel | null;
   media_resources: BilingualResourceLink[];
+  reading_note?: string;
 }
 
 export interface PracticeMcqOption {
   label: string;
+  vi: string;
+  en: string;
+}
+
+export interface PracticeMatchingCode {
+  code: string;
   vi: string;
   en: string;
 }
@@ -143,6 +174,8 @@ export interface PracticeMcqItem {
   question_en: string;
   options: PracticeMcqOption[];
   correct_label: string;
+  explanation_vi?: string;
+  explanation_en?: string;
 }
 
 export interface PracticeTrueFalseItem {
@@ -178,12 +211,21 @@ export interface PracticeExtendedItem {
 
 export interface LessonPracticePack {
   mcq_instruction: BilingualText;
+  mcq_matching_instruction?: BilingualText | null;
+  mcq_matching_codes?: PracticeMatchingCode[];
+  mcq_matching_start_no?: number;
+  mcq_data?: PracticeShortData | null;
+  mcq_data_start_no?: number;
   mcq: PracticeMcqItem[];
   true_false_instruction: BilingualText;
+  true_false_data?: PracticeShortData | null;
+  true_false_data_start_no?: number;
   true_false: PracticeTrueFalseItem[];
+  short_answer_instruction?: BilingualText | null;
   short_answer_data: PracticeShortData;
   short_answer: PracticeShortAnswerItem[];
   extended_response: PracticeExtendedItem[];
+  extended_rubric?: BilingualText | null;
 }
 
 export interface LessonReportingFrame {

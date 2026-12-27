@@ -474,6 +474,8 @@ class LessonVocabPairOut(BaseModel):
 
     vi: str
     en: str
+    example_vi: str = ""
+    example_en: str = ""
 
 
 class LessonConceptCardOut(BaseModel):
@@ -485,13 +487,42 @@ class LessonConceptCardOut(BaseModel):
     explanation_en: str
 
 
+class LessonMisconceptionOut(BaseModel):
+    """Common student misconception paired with evidence-based correction."""
+
+    claim: BilingualTextOut
+    correction: BilingualTextOut
+
+
+class LessonWorkedExampleOut(BaseModel):
+    """Step-by-step bilingual worked example in Section 02."""
+
+    problem: BilingualTextOut
+    solution: BilingualTextOut
+
+
+class LessonQuantModelOut(BaseModel):
+    """Quantitative model formula, sample substitution, and x/y table."""
+
+    description: BilingualTextOut
+    formula: str
+    explanation: BilingualTextOut
+    table_rows: list[list[str]] = Field(default_factory=list)
+    note: BilingualTextOut
+
+
 class LessonCoreKnowledgeOut(BaseModel):
-    """Section 02: Core knowledge, extension box, and external simulations/videos."""
+    """Section 02: Core knowledge, extension box, models, and external simulations/videos."""
 
     overview: list[BilingualTextOut] = Field(default_factory=list)
     concepts: list[LessonConceptCardOut] = Field(default_factory=list)
     extension: list[BilingualTextOut] = Field(default_factory=list)
+    further_explanation: list[BilingualTextOut] = Field(default_factory=list)
+    misconception: LessonMisconceptionOut | None = None
+    worked_example: LessonWorkedExampleOut | None = None
+    quantitative_model: LessonQuantModelOut | None = None
     media_resources: list[BilingualResourceLinkOut] = Field(default_factory=list)
+    reading_note: str = ""
 
 
 class PracticeMcqOptionOut(BaseModel):
@@ -502,14 +533,24 @@ class PracticeMcqOptionOut(BaseModel):
     en: str
 
 
+class PracticeMatchingCodeOut(BaseModel):
+    """Legend code (K, L, M, P, R) used by matching multiple-choice items."""
+
+    code: str
+    vi: str
+    en: str
+
+
 class PracticeMcqItemOut(BaseModel):
-    """Section 03A multiple-choice question with answer key."""
+    """Section 03A multiple-choice question with answer key and optional note."""
 
     no: int
     question_vi: str
     question_en: str
     options: list[PracticeMcqOptionOut]
     correct_label: str
+    explanation_vi: str = ""
+    explanation_en: str = ""
 
 
 class PracticeTrueFalseItemOut(BaseModel):
@@ -524,7 +565,7 @@ class PracticeTrueFalseItemOut(BaseModel):
 
 
 class PracticeShortDataOut(BaseModel):
-    """Shared experimental/model dataset for short-answer and extended items."""
+    """Shared experimental/model dataset for practice items."""
 
     title_vi: str
     title_en: str
@@ -555,12 +596,21 @@ class LessonPracticePackOut(BaseModel):
     """Section 03: Complete 45-question bilingual practice set with answer key."""
 
     mcq_instruction: BilingualTextOut
+    mcq_matching_instruction: BilingualTextOut | None = None
+    mcq_matching_codes: list[PracticeMatchingCodeOut] = Field(default_factory=list)
+    mcq_matching_start_no: int = 11
+    mcq_data: PracticeShortDataOut | None = None
+    mcq_data_start_no: int = 16
     mcq: list[PracticeMcqItemOut] = Field(default_factory=list)
     true_false_instruction: BilingualTextOut
+    true_false_data: PracticeShortDataOut | None = None
+    true_false_data_start_no: int = 6
     true_false: list[PracticeTrueFalseItemOut] = Field(default_factory=list)
+    short_answer_instruction: BilingualTextOut | None = None
     short_answer_data: PracticeShortDataOut
     short_answer: list[PracticeShortAnswerItemOut] = Field(default_factory=list)
     extended_response: list[PracticeExtendedItemOut] = Field(default_factory=list)
+    extended_rubric: BilingualTextOut | None = None
 
 
 class LessonReportingFrameOut(BaseModel):

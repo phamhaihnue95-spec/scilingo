@@ -557,7 +557,7 @@ def seed_demo_lms(db: Session) -> None:
             9,
             "9A1 - KHTN 9 Ôn thi Song ngữ",
             "KHTN9-CGB9",
-            25,
+            26,
             "Phân biệt Ethylic alcohol (Ethanol) & Acetic acid chuẩn IUPAC.",
         ),
     ]

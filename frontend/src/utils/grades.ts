@@ -6,7 +6,7 @@ export const GRADE_LESSON_COUNTS: Record<GradeLevel, number> = {
   6: 55,
   7: 42,
   8: 47,
-  9: 45,
+  9: 51,
 };
 
 export const GRADE_INFO: Record<
@@ -32,7 +32,7 @@ export const GRADE_INFO: Record<
     gradient: "from-indigo-600 via-sky-500 to-teal-400",
   },
   9: {
-    label: "Khối 9 (45 bài)",
+    label: "Khối 9 (51 bài)",
     shortLabel: "Lớp 9",
     focusVi: "Hóa hữu cơ IUPAC · Định luật Ohm–Thấu kính · Di truyền DNA/RNA & Tiến hóa",
     gradient: "from-fuchsia-600 via-purple-600 to-indigo-600",

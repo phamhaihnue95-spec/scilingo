@@ -133,7 +133,6 @@ export function CurriculumMapPage({
     let active = true;
     setGradeResources(null);
     setShowResourcesDrawer(false);
-    if (grade !== 7) return;
     api
       .getGradeResources(grade)
       .then((res) => {
@@ -223,18 +222,18 @@ export function CurriculumMapPage({
                       className={`relative inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs font-extrabold transition ${
                         active
                           ? "bg-white text-indigo-700 shadow"
-                          : g === 7
-                            ? "bg-amber-300/95 text-slate-900 shadow-sm ring-2 ring-white/80 hover:bg-amber-200"
-                            : "bg-white/20 text-white hover:bg-white/30"
+                          : "bg-white/20 text-white hover:bg-white/30"
                       }`}
                     >
                       <Icon3D name={GRADE_3D_ICON[g]} size={16} />
                       <span>{GRADE_INFO[g].label}</span>
-                      {g === 7 && (
-                        <span className="rounded-full bg-rose-600 px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide text-white">
-                          Mới
-                        </span>
-                      )}
+                      <span
+                        className={`rounded-full px-1.5 py-0.5 text-[9px] font-black uppercase tracking-wide ${
+                          active ? "bg-indigo-100 text-indigo-700" : "bg-amber-300 text-slate-900"
+                        }`}
+                      >
+                        45 BT
+                      </span>
                     </button>
                   );
                 })}
@@ -257,8 +256,8 @@ export function CurriculumMapPage({
             <div className="grid grid-cols-3 gap-3 text-center">
               {[
                 { value: tree?.total_lessons ?? expectedLessons, label: `Bài Lớp ${grade}` },
-                { value: "189", label: "Bài THCS 6–9" },
-                { value: "920+", label: "Từ vựng IPA" },
+                { value: "195", label: "Bài THCS 6–9" },
+                { value: "8.775", label: "Bài tập Song ngữ" },
               ].map((stat) => (
                 <motion.div
                   key={stat.label}
@@ -275,46 +274,6 @@ export function CurriculumMapPage({
         </div>
       </section>
 
-      {grade !== 7 && onGradeChange && (
-        <motion.section
-          whileHover={{ y: -2 }}
-          transition={{ type: "spring", stiffness: 320, damping: 24 }}
-          className="relative overflow-hidden rounded-3xl border-2 border-sky-300 bg-gradient-to-r from-indigo-600 via-sky-600 to-teal-500 p-4 text-white shadow-lg sm:px-6 sm:py-5"
-        >
-          <div className="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-amber-300/25 blur-2xl" />
-          <div className="relative flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
-            <div className="flex items-start gap-3.5">
-              <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-white/20 p-1.5 shadow-inner backdrop-blur-sm">
-                <Icon3D name="atom" size={36} float />
-              </div>
-              <div>
-                <div className="flex flex-wrap items-center gap-2">
-                  <span className="rounded-full bg-amber-300 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wide text-slate-900 shadow-sm">
-                    Mới phát hành · Khối 7
-                  </span>
-                  <h2 className="text-base font-black text-white sm:text-lg">
-                    Trọn bộ 42 Bài học Song ngữ KHTN 7 (Lộ trình 01 → 04 &amp; 1.890 câu hỏi)
-                  </h2>
-                </div>
-                <p className="mt-1 text-xs text-sky-50">
-                  Mỗi bài gồm đủ <strong>01 Từ vựng</strong> → <strong>02 Kiến thức &amp; Mở rộng</strong>{" "}
-                  → <strong>03 45 câu tự luyện (A–D, Đúng/Sai, Trả lời ngắn, Tự luận)</strong> →{" "}
-                  <strong>04 STEM &amp; Hướng nghiệp</strong>.
-                </p>
-              </div>
-            </div>
-            <button
-              type="button"
-              onClick={() => onGradeChange(7)}
-              className="btn-tactile inline-flex shrink-0 items-center gap-1.5 rounded-xl border-amber-500 bg-amber-300 px-4 py-2.5 text-xs font-black text-slate-900 shadow hover:bg-amber-200 sm:text-sm"
-            >
-              Mở Khối 7 ngay
-              <ArrowRight className="h-4 w-4" />
-            </button>
-          </div>
-        </motion.section>
-      )}
-
       {gradeResources && (
         <section className="overflow-hidden rounded-3xl border-2 border-indigo-300 bg-white shadow-lg">
           <div className="relative overflow-hidden bg-gradient-to-r from-indigo-700 via-sky-600 to-teal-500 p-5 text-white sm:p-6">
@@ -326,10 +285,10 @@ export function CurriculumMapPage({
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="inline-flex items-center gap-1 rounded-full bg-amber-300 px-3 py-0.5 text-[11px] font-black uppercase tracking-wide text-slate-900 shadow-sm">
                     <Sparkles className="h-3.5 w-3.5" />
-                    Thiết kế mới · Sách Song ngữ KHTN {gradeResources.grade}
+                    Trọn bộ Khối 6–9 · Sách Song ngữ KHTN {gradeResources.grade}
                   </span>
                   <span className="rounded-full bg-white/20 px-2.5 py-0.5 text-[11px] font-bold text-white backdrop-blur-sm">
-                    Mở đầu + Chương I → Chương X
+                    {tree?.total_chapters ?? ""} Chương · {gradeResources.total_lessons} Bài học
                   </span>
                 </div>
 

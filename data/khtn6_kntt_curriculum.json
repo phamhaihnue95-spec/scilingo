@@ -1,32 +1,32 @@
 {
   "metadata": {
-    "subject": "Khoa học tự nhiên",
-    "subject_en": "Natural Sciences",
     "grade": 6,
     "textbook_series": "Kết nối tri thức với cuộc sống",
-    "publisher": "Nhà xuất bản Giáo dục Việt Nam",
     "legal_basis": [
-      "Thông tư 32/2018/TT-BGDĐT",
-      "Quyết định 3588/QĐ-BGDĐT",
-      "Thông tư 94/2026/TT-BGDĐT",
-      "Công văn 5208/BGDĐT-GDPT"
+      "Thông tư 32/2018/TT-BGDĐT (CT GDPT 2018 môn KHTN)",
+      "Công văn 5208/BGDĐT-GDPT (Dạy học tích hợp KHTN)",
+      "Thông tư 94/2026/TT-BGDĐT (Dạy học song ngữ/tiếng Anh)"
     ],
-    "total_lessons": 55
+    "total_chapters": 10,
+    "total_lessons": 55,
+    "source_book": "data/SciLingo_KHTN6_Viet_Anh.docx"
   },
   "chapters": [
     {
       "chapter_no": 1,
       "code": "CHUONG_I",
       "title_vi": "Chương I. Mở đầu về Khoa học tự nhiên",
-      "title_en": "Chapter I. Introduction to Natural Sciences",
+      "title_en": "Chapter I. Introduction to Natural Science",
       "discipline": "general_lab",
       "lessons": [
         {
           "lesson_no": 1,
           "title_vi": "Giới thiệu về Khoa học tự nhiên",
-          "title_en": "Introduction to Natural Sciences",
+          "title_en": "Introducing natural science",
           "discipline": "general_lab",
           "is_practical": false,
+          "summary_vi": "Vật sống trao đổi chất, lớn lên và có khả năng sinh sản ở cấp loài. Giả thuyết phải kiểm tra được. Hai hiện tượng cùng xảy ra chưa chứng minh quan hệ nhân quả.",
+          "summary_en": "Living things exchange matter and grow, and species reproduce. A hypothesis must be testable. Coincidence alone does not prove causation.",
           "integration_links": [
             {
               "target_lesson_no": 9,
@@ -58,15 +58,42 @@
               "ipa": "/ɪkˈsper.ɪ.mənt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Physics",
+              "vi": "Vật lí",
+              "ipa": "/ˈfɪz.ɪks/"
+            },
+            {
+              "en": "Chemistry",
+              "vi": "Hoá học",
+              "ipa": "/ˈkem.ɪ.stri/"
+            },
+            {
+              "en": "Biology",
+              "vi": "Sinh học",
+              "ipa": "/baɪˈɒl.ə.dʒi/"
+            },
+            {
+              "en": "Earth science",
+              "vi": "Khoa học Trái Đất",
+              "ipa": "/ɜːθ ˈsaɪ.əns/"
+            },
+            {
+              "en": "Astronomy",
+              "vi": "Thiên văn học",
+              "ipa": "[əˈstrɑː.nə.mi]"
             }
           ]
         },
         {
           "lesson_no": 2,
           "title_vi": "An toàn trong phòng thực hành",
-          "title_en": "Laboratory Safety Rules",
+          "title_en": "Laboratory safety",
           "discipline": "general_lab",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Chỉ làm theo hướng dẫn. Không nếm, ngửi trực tiếp hay tự trộn chất. Khi có sự cố, dừng, tránh xa và báo giáo viên. Găng phải phù hợp với chất.",
+          "summary_en": "Follow instructions. Never taste, sniff directly or mix substances on your own. Stop, move away and alert the teacher after an incident. Gloves must suit the substance.",
           "integration_links": [
             {
               "target_lesson_no": 11,
@@ -98,15 +125,42 @@
               "ipa": "/prəˈtek.tɪv ˈɡɒɡ.əlz/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Goggles",
+              "vi": "Kính bảo hộ",
+              "ipa": "/ˈɡɒɡ.əlz/"
+            },
+            {
+              "en": "Gloves",
+              "vi": "Găng tay",
+              "ipa": "/ɡlʌvz/"
+            },
+            {
+              "en": "Label",
+              "vi": "Nhãn",
+              "ipa": "/ˈleɪ.bəl/"
+            },
+            {
+              "en": "Flame pictogram",
+              "vi": "Biểu tượng ngọn lửa",
+              "ipa": "/fleɪm ˈpɪk.tə.ɡræm/"
+            },
+            {
+              "en": "Corrosion symbol",
+              "vi": "Biểu tượng ăn mòn",
+              "ipa": "/kəˈrəʊ.ʒən ˈsɪm.bəl/"
             }
           ]
         },
         {
           "lesson_no": 3,
           "title_vi": "Sử dụng kính lúp",
-          "title_en": "Using a Magnifying Glass",
+          "title_en": "Using a magnifier",
           "discipline": "general_lab",
-          "is_practical": true,
+          "is_practical": false,
+          "summary_vi": "Đặt kính gần vật rồi điều chỉnh đến khi ảnh rõ. Vật trong khoảng tiêu cự cho ảnh ảo cùng chiều, lớn hơn vật. Không nhìn Mặt Trời qua kính.",
+          "summary_en": "Start close to the object and adjust for clarity. Inside the focal length the image is virtual, upright and enlarged. Never view the Sun through the lens.",
           "integration_links": [
             {
               "target_lesson_no": 35,
@@ -138,15 +192,37 @@
               "ipa": "/ˈfəʊ.kəl pɔɪnt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Converging lens",
+              "vi": "Thấu kính hội tụ",
+              "ipa": "/kənˈvɜː.dʒɪŋ lenz/"
+            },
+            {
+              "en": "Handle",
+              "vi": "Tay cầm",
+              "ipa": "/ˈhæn.dəl/"
+            },
+            {
+              "en": "Rim",
+              "vi": "Vành kính",
+              "ipa": "/rɪm/"
+            },
+            {
+              "en": "Focus",
+              "vi": "Tiêu điểm",
+              "ipa": "[ˈfoʊ.kəs]"
             }
           ]
         },
         {
           "lesson_no": 4,
           "title_vi": "Sử dụng kính hiển vi quang học",
-          "title_en": "Using an Optical Microscope",
+          "title_en": "Using a light microscope",
           "discipline": "general_lab",
-          "is_practical": true,
+          "is_practical": false,
+          "summary_vi": "Chỉnh sáng, đặt mẫu vào giữa, bắt đầu với vật kính nhỏ nhất. Khi phóng đại cao chỉ chỉnh tinh. Tổng độ phóng đại bằng tích hai độ phóng đại, 10× và 40× cho 400×.",
+          "summary_en": "Adjust light, centre the slide and start with the lowest power. Use only fine focus at high power. Multiply lens powers. 10× and 40× give 400×.",
           "integration_links": [
             {
               "target_lesson_no": 18,
@@ -178,15 +254,37 @@
               "ipa": "/əbˈdʒek.tɪv lenz/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Objective",
+              "vi": "Vật kính",
+              "ipa": "/əbˈdʒek.tɪv/"
+            },
+            {
+              "en": "Stage",
+              "vi": "Bàn kính",
+              "ipa": "/steɪdʒ/"
+            },
+            {
+              "en": "Coarse knob",
+              "vi": "Ốc sơ cấp",
+              "ipa": "/kɔːs nɒb/"
+            },
+            {
+              "en": "Fine knob",
+              "vi": "Ốc vi cấp",
+              "ipa": "/faɪn nɒb/"
             }
           ]
         },
         {
           "lesson_no": 5,
           "title_vi": "Đo chiều dài",
-          "title_en": "Measuring Length",
+          "title_en": "Measuring length",
           "discipline": "general_lab",
           "is_practical": false,
+          "summary_vi": "Ước lượng, chọn thước, đặt song song, nhìn vuông góc. Lấy số cuối trừ số đầu. Từ 2,3 đến 8,7 cm dài 6,4 cm. 1 km = 1 000 m.",
+          "summary_en": "Estimate, select a ruler, align and look straight down. Subtract start from end. From 2.3 to 8.7 cm the length is 6.4 cm. 1 km = 1 000 m.",
           "integration_links": [
             {
               "target_lesson_no": 41,
@@ -218,15 +316,37 @@
               "ipa": "/ˈruː.lər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Upper limit",
+              "vi": "Giới hạn đo",
+              "ipa": "/ˈʌp.ər ˈlɪm.ɪt/"
+            },
+            {
+              "en": "Scale interval",
+              "vi": "Độ chia nhỏ nhất",
+              "ipa": "/skeɪl ˈɪn.tə.vəl/"
+            },
+            {
+              "en": "Tape measure",
+              "vi": "Thước dây",
+              "ipa": "/teɪp ˈmeʒ.ər/"
+            },
+            {
+              "en": "Parallax error",
+              "vi": "Sai số thị sai",
+              "ipa": "/ˈpær.ə.læks ˈer.ər/"
             }
           ]
         },
         {
           "lesson_no": 6,
           "title_vi": "Đo khối lượng",
-          "title_en": "Measuring Mass",
+          "title_en": "Measuring mass",
           "discipline": "general_lab",
           "is_practical": false,
+          "summary_vi": "Khối lượng cho biết lượng chất của vật. Chọn cân đủ tải, đặt phẳng, chỉnh 0 và chờ ổn định. Cả hộp 350 g, vỏ 40 g thì hàng 310 g. Một tấn bằng 1 000 kg.",
+          "summary_en": "Mass measures the amount of matter. Use a level scale of adequate capacity, zero it and wait. A 350 g pack with 40 g packaging holds 310 g. One tonne is 1 000 kg.",
           "integration_links": [
             {
               "target_lesson_no": 43,
@@ -258,15 +378,32 @@
               "ipa": "/ˈbæl.əns/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Digital scale",
+              "vi": "Cân điện tử",
+              "ipa": "/ˈdɪdʒ.ɪ.təl skeɪl/"
+            },
+            {
+              "en": "Taring",
+              "vi": "Trừ bì",
+              "ipa": "/ˈteə.rɪŋ/"
+            },
+            {
+              "en": "Net mass",
+              "vi": "Khối lượng tịnh",
+              "ipa": "/net mæs/"
             }
           ]
         },
         {
           "lesson_no": 7,
           "title_vi": "Đo thời gian",
-          "title_en": "Measuring Time",
+          "title_en": "Measuring time",
           "discipline": "general_lab",
           "is_practical": false,
+          "summary_vi": "Ước lượng, chọn đồng hồ, chỉnh 0, thống nhất mốc đầu và cuối. Đo 10 dao động mất 16 s thì trung bình mỗi dao động 1,6 s. Đo nhiều chu kì giảm ảnh hưởng độ trễ.",
+          "summary_en": "Estimate, select a timer, reset and define start and finish. Ten swings in 16 s average 1.6 s each. Timing several cycles reduces the effect of delays.",
           "integration_links": [
             {
               "target_lesson_no": 53,
@@ -298,15 +435,32 @@
               "ipa": "/ˈstɒp.wɒtʃ/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Minute",
+              "vi": "Phút",
+              "ipa": "/ˈmɪn.ɪt/"
+            },
+            {
+              "en": "Hour",
+              "vi": "Giờ",
+              "ipa": "/aʊər/"
+            },
+            {
+              "en": "Reaction time",
+              "vi": "Thời gian phản ứng",
+              "ipa": "/riˈæk.ʃən taɪm/"
             }
           ]
         },
         {
           "lesson_no": 8,
           "title_vi": "Đo nhiệt độ",
-          "title_en": "Measuring Temperature",
+          "title_en": "Measuring temperature",
           "discipline": "general_lab",
           "is_practical": false,
+          "summary_vi": "Ở áp suất chuẩn, nước tinh khiết đông ở 0 °C và sôi gần 100 °C. Chọn đúng thang, chờ ổn định, không chạm đáy cốc bằng bầu đo. Cảm giác phụ thuộc trạng thái tay trước đó.",
+          "summary_en": "At standard pressure pure water freezes at 0 °C and boils near 100 °C. Select a suitable range, wait and keep the bulb off the bottom. Touch depends on prior hand temperature.",
           "integration_links": [
             {
               "target_lesson_no": 10,
@@ -345,6 +499,21 @@
               "ipa": "/θəˈmɒm.ɪ.tər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Liquid thermometer",
+              "vi": "Nhiệt kế chất lỏng",
+              "ipa": "/ˈlɪk.wɪd θəˈmɒm.ɪ.tər/"
+            },
+            {
+              "en": "Infrared thermometer",
+              "vi": "Nhiệt kế hồng ngoại",
+              "ipa": "/ˌɪn.frəˈred θəˈmɒm.ɪ.tər/"
+            },
+            {
+              "en": "Thermal equilibrium",
+              "vi": "Cân bằng nhiệt",
+              "ipa": "[ˈθɜːr.məl ˌɪ.kwəˈlɪb.ri.əm]"
             }
           ]
         }
@@ -360,9 +529,11 @@
         {
           "lesson_no": 9,
           "title_vi": "Sự đa dạng của chất",
-          "title_en": "Diversity of Matter",
+          "title_en": "The diversity of substances",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Một vật có thể gồm nhiều chất và một chất có thể tạo nhiều vật. Muối tan vẫn có thể thu lại bằng cách làm bay hơi nước. Màu đổi riêng lẻ chưa chứng minh có chất mới.",
+          "summary_en": "An object may contain several substances and one substance can form many objects. Dissolved salt can be recovered by evaporation. Colour change alone does not prove a new substance formed.",
           "integration_links": [
             {
               "target_lesson_no": 12,
@@ -390,15 +561,32 @@
               "ipa": "/ˈkem.ɪ.kəl ˈprɒp.ə.ti/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Natural object",
+              "vi": "Vật thể tự nhiên",
+              "ipa": "/ˈnætʃ.ər.əl ˈɒb.dʒɪkt/"
+            },
+            {
+              "en": "Manufactured object",
+              "vi": "Vật thể nhân tạo",
+              "ipa": "/ˌmæn.jəˈfæk.tʃəd ˈɒb.dʒɪkt/"
+            },
+            {
+              "en": "Substance",
+              "vi": "Chất",
+              "ipa": "[ˈsʌb.stəns]"
             }
           ]
         },
         {
           "lesson_no": 10,
           "title_vi": "Các thể của chất và sự chuyển thể",
-          "title_en": "States of Matter and Phase Changes",
+          "title_en": "States and changes of state",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Rắn giữ hình và thể tích. Lỏng giữ thể tích, nhận hình bình. Khí dễ nén, lan khắp bình. Hạt khí cách xa nhau. Khi nước đá tinh khiết đang tan ở áp suất cố định, nhiệt độ không tăng dù nhận nhiệt.",
+          "summary_en": "Solids keep shape and volume. Liquids keep volume but take the container shape. Gases compress easily and fill the vessel. Gas particles are far apart. Pure melting ice at fixed pressure absorbs heat without warming.",
           "integration_links": [
             {
               "target_lesson_no": 8,
@@ -437,15 +625,37 @@
               "ipa": "/ɪˌvæp.əˈreɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Melting",
+              "vi": "Nóng chảy",
+              "ipa": "/ˈmel.tɪŋ/"
+            },
+            {
+              "en": "Freezing",
+              "vi": "Đông đặc",
+              "ipa": "/ˈfriː.zɪŋ/"
+            },
+            {
+              "en": "Boiling",
+              "vi": "Sôi",
+              "ipa": "/ˈbɔɪ.lɪŋ/"
+            },
+            {
+              "en": "Condensation",
+              "vi": "Ngưng tụ",
+              "ipa": "/ˌkɒn.denˈseɪ.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 11,
           "title_vi": "Oxygen. Không khí",
-          "title_en": "Oxygen and Air",
+          "title_en": "Oxygen and air",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Oxygen không màu, không mùi, ít tan trong nước và cần cho hô hấp hiếu khí. Không khí khô còn khoảng 1% khí khác. Giảm đốt rác giúp hạn chế ô nhiễm. Trong 10 L không khí có khoảng 2,1 L oxygen.",
+          "summary_en": "Oxygen is colourless, odourless, slightly soluble and needed for aerobic respiration. Other gases make up about 1% of dry air. Avoiding waste burning reduces pollution. Ten litres of air contain about 2.1 L of oxygen.",
           "integration_links": [
             {
               "target_lesson_no": 14,
@@ -484,6 +694,22 @@
               "ipa": "/kəmˈbʌs.tʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Carbon dioxide",
+              "vi": "Carbon dioxide",
+              "ipa": "/ˌkɑː.bən daɪˈɒk.saɪd/",
+              "symbol_or_formula": "CO₂"
+            },
+            {
+              "en": "Water vapour",
+              "vi": "Hơi nước",
+              "ipa": "/ˈwɔː.tər ˈveɪ.pər/"
+            },
+            {
+              "en": "Fine particles",
+              "vi": "Bụi mịn",
+              "ipa": "/faɪn ˈpɑː.tɪ.kəlz/"
             }
           ]
         }
@@ -493,15 +719,17 @@
       "chapter_no": 3,
       "code": "CHUONG_III",
       "title_vi": "Chương III. Một số vật liệu, nguyên liệu, nhiên liệu, lương thực – thực phẩm",
-      "title_en": "Chapter III. Common Materials, Fuels and Nutrients",
+      "title_en": "Chapter III. Materials, Raw Materials, Fuels and Food",
       "discipline": "chemistry",
       "lessons": [
         {
           "lesson_no": 12,
           "title_vi": "Một số vật liệu",
-          "title_en": "Common Materials",
+          "title_en": "Everyday materials",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Chọn vật liệu theo chức năng, độ bền, giá và khả năng tái chế. Nồi cần thân dẫn nhiệt, tay cầm cách nhiệt. Vật cứng vẫn có thể giòn. Giảm dùng trước khi tái chế.",
+          "summary_en": "Select by function, durability, cost and recyclability. Pans need conducting bodies and insulating handles. Hard materials may be brittle. Reduce use before recycling.",
           "integration_links": [
             {
               "target_lesson_no": 42,
@@ -529,15 +757,42 @@
               "ipa": "/səˈræm.ɪk/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Metal",
+              "vi": "Kim loại",
+              "ipa": "[ˈmɛt.əl]"
+            },
+            {
+              "en": "Glass",
+              "vi": "Thuỷ tinh",
+              "ipa": "/ɡlɑːs/"
+            },
+            {
+              "en": "Rubber",
+              "vi": "Cao su",
+              "ipa": "/ˈrʌb.ər/"
+            },
+            {
+              "en": "Wood",
+              "vi": "Gỗ",
+              "ipa": "/wʊd/"
+            },
+            {
+              "en": "Plastic",
+              "vi": "Nhựa",
+              "ipa": "[ˈplæs.tɪk]"
             }
           ]
         },
         {
           "lesson_no": 13,
           "title_vi": "Một số nguyên liệu",
-          "title_en": "Raw Materials and Ores",
+          "title_en": "Raw materials",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Nguyên liệu là đầu vào của sản xuất. Quặng chứa phần có ích và tạp chất. Khai thác làm thay đổi cảnh quan. Thu hồi kim loại từ phế liệu giúp giảm nhu cầu quặng mới.",
+          "summary_en": "Raw materials are production inputs. Ores contain useful components and impurities. Mining alters landscapes. Recovering scrap metal reduces fresh ore demand.",
           "integration_links": [
             {
               "target_lesson_no": 11,
@@ -565,15 +820,37 @@
               "ipa": "/ɔːr/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Iron ore",
+              "vi": "Quặng sắt",
+              "ipa": "/ˈaɪ.ən ɔːr/"
+            },
+            {
+              "en": "Quartz sand",
+              "vi": "Cát thạch anh",
+              "ipa": "/kwɔːts sænd/"
+            },
+            {
+              "en": "Clay",
+              "vi": "Đất sét",
+              "ipa": "/kleɪ/"
+            },
+            {
+              "en": "Bauxite",
+              "vi": "Bauxite",
+              "ipa": "/ˈbɔːk.saɪt/"
             }
           ]
         },
         {
           "lesson_no": 14,
           "title_vi": "Một số nhiên liệu",
-          "title_en": "Common Fuels and Combustion",
+          "title_en": "Fuels",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Nhiên liệu giải phóng năng lượng khi cháy. Thiếu oxygen có thể tạo khí CO độc. Không đốt than trong phòng kín. Tăng diện tích tiếp xúc và cấp khí phù hợp giúp cháy hiệu quả.",
+          "summary_en": "Fuels release energy when burned. Limited oxygen can produce toxic CO. Never burn charcoal indoors. More exposed surface and suitable air supply improve combustion.",
           "integration_links": [
             {
               "target_lesson_no": 50,
@@ -601,15 +878,37 @@
               "ipa": "/ˈnætʃ.rəl ɡæs/",
               "symbol_or_formula": "CH₄",
               "note": ""
+            },
+            {
+              "en": "Coal",
+              "vi": "Than đá",
+              "ipa": "/kəʊl/"
+            },
+            {
+              "en": "Petrol",
+              "vi": "Xăng",
+              "ipa": "/ˈpet.rəl/"
+            },
+            {
+              "en": "Biogas",
+              "vi": "Khí sinh học",
+              "ipa": "/ˈbaɪ.əʊ.ɡæs/"
+            },
+            {
+              "en": "Firewood",
+              "vi": "Củi",
+              "ipa": "/ˈfaɪə.wʊd/"
             }
           ]
         },
         {
           "lesson_no": 15,
           "title_vi": "Một số lương thực – thực phẩm",
-          "title_en": "Staple Foods and Nutrients",
+          "title_en": "Staples and foods",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Lương thực như gạo, ngô cung cấp nhiều tinh bột. Ăn đa dạng, bổ sung nước và chất xơ. Làm lạnh làm chậm hư hỏng, không loại bỏ hết vi sinh vật. Kiểm tra hạn dùng và bao bì.",
+          "summary_en": "Staples such as rice and maize supply starch. Include varied foods, water and fibre. Cooling slows spoilage without removing all microbes. Check dates and packaging.",
           "integration_links": [
             {
               "target_lesson_no": 23,
@@ -637,6 +936,21 @@
               "ipa": "/stɑːtʃ/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Fat",
+              "vi": "Chất béo",
+              "ipa": "/fæt/"
+            },
+            {
+              "en": "Vitamin",
+              "vi": "Vitamin",
+              "ipa": "/ˈvɪt.ə.mɪn/"
+            },
+            {
+              "en": "Mineral",
+              "vi": "Chất khoáng",
+              "ipa": "/ˈmɪn.ər.əl/"
             }
           ]
         }
@@ -652,9 +966,11 @@
         {
           "lesson_no": 16,
           "title_vi": "Hỗn hợp các chất",
-          "title_en": "Mixtures, Solutions and Suspensions",
+          "title_en": "Mixtures",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Hỗn hợp có từ hai chất, có thể đồng nhất hoặc không đồng nhất. Khuấy và nghiền nhỏ thường làm tan nhanh hơn. Tốc độ tan khác lượng tối đa tan được ở một nhiệt độ.",
+          "summary_en": "Mixtures contain at least two substances and may be uniform or heterogeneous. Stirring and crushing often speed dissolution. Rate differs from the maximum amount soluble at a given temperature.",
           "integration_links": [
             {
               "target_lesson_no": 11,
@@ -689,15 +1005,27 @@
               "ipa": "/səˈspen.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Emulsion",
+              "vi": "Nhũ tương",
+              "ipa": "/ɪˈmʌl.ʃən/"
+            },
+            {
+              "en": "Solvent",
+              "vi": "Dung môi",
+              "ipa": "/ˈsɒl.vənt/"
             }
           ]
         },
         {
           "lesson_no": 17,
           "title_vi": "Tách chất ra khỏi hỗn hợp",
-          "title_en": "Separating Substances from Mixtures",
+          "title_en": "Separating mixtures",
           "discipline": "chemistry",
-          "is_practical": true,
+          "is_practical": false,
+          "summary_vi": "Chọn cách tách theo kích thước hạt, độ tan, tính từ hoặc khả năng bay hơi. Với cát và muối, thêm nước, lọc rồi cô dịch lọc. Nước trong sau lọc vẫn có thể chứa chất tan.",
+          "summary_en": "Choose by particle size, solubility, magnetism or volatility. For sand and salt, add water, filter and evaporate the filtrate. Clear filtrate may still contain dissolved substances.",
           "integration_links": [
             {
               "target_lesson_no": 10,
@@ -725,6 +1053,26 @@
               "ipa": "/ˌdɪs.tɪˈleɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Evaporation to dryness",
+              "vi": "Cô cạn",
+              "ipa": "/ɪˌvæp.əˈreɪ.ʃən tə ˈdraɪ.nəs/"
+            },
+            {
+              "en": "Separating liquid layers",
+              "vi": "Chiết",
+              "ipa": "/ˈsep.ə.reɪ.tɪŋ ˈlɪk.wɪd ˈleəz/"
+            },
+            {
+              "en": "Magnetic separation",
+              "vi": "Tách từ",
+              "ipa": "/mæɡˈnet.ɪk ˌsep.əˈreɪ.ʃən/"
+            },
+            {
+              "en": "Sedimentation",
+              "vi": "Lắng",
+              "ipa": "/ˌsed.ɪ.menˈteɪ.ʃən/"
             }
           ]
         }
@@ -734,15 +1082,17 @@
       "chapter_no": 5,
       "code": "CHUONG_V",
       "title_vi": "Chương V. Tế bào",
-      "title_en": "Chapter V. Cells — Basic Units of Life",
+      "title_en": "Chapter V. The Cell",
       "discipline": "biology",
       "lessons": [
         {
           "lesson_no": 18,
           "title_vi": "Tế bào – Đơn vị cơ bản của sự sống",
-          "title_en": "The Cell: Basic Unit of Life",
+          "title_en": "Cells as units of life",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Cơ thể gồm một hay nhiều tế bào. Hình dạng phù hợp chức năng. Đa số tế bào cần kính hiển vi để thấy. 1 mm = 1 000 µm. Phần kéo dài làm tăng diện tích trao đổi.",
+          "summary_en": "Organisms consist of one or more cells. Shape fits function. Most cells require microscopy. 1 mm = 1 000 µm. Extensions increase exchange area.",
           "integration_links": [
             {
               "target_lesson_no": 4,
@@ -777,15 +1127,37 @@
               "ipa": "/ˈnjuː.kli.əs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Neuron",
+              "vi": "Tế bào thần kinh",
+              "ipa": "/ˈnjʊə.rɒn/"
+            },
+            {
+              "en": "Human red blood cell",
+              "vi": "Hồng cầu người",
+              "ipa": "/ˈhjuː.mən red blʌd sel/"
+            },
+            {
+              "en": "Muscle cell",
+              "vi": "Tế bào cơ",
+              "ipa": "/ˈmʌs.əl sel/"
+            },
+            {
+              "en": "Root hair cell",
+              "vi": "Tế bào lông hút",
+              "ipa": "/ruːt heər sel/"
             }
           ]
         },
         {
           "lesson_no": 19,
           "title_vi": "Cấu tạo và chức năng các thành phần của tế bào",
-          "title_en": "Cell Structure and Organelles",
+          "title_en": "Cell structures and functions",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tế bào nhân sơ có vùng nhân không có màng bao. Tế bào nhân thực có nhân điển hình. Tế bào thực vật thường có không bào lớn, tế bào động vật không có thành. Tế bào rễ thường không có lục lạp.",
+          "summary_en": "Prokaryotes have a nucleoid without an envelope. Typical eukaryotes have a nucleus. Plant cells often have a large vacuole. Animal cells lack walls. Root cells usually lack chloroplasts.",
           "integration_links": [
             {
               "target_lesson_no": 34,
@@ -820,15 +1192,32 @@
               "ipa": "/sel wɔːl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Cell membrane",
+              "vi": "Màng tế bào",
+              "ipa": "/sel ˈmem.breɪn/"
+            },
+            {
+              "en": "Cytoplasm",
+              "vi": "Tế bào chất",
+              "ipa": "/ˈsaɪ.tə.plæz.əm/"
+            },
+            {
+              "en": "Nucleus",
+              "vi": "Nhân",
+              "ipa": "/ˈnjuː.kli.əs/"
             }
           ]
         },
         {
           "lesson_no": 20,
           "title_vi": "Sự lớn lên và sinh sản của tế bào",
-          "title_en": "Cell Growth and Division",
+          "title_en": "Cell growth and reproduction",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tế bào lấy chất, lớn lên và có thể phân chia. Nếu tất cả cùng chia đôi n lần và không mất tế bào thì N = N₀ × 2ⁿ. Ba tế bào qua hai lần cho 12 tế bào. Không phải mọi tế bào đều tiếp tục chia.",
+          "summary_en": "Cells take up matter, grow and may divide. With n rounds of doubling and no losses, N = N₀ × 2ⁿ. Three cells give 12 after two rounds. Some cells stop dividing.",
           "integration_links": [
             {
               "target_lesson_no": 23,
@@ -856,15 +1245,37 @@
               "ipa": "/ˈdɔː.tər sel/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Growth",
+              "vi": "Lớn lên",
+              "ipa": "/ɡrəʊθ/"
+            },
+            {
+              "en": "Division",
+              "vi": "Phân chia",
+              "ipa": "/dɪˈvɪʒ.ən/"
+            },
+            {
+              "en": "Parent cell",
+              "vi": "Tế bào mẹ",
+              "ipa": "/ˈpeə.rənt sel/"
+            },
+            {
+              "en": "Regeneration",
+              "vi": "Tái tạo",
+              "ipa": "/rɪˌdʒen.əˈreɪ.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 21,
           "title_vi": "Thực hành: Quan sát và phân biệt một số loại tế bào",
-          "title_en": "Practical: Observing Different Cell Types",
+          "title_en": "Observing and comparing cells",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "So sánh ảnh tiêu bản có sẵn ở cùng độ phóng đại. Vẽ đường bao, chỉ ghi phần nhìn thấy. Bọt khí thường có viền tròn đậm. Không thấy nhân chưa đủ để kết luận mẫu không có nhân.",
+          "summary_en": "Compare prepared images at equal power. Draw outlines and label only visible parts. Air bubbles often have dark circular rims. An unseen nucleus may still be present.",
           "integration_links": [
             {
               "target_lesson_no": 4,
@@ -892,6 +1303,31 @@
               "ipa": "/ˈvæk.ju.əʊl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Slide preparation",
+              "vi": "Tiêu bản",
+              "ipa": "/slaɪd ˌprep.əˈreɪ.ʃən/"
+            },
+            {
+              "en": "Slide",
+              "vi": "Lam kính",
+              "ipa": "/slaɪd/"
+            },
+            {
+              "en": "Coverslip",
+              "vi": "Lamen",
+              "ipa": "/ˈkʌv.ə.slɪp/"
+            },
+            {
+              "en": "Onion epidermis",
+              "vi": "Biểu bì hành",
+              "ipa": "/ˈʌn.jən ˌep.ɪˈdɜː.mɪs/"
+            },
+            {
+              "en": "Cheek cell",
+              "vi": "Tế bào niêm mạc má",
+              "ipa": "/tʃiːk sel/"
             }
           ]
         }
@@ -907,9 +1343,11 @@
         {
           "lesson_no": 22,
           "title_vi": "Cơ thể sinh vật",
-          "title_en": "Unicellular and Multicellular Organisms",
+          "title_en": "Organisms",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Sinh vật thu nhận chất và năng lượng, lớn lên, đáp ứng môi trường, thải chất và duy trì nòi giống. Một chiếc lá còn sống thường chỉ là một cơ quan. Kích thước không quyết định số tế bào.",
+          "summary_en": "Organisms obtain matter and energy, grow, respond, excrete and reproduce as a species. A living leaf is normally one organ. Size alone cannot determine cell count.",
           "integration_links": [
             {
               "target_lesson_no": 18,
@@ -937,15 +1375,42 @@
               "ipa": "/ˈɔː.ɡən.ɪ.zəm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Unicellular organism",
+              "vi": "Cơ thể đơn bào",
+              "ipa": "/ˌjuː.nɪˈsel.jə.lər ˈɔː.ɡən.ɪ.zəm/"
+            },
+            {
+              "en": "Multicellular organism",
+              "vi": "Cơ thể đa bào",
+              "ipa": "/ˌmʌl.tiˈsel.jə.lər ˈɔː.ɡən.ɪ.zəm/"
+            },
+            {
+              "en": "Metabolism",
+              "vi": "Trao đổi chất",
+              "ipa": "/məˈtæb.ə.lɪ.zəm/"
+            },
+            {
+              "en": "Response",
+              "vi": "Cảm ứng",
+              "ipa": "/rɪˈspɒns/"
+            },
+            {
+              "en": "Reproduction",
+              "vi": "Sinh sản",
+              "ipa": "/ˌriː.prəˈdʌk.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 23,
           "title_vi": "Tổ chức cơ thể đa bào",
-          "title_en": "Organization of Multicellular Organisms",
+          "title_en": "Multicellular organisation",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Các cấp tổ chức phối hợp với nhau. Ở cây, rễ thuộc hệ rễ, thân và lá thuộc hệ chồi. Ở người, hệ tiêu hoá cung cấp chất dinh dưỡng, hệ tuần hoàn vận chuyển đến tế bào.",
+          "summary_en": "Levels work together. Roots form the root system while stems and leaves belong to the shoot system. Digestion supplies nutrients and circulation delivers them to cells.",
           "integration_links": [
             {
               "target_lesson_no": 20,
@@ -973,15 +1438,27 @@
               "ipa": "/ˈɔː.ɡən ˈsɪs.təm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Cell",
+              "vi": "Tế bào",
+              "ipa": "/sel/"
+            },
+            {
+              "en": "Organism",
+              "vi": "Cơ thể",
+              "ipa": "/ˈɔː.ɡən.ɪ.zəm/"
             }
           ]
         },
         {
           "lesson_no": 24,
           "title_vi": "Thực hành: Quan sát cơ thể đơn bào và đa bào",
-          "title_en": "Practical: Observing Single and Multicellular Organisms",
+          "title_en": "Describing unicellular and multicellular life",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Dùng ảnh có thước tỉ lệ. Nhận diện ranh giới cá thể trước khi đếm tế bào. Một trùng giày là một cá thể, còn một tế bào lá là bộ phận của cây. Không suy kích thước thật từ ảnh phóng khác nhau.",
+          "summary_en": "Use scaled images. Identify individual boundaries before counting cells. A paramecium is an individual while a leaf cell is part of a plant. Unequal magnifications distort size comparisons.",
           "integration_links": [
             {
               "target_lesson_no": 30,
@@ -1009,6 +1486,26 @@
               "ipa": "/ˈkʌv.ər slɪp/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Amoeba",
+              "vi": "Trùng biến hình",
+              "ipa": "/əˈmiː.bə/"
+            },
+            {
+              "en": "Euglena",
+              "vi": "Trùng roi xanh",
+              "ipa": "/juːˈɡliː.nə/"
+            },
+            {
+              "en": "Root system",
+              "vi": "Hệ rễ",
+              "ipa": "/ruːt ˈsɪs.təm/"
+            },
+            {
+              "en": "Shoot system",
+              "vi": "Hệ chồi",
+              "ipa": "/ʃuːt ˈsɪs.təm/"
             }
           ]
         }
@@ -1018,15 +1515,17 @@
       "chapter_no": 7,
       "code": "CHUONG_VII",
       "title_vi": "Chương VII. Đa dạng thế giới sống",
-      "title_en": "Chapter VII. Diversity of Living Organisms",
+      "title_en": "Chapter VII. Diversity of the Living World",
       "discipline": "biology",
       "lessons": [
         {
           "lesson_no": 25,
           "title_vi": "Hệ thống phân loại sinh vật",
-          "title_en": "Biological Classification System",
+          "title_en": "Classifying organisms",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Từ hẹp đến rộng là loài, chi, họ, bộ, lớp, ngành, giới. Tên khoa học gồm tên chi viết hoa và phần định danh loài viết thường, ví dụ Homo sapiens. Hệ năm giới là mô hình học tập, phân loại hiện đại còn dùng DNA.",
+          "summary_en": "From narrow to broad use species, genus, family, order, class, phylum and kingdom. Capitalise the genus and use a lowercase specific epithet as in Homo sapiens. The five kingdoms are a teaching model. Modern classification also uses DNA.",
           "integration_links": [
             {
               "target_lesson_no": 26,
@@ -1054,15 +1553,42 @@
               "ipa": "/ˈspiː.ʃiːz/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Monera",
+              "vi": "Khởi sinh",
+              "ipa": "[məʊˈneɪ.rə]"
+            },
+            {
+              "en": "Protista",
+              "vi": "Nguyên sinh",
+              "ipa": "[proʊˈtɪs.tə]"
+            },
+            {
+              "en": "Fungi",
+              "vi": "Nấm",
+              "ipa": "/ˈfʌŋ.ɡaɪ/"
+            },
+            {
+              "en": "Plantae",
+              "vi": "Thực vật",
+              "ipa": "[ˈplænteɪ]"
+            },
+            {
+              "en": "Animalia",
+              "vi": "Động vật",
+              "ipa": "[ˌan.əˈmeɪ.li.ə]"
             }
           ]
         },
         {
           "lesson_no": 26,
           "title_vi": "Khóa lưỡng phân",
-          "title_en": "Dichotomous Keys",
+          "title_en": "Dichotomous keys",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Chia tập mẫu thành hai nhóm ở mỗi bước đến khi còn một đối tượng. Chọn dấu hiệu ổn định, tránh từ mơ hồ như to và nhỏ nếu thiếu ngưỡng. Khoá chỉ có hiệu lực với tập mẫu đã chọn.",
+          "summary_en": "Split the set in two at each step until one item remains. Use stable traits and define thresholds for size. A key applies only to the intended set.",
           "integration_links": [
             {
               "target_lesson_no": 25,
@@ -1090,15 +1616,37 @@
               "ipa": "/aɪˈden.tɪ.faɪ/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Couplet",
+              "vi": "Cặp lựa chọn",
+              "ipa": "/ˈkʌp.lət/"
+            },
+            {
+              "en": "Branch",
+              "vi": "Nhánh",
+              "ipa": "/brɑːntʃ/"
+            },
+            {
+              "en": "Endpoint",
+              "vi": "Điểm cuối",
+              "ipa": "/ˈend.pɔɪnt/"
+            },
+            {
+              "en": "Testing",
+              "vi": "Kiểm thử",
+              "ipa": "/ˈtes.tɪŋ/"
             }
           ]
         },
         {
           "lesson_no": 27,
           "title_vi": "Vi khuẩn",
-          "title_en": "Bacteria: Structure and Roles",
+          "title_en": "Bacteria",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Vi khuẩn là sinh vật đơn bào nhân sơ, có màng và tế bào chất. Nhiều loài có ích trong tự nhiên và thực phẩm, một số gây bệnh. Hình dạng đơn lẻ không xác định được loài hay mức nguy hại.",
+          "summary_en": "Bacteria are single-celled prokaryotes with membranes and cytoplasm. Many benefit ecosystems and food production. Some cause disease. Shape alone cannot establish species or risk.",
           "integration_links": [
             {
               "target_lesson_no": 19,
@@ -1126,15 +1674,42 @@
               "ipa": "/ˌæn.ti.baɪˈɒt.ɪk/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Cocci",
+              "vi": "Cầu khuẩn",
+              "ipa": "/ˈkɒk.saɪ/"
+            },
+            {
+              "en": "Bacilli",
+              "vi": "Trực khuẩn",
+              "ipa": "/bəˈsɪl.aɪ/"
+            },
+            {
+              "en": "Spiral bacteria",
+              "vi": "Xoắn khuẩn",
+              "ipa": "/ˈspaɪ.rəl bækˈtɪə.ri.ə/"
+            },
+            {
+              "en": "Nucleoid",
+              "vi": "Vùng nhân",
+              "ipa": "[ˈnuː.kliˌɔɪd]"
+            },
+            {
+              "en": "Decomposition",
+              "vi": "Phân giải",
+              "ipa": "/ˌdiː.kɒm.pəˈzɪʃ.ən/"
             }
           ]
         },
         {
           "lesson_no": 28,
           "title_vi": "Thực hành: Làm sữa chua và quan sát vi khuẩn",
-          "title_en": "Practical: Yogurt Fermentation and Bacteria Observation",
+          "title_en": "Yogurt and bacterial observations",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Đọc sơ đồ lên men trên nhãn và so sánh ảnh sữa với sữa chua. Acid làm thay đổi tương tác giữa các protein, tạo cấu trúc gel. Ảnh hiển vi cần có tỉ lệ. Không suy số vi khuẩn từ độ sánh.",
+          "summary_en": "Read a fermentation diagram and compare milk and yogurt images. Acid changes protein interactions, forming a gel. Micrographs need a scale. Thickness cannot establish bacterial count.",
           "integration_links": [
             {
               "target_lesson_no": 8,
@@ -1162,15 +1737,37 @@
               "ipa": "/ˌster.əl.aɪˈzeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Lactose",
+              "vi": "Lactose",
+              "ipa": "/ˈlæk.təʊs/"
+            },
+            {
+              "en": "Lactic acid",
+              "vi": "Lactic acid",
+              "ipa": "/ˌlæk.tɪk ˈæs.ɪd/"
+            },
+            {
+              "en": "Casein",
+              "vi": "Casein",
+              "ipa": "/ˈkeɪ.siːn/"
+            },
+            {
+              "en": "Consistency",
+              "vi": "Độ sánh",
+              "ipa": "/kənˈsɪs.tən.si/"
             }
           ]
         },
         {
           "lesson_no": 29,
           "title_vi": "Virus",
-          "title_en": "Viruses and Disease Prevention",
+          "title_en": "Viruses",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Virus không có cấu tạo tế bào và chỉ nhân lên trong tế bào sống phù hợp. Có dạng xoắn, khối và phức tạp. Kháng sinh không điều trị virus. Biện pháp phòng phụ thuộc đường lây.",
+          "summary_en": "Viruses are acellular and replicate only in suitable living cells. Forms include helical, polyhedral and complex types. Antibiotics do not treat viruses. Prevention depends on transmission route.",
           "integration_links": [
             {
               "target_lesson_no": 27,
@@ -1198,6 +1795,21 @@
               "ipa": "/ˈvæk.siːn/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Genetic material",
+              "vi": "Vật chất di truyền",
+              "ipa": "/dʒəˈnet.ɪk məˈtɪə.ri.əl/"
+            },
+            {
+              "en": "Envelope",
+              "vi": "Vỏ ngoài",
+              "ipa": "/ˈen.və.ləʊp/"
+            },
+            {
+              "en": "Host cell",
+              "vi": "Tế bào chủ",
+              "ipa": "/həʊst sel/"
             }
           ]
         },
@@ -1207,6 +1819,8 @@
           "title_en": "Protists",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nguyên sinh vật là sinh vật nhân thực, phần lớn đơn bào. Tảo góp phần tạo oxygen và thức ăn trong nước. Phòng bệnh cần nước sạch, vệ sinh và hạn chế muỗi đốt. Cùng sống dưới nước chưa chắc họ hàng gần.",
+          "summary_en": "Protists are mostly unicellular eukaryotes. Algae supply oxygen and food in water. Clean water, hygiene and mosquito protection help prevent disease. A shared habitat does not imply close relatedness.",
           "integration_links": [
             {
               "target_lesson_no": 24,
@@ -1234,15 +1848,32 @@
               "ipa": "/juːˈɡliː.nə/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Paramecium",
+              "vi": "Trùng giày",
+              "ipa": "/ˌpær.əˈmiː.si.əm/"
+            },
+            {
+              "en": "Plasmodium",
+              "vi": "Trùng sốt rét",
+              "ipa": "/plæzˈməʊ.di.əm/"
+            },
+            {
+              "en": "Dysentery amoeba",
+              "vi": "Trùng kiết lị",
+              "ipa": "/ˈdɪs.ən.tər.i əˈmiː.bə/"
             }
           ]
         },
         {
           "lesson_no": 31,
           "title_vi": "Thực hành: Quan sát nguyên sinh vật",
-          "title_en": "Practical: Observing Protists",
+          "title_en": "Observing protists",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Theo dõi video, phác hình, đánh dấu hướng di chuyển và bộ phận nhìn thấy. Nếu mọi vật cùng trôi một hướng thì có thể do dòng nước. Dùng một điểm cố định làm mốc.",
+          "summary_en": "Track a video, sketch outlines and mark motion and visible structures. Shared drift may reflect water flow. Use a fixed reference point.",
           "integration_links": [
             {
               "target_lesson_no": 4,
@@ -1270,6 +1901,16 @@
               "ipa": "/ˈsɪl.i.ə/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Contractile vacuole",
+              "vi": "Không bào co bóp",
+              "ipa": "/kənˈtræk.taɪl ˈvæk.ju.əʊl/"
+            },
+            {
+              "en": "Eyespot",
+              "vi": "Điểm mắt",
+              "ipa": "/ˈaɪ.spɒt/"
             }
           ]
         },
@@ -1279,6 +1920,8 @@
           "title_en": "Fungi",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nấm nhân thực, không có diệp lục, hấp thụ chất hữu cơ. Có loài phân giải, cộng sinh hoặc kí sinh. Nhiều nấm sinh sản bằng bào tử. Không nhận định nấm ăn được qua màu sắc.",
+          "summary_en": "Fungi are eukaryotes without chlorophyll that absorb organic nutrients. Some decompose, form partnerships or parasitise. Many produce spores. Colour cannot establish edibility.",
           "integration_links": [
             {
               "target_lesson_no": 28,
@@ -1306,15 +1949,37 @@
               "ipa": "/ˈmʌʃ.rʊm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Mould",
+              "vi": "Nấm mốc",
+              "ipa": "/məʊld/"
+            },
+            {
+              "en": "Hypha",
+              "vi": "Sợi nấm",
+              "ipa": "/ˈhaɪ.fə/"
+            },
+            {
+              "en": "Mycelium",
+              "vi": "Hệ sợi",
+              "ipa": "/maɪˈsiː.li.əm/"
+            },
+            {
+              "en": "Fruiting body",
+              "vi": "Quả thể",
+              "ipa": "/ˈfruː.tɪŋ ˈbɒd.i/"
             }
           ]
         },
         {
           "lesson_no": 33,
           "title_vi": "Thực hành: Quan sát một số loại nấm",
-          "title_en": "Practical: Observing Fungi Specimens",
+          "title_en": "Observing fungi",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Quan sát ảnh có tỉ lệ, so sánh nấm men, nấm mốc và nấm có mũ. Một số nấm có lỗ thay phiến. Không chạm mẫu mốc hay nếm nấm lạ. Ghi rõ bộ phận không quan sát được.",
+          "summary_en": "Use scaled images to compare yeasts, moulds and mushrooms. Some have pores instead of gills. Avoid handling mould or tasting wild fungi. Record unseen parts as unobserved.",
           "integration_links": [
             {
               "target_lesson_no": 32,
@@ -1342,15 +2007,37 @@
               "ipa": "/maɪˈsiː.li.əm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Cap",
+              "vi": "Mũ nấm",
+              "ipa": "/kæp/"
+            },
+            {
+              "en": "Stalk",
+              "vi": "Cuống nấm",
+              "ipa": "/stɔːk/"
+            },
+            {
+              "en": "Gills",
+              "vi": "Phiến nấm",
+              "ipa": "/ɡɪlz/"
+            },
+            {
+              "en": "Ring",
+              "vi": "Vòng cuống",
+              "ipa": "/rɪŋ/"
             }
           ]
         },
         {
           "lesson_no": 34,
           "title_vi": "Thực vật",
-          "title_en": "Plant Kingdom Diversity",
+          "title_en": "Plants",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Thực vật cung cấp thức ăn, oxygen, nơi ở và góp phần giữ đất. Mạch dẫn vận chuyển chất. Hạt chứa phôi, còn bào tử không chứa phôi đa bào. Không thấy hoa vào mùa khảo sát chưa loại trừ cây hạt kín.",
+          "summary_en": "Plants supply food, oxygen and shelter and help retain soil. Vascular tissue transports materials. Seeds contain embryos while spores lack multicellular embryos. A plant without visible flowers may still be an angiosperm.",
           "integration_links": [
             {
               "target_lesson_no": 19,
@@ -1385,15 +2072,32 @@
               "ipa": "/ˈvæs.kjə.lər ˈbʌn.dəl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Moss",
+              "vi": "Rêu",
+              "ipa": "/mɒs/"
+            },
+            {
+              "en": "Fern",
+              "vi": "Dương xỉ",
+              "ipa": "/fɜːn/"
+            },
+            {
+              "en": "Photosynthesis",
+              "vi": "Quang hợp",
+              "ipa": "/ˌfəʊ.təʊˈsɪn.θə.sɪs/"
             }
           ]
         },
         {
           "lesson_no": 35,
           "title_vi": "Thực hành: Quan sát và phân biệt một số nhóm thực vật",
-          "title_en": "Practical: Distinguishing Plant Groups",
+          "title_en": "Identifying plant groups",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Quan sát toàn cây rồi xem mặt dưới lá và cơ quan sinh sản. Ghi dấu hiệu dương tính. Nếu chỉ có ảnh một lá, có thể chưa đủ bằng chứng. Không hái cây để hoàn thành bảng.",
+          "summary_en": "Observe the whole plant, then leaf undersides and reproductive parts. Record positive evidence. A single leaf photo may be insufficient. Leave plants intact.",
           "integration_links": [
             {
               "target_lesson_no": 26,
@@ -1421,15 +2125,37 @@
               "ipa": "/kəʊn/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Rhizoid",
+              "vi": "Rễ giả",
+              "ipa": "/ˈraɪ.zɔɪd/"
+            },
+            {
+              "en": "Sorus",
+              "vi": "Ổ túi bào tử",
+              "ipa": "/ˈsɔː.rəs/"
+            },
+            {
+              "en": "Flower",
+              "vi": "Hoa",
+              "ipa": "[ˈflaʊ.ər]"
+            },
+            {
+              "en": "Fruit",
+              "vi": "Quả",
+              "ipa": "[fruːt]"
             }
           ]
         },
         {
           "lesson_no": 36,
           "title_vi": "Động vật",
-          "title_en": "Animal Kingdom Diversity",
+          "title_en": "Animals",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Động vật không xương sống gồm ruột khoang như sứa, các nhóm giun, thân mềm như ốc và chân khớp như tôm. Động vật giúp thụ phấn, cung cấp thức ăn, một số truyền bệnh. Nơi sống không đủ để phân loại.",
+          "summary_en": "Invertebrates include cnidarians such as jellyfish, worms, molluscs such as snails and arthropods such as shrimp. Animals pollinate and supply food. Some transmit disease. Habitat alone cannot determine group.",
           "integration_links": [
             {
               "target_lesson_no": 34,
@@ -1457,15 +2183,42 @@
               "ipa": "/ˈmæm.əl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Fish",
+              "vi": "Cá",
+              "ipa": "/fɪʃ/"
+            },
+            {
+              "en": "Amphibians",
+              "vi": "Lưỡng cư",
+              "ipa": "/æmˈfɪb.i.ənz/"
+            },
+            {
+              "en": "Reptiles",
+              "vi": "Bò sát",
+              "ipa": "/ˈrep.taɪlz/"
+            },
+            {
+              "en": "Birds",
+              "vi": "Chim",
+              "ipa": "/bɜːdz/"
+            },
+            {
+              "en": "Mammals",
+              "vi": "Thú",
+              "ipa": "/ˈmæm.əlz/"
             }
           ]
         },
         {
           "lesson_no": 37,
           "title_vi": "Thực hành: Quan sát và nhận biết một số nhóm động vật ngoài thiên nhiên",
-          "title_en": "Practical: Field Observation of Animals",
+          "title_en": "Field identification of animals",
           "discipline": "biology",
           "is_practical": true,
+          "summary_vi": "Quan sát từ xa, ghi vị trí, thời gian, số chân và lớp phủ. Không bắt hay phá tổ. Con bị che chân có thể bị xếp sai. Kết hợp hai dấu hiệu và ảnh từ nhiều góc.",
+          "summary_en": "Observe from a distance. Record place, time, legs and covering. Leave animals and nests alone. Hidden legs can mislead. Combine two traits and several views.",
           "integration_links": [
             {
               "target_lesson_no": 26,
@@ -1493,15 +2246,42 @@
               "ipa": "/ˈrep.taɪl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Insects",
+              "vi": "Côn trùng",
+              "ipa": "/ˈɪn.sekts/"
+            },
+            {
+              "en": "Arachnids",
+              "vi": "Hình nhện",
+              "ipa": "/əˈræk.nɪdz/"
+            },
+            {
+              "en": "Molluscs",
+              "vi": "Thân mềm",
+              "ipa": "/ˈmɒl.əsks/"
+            },
+            {
+              "en": "Annelids",
+              "vi": "Giun đốt",
+              "ipa": "/ˈæn.ə.lɪdz/"
+            },
+            {
+              "en": "Crustaceans",
+              "vi": "Giáp xác",
+              "ipa": "/krʌsˈteɪ.ʃənz/"
             }
           ]
         },
         {
           "lesson_no": 38,
           "title_vi": "Đa dạng sinh học",
-          "title_en": "Biodiversity and Conservation",
+          "title_en": "Biodiversity",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Đa dạng sinh học hỗ trợ thụ phấn, nguồn thực phẩm và cân bằng sinh thái. Mất nơi ở, ô nhiễm và khai thác quá mức làm suy giảm đa dạng. Hai nơi cùng số loài có thể khác độ đồng đều.",
+          "summary_en": "Biodiversity supports pollination, food supplies and ecological balance. Habitat loss, pollution and overuse reduce diversity. Equal species counts can hide unequal abundance patterns.",
           "integration_links": [
             {
               "target_lesson_no": 14,
@@ -1529,15 +2309,42 @@
               "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Genetic diversity",
+              "vi": "Đa dạng di truyền",
+              "ipa": "/dʒəˈnet.ɪk daɪˈvɜː.sə.ti/"
+            },
+            {
+              "en": "Species diversity",
+              "vi": "Đa dạng loài",
+              "ipa": "/ˈspiː.ʃiːz daɪˈvɜː.sə.ti/"
+            },
+            {
+              "en": "Ecosystem diversity",
+              "vi": "Đa dạng hệ sinh thái",
+              "ipa": "/ˈiː.kəʊˌsɪs.təm daɪˈvɜː.sə.ti/"
+            },
+            {
+              "en": "In situ conservation",
+              "vi": "Bảo tồn tại chỗ",
+              "ipa": "/ɪn ˈsɪt.juː ˌkɒn.səˈveɪ.ʃən/"
+            },
+            {
+              "en": "Ex situ conservation",
+              "vi": "Bảo tồn chuyển chỗ",
+              "ipa": "/eks ˈsɪt.juː ˌkɒn.səˈveɪ.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 39,
           "title_vi": "Tìm hiểu sinh vật ngoài thiên nhiên",
-          "title_en": "Natural Habitat Field Study",
+          "title_en": "Field surveys",
           "discipline": "biology",
-          "is_practical": true,
+          "is_practical": false,
+          "summary_vi": "Đặt câu hỏi, chọn điểm, quan sát không gây hại, ghi ảnh, phân loại và báo cáo. So sánh cùng diện tích và thời lượng. Không phát hiện trong một lượt chưa chứng minh loài vắng mặt.",
+          "summary_en": "Ask a question, choose sites, observe gently, document, classify and report. Match area and duration. A single missed sighting does not establish absence.",
           "integration_links": [
             {
               "target_lesson_no": 38,
@@ -1565,6 +2372,26 @@
               "ipa": "/ˈspes.ɪ.mən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Quadrat",
+              "vi": "Ô mẫu",
+              "ipa": "/ˈkwɒd.ræt/"
+            },
+            {
+              "en": "Transect",
+              "vi": "Tuyến khảo sát",
+              "ipa": "/ˈtræn.sekt/"
+            },
+            {
+              "en": "Species richness",
+              "vi": "Độ giàu loài",
+              "ipa": "[ˈspiː.ʃiːz ˈrɪʧ.nəs]"
+            },
+            {
+              "en": "Abundance",
+              "vi": "Độ phong phú tuyệt đối",
+              "ipa": "/əˈbʌn.dəns/"
             }
           ]
         }
@@ -1574,15 +2401,17 @@
       "chapter_no": 8,
       "code": "CHUONG_VIII",
       "title_vi": "Chương VIII. Lực trong đời sống",
-      "title_en": "Chapter VIII. Forces in Everyday Life",
+      "title_en": "Chapter VIII. Forces in Daily Life",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 40,
           "title_vi": "Lực là gì?",
-          "title_en": "What is a Force?",
+          "title_en": "What is a force?",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Lực là tác dụng đẩy hoặc kéo của vật này lên vật khác. Lực tiếp xúc cần chạm, lực hấp dẫn và lực từ có thể tác dụng từ xa. Các lực cân bằng có thể cùng tác dụng lên vật đứng yên.",
+          "summary_en": "A force is a push or pull between objects. Contact forces require touch. Gravity and magnetism can act at a distance. Balanced forces may act on a resting object.",
           "integration_links": [
             {
               "target_lesson_no": 41,
@@ -1610,15 +2439,42 @@
               "ipa": "/ˌɪn.təˈræk.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Push",
+              "vi": "Lực đẩy",
+              "ipa": "/pʊʃ/"
+            },
+            {
+              "en": "Pull",
+              "vi": "Lực kéo",
+              "ipa": "/pʊl/"
+            },
+            {
+              "en": "Magnetic force",
+              "vi": "Lực từ",
+              "ipa": "[mægˈnɛ.tɪk fɔːrs]"
+            },
+            {
+              "en": "Deformation",
+              "vi": "Biến dạng",
+              "ipa": "/ˌdiː.fɔːˈmeɪ.ʃən/"
+            },
+            {
+              "en": "Direction change",
+              "vi": "Đổi hướng",
+              "ipa": "/daɪˈrek.ʃən tʃeɪndʒ/"
             }
           ]
         },
         {
           "lesson_no": 41,
           "title_vi": "Biểu diễn lực",
-          "title_en": "Representing Forces",
+          "title_en": "Representing forces",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Đơn vị lực là newton (N). Đo bằng lực kế đã chỉnh 0 dọc phương lực. Vẽ mũi tên từ điểm đặt. Với 2 N mỗi cm, lực 6 N cần 3 cm. Chỉ so độ dài khi cùng tỉ xích.",
+          "summary_en": "Force is measured in newtons (N). Align a zeroed force meter. Draw from the application point. At 2 N per cm, 6 N needs 3 cm. Compare arrows only at the same scale.",
           "integration_links": [
             {
               "target_lesson_no": 5,
@@ -1646,15 +2502,37 @@
               "ipa": "/ˌdaɪ.nəˈmɒm.ɪ.tər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Point of application",
+              "vi": "Điểm đặt",
+              "ipa": "/pɔɪnt əv ˌæp.lɪˈkeɪ.ʃən/"
+            },
+            {
+              "en": "Orientation",
+              "vi": "Phương",
+              "ipa": "/ˌɔː.ri.enˈteɪ.ʃən/"
+            },
+            {
+              "en": "Sense",
+              "vi": "Chiều",
+              "ipa": "/sens/"
+            },
+            {
+              "en": "Scale",
+              "vi": "Tỉ xích",
+              "ipa": "/skeɪl/"
             }
           ]
         },
         {
           "lesson_no": 42,
           "title_vi": "Biến dạng của lò xo",
-          "title_en": "Elastic Deformation of a Spring",
+          "title_en": "Spring deformation",
           "discipline": "physics",
-          "is_practical": true,
+          "is_practical": false,
+          "summary_vi": "Treo thẳng, đo khi cân bằng. Trong vùng tỉ lệ của cùng lò xo, tăng gấp đôi khối lượng treo làm độ dãn gấp đôi. Từ 10 lên 12 cm rồi gấp đôi tải sẽ được 14 cm, không phải 24 cm.",
+          "summary_en": "Hang vertically and read at rest. In the proportional range doubling the mass doubles extension. A 10 cm spring stretched to 12 cm reaches 14 cm on doubling the load, not 24 cm.",
           "integration_links": [
             {
               "target_lesson_no": 12,
@@ -1682,15 +2560,32 @@
               "ipa": "/ɪkˈsten.ʃən/",
               "symbol_or_formula": "Δl",
               "note": ""
+            },
+            {
+              "en": "Natural length",
+              "vi": "Chiều dài tự nhiên",
+              "ipa": "/ˈnætʃ.ər.əl leŋθ/"
+            },
+            {
+              "en": "Loaded length",
+              "vi": "Chiều dài khi treo tải",
+              "ipa": "/ˈləʊ.dɪd leŋθ/"
+            },
+            {
+              "en": "Elastic limit",
+              "vi": "Giới hạn đàn hồi",
+              "ipa": "/ɪˈlæs.tɪk ˈlɪm.ɪt/"
             }
           ]
         },
         {
           "lesson_no": 43,
           "title_vi": "Trọng lượng, lực hấp dẫn",
-          "title_en": "Weight and Gravitational Force",
+          "title_en": "Weight and gravity",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Trọng lực hướng về tâm Trái Đất theo mô hình gần đúng. Vật 250 g = 0,25 kg có trọng lượng gần 2,5 N. Lên Mặt Trăng khối lượng không đổi nhưng trọng lượng giảm vì lực hút yếu hơn.",
+          "summary_en": "Gravity points approximately towards Earth's centre. A 250 g mass is 0.25 kg and weighs about 2.5 N on Earth. On the Moon its mass stays constant but weaker gravity reduces weight.",
           "integration_links": [
             {
               "target_lesson_no": 6,
@@ -1718,15 +2613,33 @@
               "ipa": "/ˌɡræv.ɪˈteɪ.ʃən.əl pʊl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Mass",
+              "vi": "Khối lượng",
+              "ipa": "/mæs/",
+              "symbol_or_formula": "m"
+            },
+            {
+              "en": "Plumb line",
+              "vi": "Dây dọi",
+              "ipa": "/plʌm laɪn/"
+            },
+            {
+              "en": "Force meter",
+              "vi": "Lực kế",
+              "ipa": "/fɔːs ˈmiː.tər/"
             }
           ]
         },
         {
           "lesson_no": 44,
           "title_vi": "Lực ma sát",
-          "title_en": "Friction Forces",
+          "title_en": "Friction",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Ma sát tiếp xúc chống lại chuyển động tương đối hoặc xu hướng trượt. Ma sát giúp đi lại và phanh, nhưng có thể gây nóng và hao mòn. Khi đi tới, chân đẩy đất về sau và đất đẩy chân về trước.",
+          "summary_en": "Contact friction resists relative motion or impending slip. It enables walking and braking but causes heat and wear. A walking foot pushes backwards and the ground pushes it forwards.",
           "integration_links": [
             {
               "target_lesson_no": 48,
@@ -1754,15 +2667,32 @@
               "ipa": "/ˈslaɪ.dɪŋ ˈfrɪk.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Rolling resistance",
+              "vi": "Ma sát lăn",
+              "ipa": "/ˈrəʊ.lɪŋ rɪˈzɪs.təns/"
+            },
+            {
+              "en": "Lubrication",
+              "vi": "Bôi trơn",
+              "ipa": "/ˌluː.brɪˈkeɪ.ʃən/"
+            },
+            {
+              "en": "Wear",
+              "vi": "Mài mòn",
+              "ipa": "/weər/"
             }
           ]
         },
         {
           "lesson_no": 45,
           "title_vi": "Lực cản của nước và không khí",
-          "title_en": "Air Resistance and Water Drag",
+          "title_en": "Water resistance",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Giữ tốc độ như nhau để so sánh hình dạng. Vật có mặt cản lớn thường gặp lực cản lớn hơn. Khi kéo đều theo chiều ngang và chỉ có hai lực ngang, số chỉ lực kế bằng độ lớn lực cản.",
+          "summary_en": "Match speeds when comparing shapes. Greater frontal area usually increases drag. For steady horizontal towing with just two horizontal forces, the meter reads the drag magnitude.",
           "integration_links": [
             {
               "target_lesson_no": 36,
@@ -1790,6 +2720,26 @@
               "ipa": "/ˈstriːm.laɪnd ʃeɪp/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Drag",
+              "vi": "Lực cản",
+              "ipa": "/dræɡ/"
+            },
+            {
+              "en": "Frontal area",
+              "vi": "Tiết diện cản",
+              "ipa": "/ˈfrʌn.təl ˈeə.ri.ə/"
+            },
+            {
+              "en": "Relative speed",
+              "vi": "Tốc độ tương đối",
+              "ipa": "/ˈrel.ə.tɪv spiːd/"
+            },
+            {
+              "en": "Buoyancy",
+              "vi": "Lực đẩy nổi",
+              "ipa": "[bɔɪ.ən.si]"
             }
           ]
         }
@@ -1799,15 +2749,17 @@
       "chapter_no": 9,
       "code": "CHUONG_IX",
       "title_vi": "Chương IX. Năng lượng",
-      "title_en": "Chapter IX. Energy and Conservation",
+      "title_en": "Chapter IX. Energy",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 46,
           "title_vi": "Năng lượng và sự truyền năng lượng",
-          "title_en": "Energy and Energy Transfer",
+          "title_en": "Energy and energy transfer",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Nhận biết năng lượng qua thay đổi chuyển động, hình dạng hoặc nhiệt độ. Xác định nguồn, vật nhận và đường truyền. Lực lớn khi vật không dịch chuyển chưa chắc truyền công cơ học cho vật.",
+          "summary_en": "Infer energy from changes in motion, shape or temperature. Identify source, receiver and pathway. A large force on a stationary object need not transfer mechanical work to it.",
           "integration_links": [
             {
               "target_lesson_no": 40,
@@ -1835,15 +2787,33 @@
               "ipa": "/hiːt ˈtræns.fɜːr/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Heating",
+              "vi": "Truyền nhiệt",
+              "ipa": "/ˈhiː.tɪŋ/"
+            },
+            {
+              "en": "Mechanical work",
+              "vi": "Thực hiện công",
+              "ipa": "/məˈkæn.ɪ.kəl wɜːk/",
+              "symbol_or_formula": "A = F·s"
+            },
+            {
+              "en": "Radiation",
+              "vi": "Bức xạ",
+              "ipa": "[ˌreɪ.diˈeɪ.ʃən]"
             }
           ]
         },
         {
           "lesson_no": 47,
           "title_vi": "Một số dạng năng lượng",
-          "title_en": "Forms of Energy",
+          "title_en": "Forms of energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Còn có điện năng, nhiệt năng và năng lượng âm. Một vật có thể mang nhiều dạng năng lượng. Xe đang chạy trên cầu vừa có động năng vừa có thế năng so với mặt đường bên dưới.",
+          "summary_en": "Other forms include electrical, thermal and sound energy. An object can have several forms. A moving car on a bridge has kinetic energy and potential energy relative to the road below.",
           "integration_links": [
             {
               "target_lesson_no": 14,
@@ -1878,15 +2848,32 @@
               "ipa": "/ˈkem.ɪ.kəl ˈen.ə.dʒi/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Gravitational potential energy",
+              "vi": "Thế năng hấp dẫn",
+              "ipa": "[ˌɡræ.vɪˈteɪ.ʃə.nəl pəˈten.ʃəl ˈɛ.nər.dʒi]"
+            },
+            {
+              "en": "Elastic potential energy",
+              "vi": "Thế năng đàn hồi",
+              "ipa": "[ɪˈlæs.tɪk pəˈtɛn.ʃəl ˈɛ.nər.dʒi]"
+            },
+            {
+              "en": "Light energy",
+              "vi": "Quang năng",
+              "ipa": "/laɪt ˈen.ə.dʒi/"
             }
           ]
         },
         {
           "lesson_no": 48,
           "title_vi": "Sự chuyển hóa năng lượng",
-          "title_en": "Energy Transformation and Conservation",
+          "title_en": "Energy transformations",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Khi vật rơi, thế năng giảm và động năng tăng nếu bỏ qua cản. Với thiết bị không tích trữ thêm năng lượng, 100 J đầu vào và 70 J hữu ích tương ứng 30 J dạng khác.",
+          "summary_en": "As an object falls potential energy decreases and kinetic energy rises if drag is negligible. In a device with no net storage, 100 J in and 70 J useful leave 30 J in other forms.",
           "integration_links": [
             {
               "target_lesson_no": 34,
@@ -1907,15 +2894,42 @@
               "ipa": "/lɔː əv ˌkɒn.səˈveɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Transformation",
+              "vi": "Chuyển hoá",
+              "ipa": "/ˌtræns.fəˈmeɪ.ʃən/"
+            },
+            {
+              "en": "Transfer",
+              "vi": "Truyền năng lượng",
+              "ipa": "/ˈtræns.fɜːr/"
+            },
+            {
+              "en": "Conservation",
+              "vi": "Bảo toàn",
+              "ipa": "/ˌkɒn.səˈveɪ.ʃən/"
+            },
+            {
+              "en": "Generator",
+              "vi": "Máy phát điện",
+              "ipa": "/ˈdʒen.ə.reɪ.tər/"
+            },
+            {
+              "en": "Electric motor",
+              "vi": "Động cơ điện",
+              "ipa": "/ɪˈlek.trɪk ˈməʊ.tər/"
             }
           ]
         },
         {
           "lesson_no": 49,
           "title_vi": "Năng lượng hao phí",
-          "title_en": "Wasted Energy and Efficiency",
+          "title_en": "Wasted energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Hao phí thường phân tán dưới dạng nhiệt hoặc âm. Khi không có tích luỹ, hao phí bằng đầu vào trừ hữu ích. Nhiệt là mục tiêu ở bếp nhưng thường là hao phí ở quạt. Luôn nêu mục đích thiết bị.",
+          "summary_en": "Waste often spreads as heat or sound. With no storage change, waste equals input minus useful output. Heat is desired in a cooker but usually wasted in a fan. State the purpose first.",
           "integration_links": [
             {
               "target_lesson_no": 44,
@@ -1943,15 +2957,37 @@
               "ipa": "/ɪˈfɪʃ.ən.si/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Input",
+              "vi": "Đầu vào",
+              "ipa": "/ˈɪn.pʊt/"
+            },
+            {
+              "en": "Useful output",
+              "vi": "Hữu ích",
+              "ipa": "/ˈjuːs.fəl ˈaʊt.pʊt/"
+            },
+            {
+              "en": "Wasted output",
+              "vi": "Hao phí",
+              "ipa": "/ˈweɪs.tɪd ˈaʊt.pʊt/"
+            },
+            {
+              "en": "Insulation",
+              "vi": "Cách nhiệt",
+              "ipa": "/ˌɪn.sjʊˈleɪ.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 50,
           "title_vi": "Năng lượng tái tạo",
-          "title_en": "Renewable Energy Sources",
+          "title_en": "Renewable energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Nguồn tái tạo được bổ sung theo thời gian con người khi quản lí phù hợp. Than, dầu và khí hoá thạch hữu hạn. Nắng và gió biến động nên cần phối hợp nguồn hoặc lưu trữ. Tái tạo vẫn có tác động môi trường.",
+          "summary_en": "Renewables replenish on human timescales under suitable management. Fossil fuels are finite. Variable sunshine and wind call for storage or mixed supplies. Renewables still have impacts.",
           "integration_links": [
             {
               "target_lesson_no": 11,
@@ -1979,15 +3015,32 @@
               "ipa": "/wɪnd ˈen.ə.dʒi/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Hydropower",
+              "vi": "Thuỷ điện",
+              "ipa": "/ˈhaɪ.drəʊ.paʊər/"
+            },
+            {
+              "en": "Geothermal energy",
+              "vi": "Địa nhiệt",
+              "ipa": "/ˌdʒiː.əʊˈθɜː.məl ˈen.ə.dʒi/"
+            },
+            {
+              "en": "Biomass",
+              "vi": "Sinh khối",
+              "ipa": "[ˈbaɪ.ə.mæs]"
             }
           ]
         },
         {
           "lesson_no": 51,
           "title_vi": "Tiết kiệm năng lượng",
-          "title_en": "Energy Saving and Sustainability",
+          "title_en": "Saving energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Tắt thiết bị không dùng và chọn thiết bị hiệu quả cho cùng nhu cầu. Đèn 20 W dùng 5 h tiêu thụ 100 Wh = 0,1 kWh. Công suất thấp hơn chưa chắc tốn ít điện nếu dùng lâu hơn.",
+          "summary_en": "Switch off unused devices and compare equal services. A 20 W lamp used for 5 h consumes 100 Wh = 0.1 kWh. Lower power may still use more energy if used longer.",
           "integration_links": [
             {
               "target_lesson_no": 50,
@@ -2008,6 +3061,32 @@
               "ipa": "/səˈsteɪ.nə.bəl dɪˈvel.əp.mənt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Power",
+              "vi": "Công suất",
+              "ipa": "/ˈpaʊ.ər/",
+              "symbol_or_formula": "P = A/t (W)"
+            },
+            {
+              "en": "Electricity used",
+              "vi": "Điện năng tiêu thụ",
+              "ipa": "/ɪˌlekˈtrɪs.ə.ti juːzd/"
+            },
+            {
+              "en": "Standby",
+              "vi": "Chế độ chờ",
+              "ipa": "/ˈstænd.baɪ/"
+            },
+            {
+              "en": "Energy label",
+              "vi": "Nhãn năng lượng",
+              "ipa": "/ˈen.ə.dʒi ˈleɪ.bəl/"
+            },
+            {
+              "en": "Daylighting",
+              "vi": "Chiếu sáng tự nhiên",
+              "ipa": "/ˈdeɪ.laɪ.tɪŋ/"
             }
           ]
         }
@@ -2016,16 +3095,18 @@
     {
       "chapter_no": 10,
       "code": "CHUONG_X",
-      "title_vi": "Chương X. Trái Đất và Bầu trời",
+      "title_vi": "Chương X. Trái Đất và bầu trời",
       "title_en": "Chapter X. Earth and the Sky",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 52,
           "title_vi": "Chuyển động nhìn thấy của Mặt Trời. Thiên thể",
-          "title_en": "Apparent Motion of the Sun and Celestial Bodies",
+          "title_en": "Apparent solar motion and celestial bodies",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Trái Đất tự quay một vòng trong khoảng 24 giờ tạo ngày đêm. Phía được chiếu sáng là ban ngày. Bóng nằm ngược hướng nguồn sáng và thường ngắn nhất vào trưa Mặt Trời. Chỉ quan sát bóng.",
+          "summary_en": "Earth spins roughly once in 24 hours, producing day and night. The lit side has day. Shadows point away from the source and are usually shortest at solar noon. Observe shadows only.",
           "integration_links": [
             {
               "target_lesson_no": 7,
@@ -2053,15 +3134,27 @@
               "ipa": "/stɑːr/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Planet",
+              "vi": "Hành tinh",
+              "ipa": "/ˈplæn.ɪt/"
+            },
+            {
+              "en": "Apparent motion",
+              "vi": "Chuyển động biểu kiến",
+              "ipa": "/əˈpær.ənt ˈməʊ.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 53,
           "title_vi": "Mặt Trăng",
-          "title_en": "Phases of the Moon",
+          "title_en": "The Moon",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Mặt Trăng là vệ tinh tự nhiên của Trái Đất và phản xạ ánh sáng Mặt Trời. Góc nhìn thay đổi khi nó chuyển động quanh Trái Đất tạo các pha, lặp lại sau khoảng 29,5 ngày. Trăng khuyết thông thường không do bóng Trái Đất.",
+          "summary_en": "The Moon is Earth's natural satellite and reflects sunlight. As it orbits Earth the viewing angle changes, giving phases that repeat every 29.5 days. Ordinary crescents are not caused by Earth's shadow.",
           "integration_links": [
             {
               "target_lesson_no": 52,
@@ -2089,6 +3182,26 @@
               "ipa": "/fʊl muːn/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "New moon",
+              "vi": "Trăng mới",
+              "ipa": "[nuː muːn]"
+            },
+            {
+              "en": "First quarter",
+              "vi": "Thượng huyền",
+              "ipa": "/fɜːst ˈkwɔː.tər/"
+            },
+            {
+              "en": "Last quarter",
+              "vi": "Hạ huyền",
+              "ipa": "/lɑːst ˈkwɔː.tər/"
+            },
+            {
+              "en": "Lunar eclipse",
+              "vi": "Nguyệt thực",
+              "ipa": "[ˈluː.nər ɪˈklɪps]"
             }
           ]
         },
@@ -2098,6 +3211,8 @@
           "title_en": "The Solar System",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Từ gần ra xa là Thuỷ, Kim, Trái Đất, Hoả, Mộc, Thổ, Thiên Vương, Hải Vương. Lực hấp dẫn giữ các hành tinh trên quỹ đạo. Hành tinh càng xa Mặt Trời thường có chu kì dài hơn. Một AU xấp xỉ 150 triệu km.",
+          "summary_en": "In order come Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. Gravity keeps planets in orbit. More distant planets generally have longer periods. One AU is about 150 million km.",
           "integration_links": [
             {
               "target_lesson_no": 43,
@@ -2125,15 +3240,42 @@
               "ipa": "/ˈɔː.bɪt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Rocky planet",
+              "vi": "Hành tinh đá",
+              "ipa": "/ˈrɒk.i ˈplæn.ɪt/"
+            },
+            {
+              "en": "Gas giant",
+              "vi": "Hành tinh khí khổng lồ",
+              "ipa": "/ɡæs ˈdʒaɪ.ənt/"
+            },
+            {
+              "en": "Ice giant",
+              "vi": "Hành tinh băng khổng lồ",
+              "ipa": "/aɪs ˈdʒaɪ.ənt/"
+            },
+            {
+              "en": "Asteroid",
+              "vi": "Tiểu hành tinh",
+              "ipa": "/ˈæs.tə.rɔɪd/"
+            },
+            {
+              "en": "Comet",
+              "vi": "Sao chổi",
+              "ipa": "[ˈkɑː.mɪt]"
             }
           ]
         },
         {
           "lesson_no": 55,
           "title_vi": "Ngân Hà",
-          "title_en": "The Milky Way Galaxy",
+          "title_en": "The Milky Way",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Ngân Hà là thiên hà xoắn ốc có thanh ngang, đĩa sao rộng khoảng 100 000 năm ánh sáng. Mặt Trời ở xa tâm. Nhìn dọc mặt đĩa thấy nhiều sao chồng theo hướng nhìn. Ánh sáng từ cách 20 năm ánh sáng mất 20 năm tới ta.",
+          "summary_en": "The Milky Way is a barred spiral with a stellar disc roughly 100,000 light-years across. The Sun lies far from the centre. Looking along the disc reveals many stars in projection. Light from 20 light-years away takes 20 years to reach us.",
           "integration_links": [
             {
               "target_lesson_no": 54,
@@ -2161,6 +3303,16 @@
               "ipa": "/ˈlaɪt.jɪər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Spiral arm",
+              "vi": "Cánh tay xoắn",
+              "ipa": "/ˈspaɪ.rəl ɑːm/"
+            },
+            {
+              "en": "Universe",
+              "vi": "Vũ trụ",
+              "ipa": "/ˈjuː.nɪ.vɜːs/"
             }
           ]
         }

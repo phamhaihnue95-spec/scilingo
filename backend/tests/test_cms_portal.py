@@ -288,7 +288,7 @@ def test_unit5_cms_tenants_users_csv_and_audit_logs(client: TestClient) -> None:
     ov = ov_resp.json()
     assert ov["scope"] == "platform"
     assert ov["total_grades"] == 4
-    assert ov["total_lessons"] == 189
+    assert ov["total_lessons"] == 195
 
     tenant_resp = client.post(
         "/api/v1/identity/cms/tenants",

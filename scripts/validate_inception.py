@@ -20,10 +20,13 @@ REQUIRED_DOCS = [
     "docs/inception/04-architecture-and-api.md",
     "docs/inception/05-units-and-bolt-plan.md",
     "data/khtn6_kntt_curriculum.json",
+    "data/khtn6_bilingual_lessons.json",
     "data/khtn7_kntt_curriculum.json",
     "data/khtn7_bilingual_lessons.json",
     "data/khtn8_kntt_curriculum.json",
+    "data/khtn8_bilingual_lessons.json",
     "data/khtn9_kntt_curriculum.json",
+    "data/khtn9_bilingual_lessons.json",
     "data/terminology_rules.json",
 ]
 
@@ -31,7 +34,7 @@ GRADE_SPECS: list[tuple[int, str, int, int]] = [
     (6, "khtn6_kntt_curriculum.json", 10, 55),
     (7, "khtn7_kntt_curriculum.json", 11, 42),
     (8, "khtn8_kntt_curriculum.json", 9, 47),
-    (9, "khtn9_kntt_curriculum.json", 13, 45),
+    (9, "khtn9_kntt_curriculum.json", 15, 51),
 ]
 
 VALID_DISCIPLINES = {"general_lab", "chemistry", "physics", "biology"}
@@ -128,26 +131,27 @@ def validate_terminology_rules() -> tuple[int, int, list[re.Pattern[str]]]:
     return len(exceptions), len(deprecated), patterns
 
 
-def validate_grade7_bilingual_book(deprecated_patterns: list[re.Pattern[str]]) -> int:
-    book_path = ROOT / "data" / "khtn7_bilingual_lessons.json"
-    book = json.loads(book_path.read_text(encoding="utf-8"))
-    assert book["metadata"]["grade"] == 7
-    assert book["metadata"]["total_lessons"] == 42
-    lessons = book["lessons"]
-    assert [les["lesson_no"] for les in lessons] == list(range(1, 43))
+def validate_bilingual_books(deprecated_patterns: list[re.Pattern[str]]) -> int:
     total_q = 0
-    for les in lessons:
-        pr = les["practice"]
-        assert len(pr["mcq"]) == 20
-        assert len(pr["true_false"]) == 10
-        assert len(pr["short_answer"]) == 10
-        assert len(pr["extended_response"]) == 5
-        total_q += 45
-    serialized = json.dumps(book, ensure_ascii=False)
-    for pat in deprecated_patterns:
-        assert not pat.search(serialized), (
-            f"khtn7_bilingual_lessons.json matched deprecated pattern {pat.pattern}"
-        )
+    for grade, _cur_file, _ch_cnt, expected_lessons in GRADE_SPECS:
+        book_path = ROOT / "data" / f"khtn{grade}_bilingual_lessons.json"
+        book = json.loads(book_path.read_text(encoding="utf-8"))
+        assert book["metadata"]["grade"] == grade
+        assert book["metadata"]["total_lessons"] == expected_lessons
+        lessons = book["lessons"]
+        assert [les["lesson_no"] for les in lessons] == list(range(1, expected_lessons + 1))
+        for les in lessons:
+            pr = les["practice"]
+            assert len(pr["mcq"]) == 20
+            assert len(pr["true_false"]) == 10
+            assert len(pr["short_answer"]) == 10
+            assert len(pr["extended_response"]) == 5
+            total_q += 45
+        serialized = json.dumps(book, ensure_ascii=False)
+        for pat in deprecated_patterns:
+            assert not pat.search(serialized), (
+                f"khtn{grade}_bilingual_lessons.json matched deprecated pattern {pat.pattern}"
+            )
     return total_q
 
 
@@ -155,13 +159,13 @@ def main() -> int:
     validate_required_files()
     exception_count, rule_count, patterns = validate_terminology_rules()
     lesson_count, term_count = validate_all_curricula(patterns)
-    g7_questions = validate_grade7_bilingual_book(patterns)
+    total_bilingual_questions = validate_bilingual_books(patterns)
     print(
         "PASS Gate 1 (Multi-Grade KHTN 6-9): "
         f"{len(REQUIRED_DOCS)} files verified | "
         f"4 grades · {lesson_count} KNTT lessons | "
         f"{term_count} glossary seed terms | "
-        f"Grade 7 rich book ({g7_questions} bilingual questions) | "
+        f"All 4 bilingual books ({total_bilingual_questions} bilingual questions) | "
         f"{exception_count} IUPAC exception elements | "
         f"{rule_count} linter rules."
     )

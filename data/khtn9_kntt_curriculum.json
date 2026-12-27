@@ -1,39 +1,39 @@
 {
   "metadata": {
-    "subject": "Khoa học tự nhiên",
-    "subject_en": "Natural Sciences",
     "grade": 9,
     "textbook_series": "Kết nối tri thức với cuộc sống",
-    "publisher": "Nhà xuất bản Giáo dục Việt Nam",
     "legal_basis": [
-      "Thông tư 32/2018/TT-BGDĐT",
-      "Quyết định 3588/QĐ-BGDĐT",
-      "Thông tư 94/2026/TT-BGDĐT",
-      "Công văn 5208/BGDĐT-GDPT"
+      "Thông tư 32/2018/TT-BGDĐT (CT GDPT 2018 môn KHTN)",
+      "Công văn 5208/BGDĐT-GDPT (Dạy học tích hợp KHTN)",
+      "Thông tư 94/2026/TT-BGDĐT (Dạy học song ngữ/tiếng Anh)"
     ],
-    "total_lessons": 45
+    "total_chapters": 15,
+    "total_lessons": 51,
+    "source_book": "data/SciLingo_KHTN9_Viet_Anh.docx"
   },
   "chapters": [
     {
       "chapter_no": 1,
-      "code": "CHUONG_I",
-      "title_vi": "Chương I. Năng lượng cơ học",
-      "title_en": "Chapter I. Mechanical Energy, Work and Power",
-      "discipline": "physics",
+      "code": "MO_DAU",
+      "title_vi": "Mở đầu",
+      "title_en": "Introduction",
+      "discipline": "general_lab",
       "lessons": [
         {
           "lesson_no": 1,
-          "title_vi": "Nhận biết một số dụng cụ, hóa chất. Thuyết trình vấn đề khoa học",
-          "title_en": "Lab Equipment & Scientific Presentation",
+          "title_vi": "Nhận biết dụng cụ, hoá chất và thuyết trình khoa học",
+          "title_en": "Laboratory equipment, chemicals and scientific presentations",
           "discipline": "general_lab",
-          "is_practical": false,
+          "is_practical": true,
+          "summary_vi": "Chọn dụng cụ theo đại lượng, giới hạn đo và độ chia nhỏ nhất. Kiểm tra nhãn, biểu tượng nguy hại và phương tiện bảo hộ. Trình bày câu hỏi, giả thuyết, cách làm, kết quả, kết luận và nguồn.",
+          "summary_en": "Choose equipment by quantity, range and resolution. Read labels and hazard symbols and check protective equipment. Present the question, hypothesis, methods, results, conclusion and sources.",
           "integration_links": [
             {
               "target_lesson_no": 11,
               "note_vi": "Sử dụng biến trở, ammeter trong thực hành mạch điện."
             },
             {
-              "target_lesson_no": 17,
+              "target_lesson_no": 18,
               "note_vi": "Chuẩn hóa an toàn hóa chất kim loại."
             }
           ],
@@ -58,15 +58,51 @@
               "ipa": "/riˈeɪ.dʒənt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Measuring cylinder",
+              "vi": "Ống đong",
+              "ipa": "/ˈmeʒ.ə.rɪŋ ˈsɪl.ɪn.dər/"
+            },
+            {
+              "en": "Force meter",
+              "vi": "Lực kế",
+              "ipa": "/fɔːs ˈmiː.tər/"
+            },
+            {
+              "en": "Multimeter",
+              "vi": "Đồng hồ đa năng",
+              "ipa": "/ˌmʌl.tiˈmiː.tər/"
+            },
+            {
+              "en": "Label",
+              "vi": "Nhãn",
+              "ipa": "/ˈleɪ.bəl/"
+            },
+            {
+              "en": "Evidence",
+              "vi": "Bằng chứng",
+              "ipa": "/ˈev.ɪ.dəns/"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "chapter_no": 2,
+      "code": "CHUONG_I",
+      "title_vi": "Chương I. Năng lượng cơ học",
+      "title_en": "Chapter I. Mechanical Energy",
+      "discipline": "physics",
+      "lessons": [
         {
           "lesson_no": 2,
-          "title_vi": "Động năng. Thế năng",
-          "title_en": "Kinetic Energy and Potential Energy",
+          "title_vi": "Động năng và thế năng",
+          "title_en": "Kinetic and potential energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Động năng Wđ = ½mv². Thế năng gần mặt đất Wt = mgh. Dùng kg, m, s và g ≈ 10 N·kg⁻¹ khi đề cho phép. Cả hai tính bằng J.",
+          "summary_en": "Kinetic energy is ½mv². Near Earth gravitational energy is mgh. Use kg, m, s and g ≈ 10 N·kg⁻¹ when allowed. Both are in J.",
           "integration_links": [
             {
               "target_lesson_no": 3,
@@ -87,15 +123,39 @@
               "ipa": "/pəˈten.ʃəl ˈen.ə.dʒi/",
               "symbol_or_formula": "W_t = P·h",
               "note": ""
+            },
+            {
+              "en": "Gravitational potential energy",
+              "vi": "Thế năng trọng trường",
+              "ipa": "[ˌɡræ.vɪˈteɪ.ʃə.nəl pəˈten.ʃəl ˈɛ.nər.dʒi]"
+            },
+            {
+              "en": "Reference level",
+              "vi": "Mốc thế năng",
+              "ipa": "/ˈref.ər.əns ˈlev.əl/"
+            },
+            {
+              "en": "Speed",
+              "vi": "Tốc độ",
+              "ipa": "/spiːd/",
+              "symbol_or_formula": "v = s / t"
+            },
+            {
+              "en": "Joule",
+              "vi": "Joule",
+              "ipa": "/dʒuːl/",
+              "symbol_or_formula": "J"
             }
           ]
         },
         {
           "lesson_no": 3,
           "title_vi": "Cơ năng",
-          "title_en": "Mechanical Energy",
+          "title_en": "Mechanical energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Khi chỉ trọng lực sinh công, W = ½mv² + mgh không đổi. Khi rơi, thế năng giảm bằng phần động năng tăng. Với ma sát, phải tính thêm phần chuyển thành nhiệt và âm.",
+          "summary_en": "When only gravity does work, ½mv² + mgh stays constant. In falling, lost potential becomes kinetic energy. With friction include heat and sound.",
           "integration_links": [
             {
               "target_lesson_no": 2,
@@ -116,15 +176,37 @@
               "ipa": "/ˌkɒn.səˈveɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Transformation",
+              "vi": "Chuyển hoá",
+              "ipa": "/ˌtræns.fəˈmeɪ.ʃən/"
+            },
+            {
+              "en": "Mechanical energy conservation",
+              "vi": "Bảo toàn cơ năng",
+              "ipa": "/məˈkæn.ɪ.kəl ˈen.ə.dʒi ˌkɒn.səˈveɪ.ʃən/"
+            },
+            {
+              "en": "Dissipation",
+              "vi": "Tiêu tán",
+              "ipa": "/ˌdɪs.ɪˈpeɪ.ʃən/"
+            },
+            {
+              "en": "Turning point",
+              "vi": "Điểm quay đầu",
+              "ipa": "/ˈtɜː.nɪŋ pɔɪnt/"
             }
           ]
         },
         {
           "lesson_no": 4,
           "title_vi": "Công và công suất",
-          "title_en": "Work and Mechanical Power",
+          "title_en": "Work and power",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Lực không đổi cùng hướng chuyển động thực hiện công A = Fs. Công suất trung bình P = A ÷ t. 1 J = 1 N·m. 1 kW = 1000 W.",
+          "summary_en": "A constant aligned force does work A = Fs. Mean power is work divided by time. 1 J = 1 N·m. 1 kW = 1000 W.",
           "integration_links": [
             {
               "target_lesson_no": 13,
@@ -152,24 +234,41 @@
               "ipa": "/wɒt/",
               "symbol_or_formula": "W",
               "note": ""
+            },
+            {
+              "en": "Work",
+              "vi": "Công",
+              "ipa": "[wɜːrk]"
+            },
+            {
+              "en": "Negative work",
+              "vi": "Công âm",
+              "ipa": "/ˈneɡ.ə.tɪv wɜːk/"
+            },
+            {
+              "en": "Efficiency",
+              "vi": "Hiệu suất",
+              "ipa": "/ɪˈfɪʃ.ən.si/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 2,
+      "chapter_no": 3,
       "code": "CHUONG_II",
       "title_vi": "Chương II. Ánh sáng",
-      "title_en": "Chapter II. Optics — Refraction and Lenses",
+      "title_en": "Chapter II. Light",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 5,
           "title_vi": "Khúc xạ ánh sáng",
-          "title_en": "Refraction of Light",
+          "title_en": "Refraction of light",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Tia tới, pháp tuyến và tia khúc xạ đồng phẳng. n₁ sin i = n₂ sin r. Đi xiên vào môi trường có n lớn hơn, tia lệch gần pháp tuyến. Tới vuông góc không đổi hướng.",
+          "summary_en": "Incident ray, normal and refracted ray share a plane. n₁ sin i = n₂ sin r. Entering higher index obliquely bends light towards the normal. Normal incidence gives no turn.",
           "integration_links": [
             {
               "target_lesson_no": 8,
@@ -190,15 +289,33 @@
               "ipa": "/rɪˈfræk.tɪv ˈɪn.deks/",
               "symbol_or_formula": "n = sin i / sin r",
               "note": ""
+            },
+            {
+              "en": "Normal",
+              "vi": "Pháp tuyến",
+              "ipa": "[ˈnɔːr.məl]"
+            },
+            {
+              "en": "Angle of incidence",
+              "vi": "Góc tới",
+              "ipa": "/ˈæŋ.ɡəl əv ˈɪn.sɪ.dəns/",
+              "symbol_or_formula": "i"
+            },
+            {
+              "en": "Angle of refraction",
+              "vi": "Góc khúc xạ",
+              "ipa": "[ˈæŋ.gəl əv ˌrɪˈfræk.ʃən]"
             }
           ]
         },
         {
           "lesson_no": 6,
           "title_vi": "Phản xạ toàn phần",
-          "title_en": "Total Internal Reflection",
+          "title_en": "Total internal reflection",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Chỉ có phản xạ toàn phần khi n₁ > n₂ và i > i tới hạn. Khi đó sin i tới hạn = n₂ ÷ n₁. Ở đúng góc giới hạn, tia khúc xạ sát mặt phân cách.",
+          "summary_en": "Total internal reflection requires n₁ > n₂ and incidence above the critical angle. Its sine is n₂ ÷ n₁. At the threshold the refracted ray grazes the interface.",
           "integration_links": [
             {
               "target_lesson_no": 5,
@@ -226,15 +343,32 @@
               "ipa": "/ˈɒp.tɪ.kəl ˈfaɪ.bər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Fibre core",
+              "vi": "Lõi sợi",
+              "ipa": "/ˈfaɪ.bər kɔːr/"
+            },
+            {
+              "en": "Cladding",
+              "vi": "Vỏ quang",
+              "ipa": "/ˈklæd.ɪŋ/"
+            },
+            {
+              "en": "Optical fibre",
+              "vi": "Sợi quang",
+              "ipa": "/ˈɒp.tɪ.kəl ˈfaɪ.bər/"
             }
           ]
         },
         {
           "lesson_no": 7,
           "title_vi": "Lăng kính",
-          "title_en": "Prisms and Dispersion of Light",
+          "title_en": "Prisms",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Lăng kính làm tia sáng khúc xạ qua hai mặt. Trong điều kiện thông thường tia ló lệch về đáy. Ánh sáng trắng tách thành dải màu vì chiết suất phụ thuộc bước sóng.",
+          "summary_en": "A prism refracts at two faces. Normally the emerging ray deviates towards the base. White light separates because index depends on wavelength.",
           "integration_links": [
             {
               "target_lesson_no": 5,
@@ -255,15 +389,37 @@
               "ipa": "/ˈspek.trəm/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Prism",
+              "vi": "Lăng kính",
+              "ipa": "/ˈprɪz.əm/"
+            },
+            {
+              "en": "Apex angle",
+              "vi": "Góc chiết quang",
+              "ipa": "/ˈeɪ.peks ˈæŋ.ɡəl/"
+            },
+            {
+              "en": "Monochromatic light",
+              "vi": "Ánh sáng đơn sắc",
+              "ipa": "[ˌmɑː.noʊ.krəˈmæt.ɪk laɪt]"
+            },
+            {
+              "en": "Deviation",
+              "vi": "Góc lệch",
+              "ipa": "/ˌdiː.viˈeɪ.ʃən/"
             }
           ]
         },
         {
           "lesson_no": 8,
           "title_vi": "Thấu kính",
-          "title_en": "Converging and Diverging Lenses",
+          "title_en": "Lenses",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Vẽ tia qua O đi thẳng và tia song song trục chính. Với kính hội tụ tia ló qua tiêu điểm ảnh, với kính phân kì đường kéo dài đi qua tiêu điểm phía vật. Vật thật qua kính phân kì cho ảnh ảo cùng chiều nhỏ hơn.",
+          "summary_en": "Draw a central undeviated ray and an axial parallel ray. A converging lens sends the second through the far focus. A diverging lens sends it as if from the near focus. A real object gives a smaller upright virtual image through a diverging lens.",
           "integration_links": [
             {
               "target_lesson_no": 5,
@@ -291,15 +447,37 @@
               "ipa": "/ˈfəʊ.kəl leŋθ/",
               "symbol_or_formula": "f",
               "note": ""
+            },
+            {
+              "en": "Converging",
+              "vi": "Hội tụ",
+              "ipa": "/kənˈvɜː.dʒɪŋ/"
+            },
+            {
+              "en": "Diverging",
+              "vi": "Phân kì",
+              "ipa": "/daɪˈvɜː.dʒɪŋ/"
+            },
+            {
+              "en": "Optical centre",
+              "vi": "Quang tâm",
+              "ipa": "/ˈɒp.tɪ.kəl ˈsen.tər/"
+            },
+            {
+              "en": "Focus",
+              "vi": "Tiêu điểm",
+              "ipa": "[ˈfoʊ.kəs]"
             }
           ]
         },
         {
           "lesson_no": 9,
-          "title_vi": "Thực hành đo tiêu cự của thấu kính hội tụ",
-          "title_en": "Practical: Measuring Focal Length of a Lens",
+          "title_vi": "Thực hành đo tiêu cự thấu kính hội tụ",
+          "title_en": "Measuring focal length",
           "discipline": "physics",
           "is_practical": true,
+          "summary_vi": "Đặt vật, kính và màn đồng trục. Chỉnh đến khi ảnh thật rõ, ngược chiều và bằng vật. Khi đó d = d′ = 2f, nên f = (d + d′) ÷ 4. Đo lặp và lấy trung bình.",
+          "summary_en": "Align object, lens and screen. Adjust for a sharp inverted real image of equal size. Then d = d′ = 2f and f = (d + d′) ÷ 4. Repeat and average.",
           "integration_links": [
             {
               "target_lesson_no": 8,
@@ -320,15 +498,42 @@
               "ipa": "/ˈɒp.tɪ.kəl ˈæk.sɪs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Screen",
+              "vi": "Màn",
+              "ipa": "/skriːn/"
+            },
+            {
+              "en": "Optical bench",
+              "vi": "Giá quang học",
+              "ipa": "/ˈɒp.tɪ.kəl bentʃ/"
+            },
+            {
+              "en": "Object distance",
+              "vi": "Khoảng vật",
+              "ipa": "[ˈɑːb.ʤɪkt ˈdɪs.təns]"
+            },
+            {
+              "en": "Image distance",
+              "vi": "Khoảng ảnh",
+              "ipa": "[ˈɪm.ɪʤ ˈdɪs.təns]"
+            },
+            {
+              "en": "Mean",
+              "vi": "Trung bình",
+              "ipa": "/miːn/"
             }
           ]
         },
         {
           "lesson_no": 10,
-          "title_vi": "Kính lúp. Bài tập thấu kính",
-          "title_en": "Magnifying Lenses and Ray Tracing",
+          "title_vi": "Kính lúp và bài tập thấu kính",
+          "title_en": "Magnifiers and lens problems",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Đặt vật trong tiêu cự kính lúp để thấy ảnh ảo cùng chiều, lớn hơn. Với mắt ngắm ở vô cực, G ≈ 25 ÷ f khi f tính bằng cm. Kính có f càng ngắn thì G càng lớn.",
+          "summary_en": "Place the object inside the focal length for an upright enlarged virtual image. For relaxed viewing G ≈ 25 ÷ f with f in cm. Shorter focal length gives greater angular magnification.",
           "integration_links": [
             {
               "target_lesson_no": 9,
@@ -349,24 +554,46 @@
               "ipa": "/ˈɪm.ɪdʒ haɪt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Virtual image",
+              "vi": "Ảnh ảo",
+              "ipa": "/ˈvɜː.tʃu.əl ˈɪm.ɪdʒ/"
+            },
+            {
+              "en": "Real image",
+              "vi": "Ảnh thật",
+              "ipa": "/rɪəl ˈɪm.ɪdʒ/"
+            },
+            {
+              "en": "Angular magnification",
+              "vi": "Số bội giác",
+              "ipa": "/ˈæŋ.ɡjə.lər ˌmæɡ.nɪ.fɪˈkeɪ.ʃən/"
+            },
+            {
+              "en": "Linear magnification",
+              "vi": "Độ phóng đại dài",
+              "ipa": "/ˈlɪn.i.ər ˌmæɡ.nɪ.fɪˈkeɪ.ʃən/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 3,
+      "chapter_no": 4,
       "code": "CHUONG_III",
       "title_vi": "Chương III. Điện",
-      "title_en": "Chapter III. Electric Resistance and Ohm's Law",
+      "title_en": "Chapter III. Electricity",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 11,
-          "title_vi": "Điện trở. Định luật Ohm",
-          "title_en": "Electrical Resistance and Ohm's Law",
+          "title_vi": "Điện trở và định luật Ohm",
+          "title_en": "Resistance and Ohm’s law",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Vật dẫn tuân theo Ohm ở nhiệt độ không đổi có I = U ÷ R. Đơn vị là A, V, Ω. Dây đồng chất tiết diện đều có R = ρℓ ÷ S. Biến trở thay đổi chiều dài phần dây tham gia mạch.",
+          "summary_en": "An ohmic conductor at constant temperature obeys I = U ÷ R in A, V and Ω. A uniform wire has R = ρℓ ÷ S. A rheostat varies active length.",
           "integration_links": [
             {
               "target_lesson_no": 12,
@@ -394,15 +621,44 @@
               "ipa": "/ˈəʊmz lɔː/",
               "symbol_or_formula": "I = U / R",
               "note": ""
+            },
+            {
+              "en": "Resistance",
+              "vi": "Điện trở",
+              "ipa": "[rɪˈzɪs.təns]"
+            },
+            {
+              "en": "Resistivity",
+              "vi": "Điện trở suất",
+              "ipa": "[ˌrɪ.zɪsˈtɪ.vɪ.ti]"
+            },
+            {
+              "en": "Current",
+              "vi": "Cường độ dòng điện",
+              "ipa": "/ˈkʌr.ənt/"
+            },
+            {
+              "en": "Voltage",
+              "vi": "Hiệu điện thế",
+              "ipa": "/ˈvəʊl.tɪdʒ/",
+              "symbol_or_formula": "U / V (V)",
+              "note": "Đơn vị Volt (V); SGK VN ký hiệu U, quốc tế hay ký hiệu V"
+            },
+            {
+              "en": "Variable resistor",
+              "vi": "Biến trở",
+              "ipa": "[ˈvɛr.i.ə.bəl rɪˈzɪs.tər]"
             }
           ]
         },
         {
           "lesson_no": 12,
-          "title_vi": "Đoạn mạch nối tiếp, song song",
-          "title_en": "Series and Parallel Circuits",
+          "title_vi": "Đoạn mạch nối tiếp và song song",
+          "title_en": "Series and parallel circuits",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Nối tiếp có I bằng nhau, U và R cộng. Song song có U bằng nhau, I cộng và 1/R = 1/R₁ + 1/R₂. Với hai điện trở song song R = R₁R₂ ÷ (R₁ + R₂).",
+          "summary_en": "Series current is common while voltages and resistances add. Parallel voltage is common while currents and reciprocal resistances add. For two parallel resistors R = R₁R₂ ÷ (R₁ + R₂).",
           "integration_links": [
             {
               "target_lesson_no": 11,
@@ -423,15 +679,42 @@
               "ipa": "/ˈpær.ə.lel ˈsɜː.kɪt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Series",
+              "vi": "Nối tiếp",
+              "ipa": "/ˈsɪə.riːz/"
+            },
+            {
+              "en": "Parallel",
+              "vi": "Song song",
+              "ipa": "/ˈpær.ə.lel/"
+            },
+            {
+              "en": "Equivalent resistance",
+              "vi": "Điện trở tương đương",
+              "ipa": "/ɪˈkwɪv.ə.lənt rɪˈzɪs.təns/"
+            },
+            {
+              "en": "Junction",
+              "vi": "Nút",
+              "ipa": "/ˈdʒʌŋk.ʃən/"
+            },
+            {
+              "en": "Branch",
+              "vi": "Nhánh",
+              "ipa": "/brɑːntʃ/"
             }
           ]
         },
         {
           "lesson_no": 13,
-          "title_vi": "Năng lượng của dòng điện và công suất điện",
-          "title_en": "Electrical Energy and Electric Power",
+          "title_vi": "Điện năng và công suất điện",
+          "title_en": "Electrical energy and power",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Với dòng một chiều ổn định P = UI và A = UIt = Pt. Tải thuần trở có P = I²R = U²/R. 1 kWh = 3,6 × 10⁶ J. Dùng kW nhân giờ để tính điện năng sinh hoạt.",
+          "summary_en": "For steady DC, P = UI and energy = UIt = Pt. For a resistor P = I²R = U²/R. 1 kWh = 3.6 × 10⁶ J. Multiply kW by hours for household energy.",
           "integration_links": [
             {
               "target_lesson_no": 4,
@@ -452,24 +735,41 @@
               "ipa": "/ˈkɪl.ə.wɒt aʊər/",
               "symbol_or_formula": "1 kWh = 3.6×10⁶ J",
               "note": ""
+            },
+            {
+              "en": "Electrical energy",
+              "vi": "Điện năng",
+              "ipa": "/ɪˈlek.trɪ.kəl ˈen.ə.dʒi/"
+            },
+            {
+              "en": "Energy meter",
+              "vi": "Công tơ",
+              "ipa": "/ˈen.ə.dʒi ˈmiː.tər/"
+            },
+            {
+              "en": "Rated value",
+              "vi": "Định mức",
+              "ipa": "/ˈreɪ.tɪd ˈvæl.juː/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 4,
+      "chapter_no": 5,
       "code": "CHUONG_IV",
       "title_vi": "Chương IV. Điện từ",
-      "title_en": "Chapter IV. Electromagnetism and Alternating Current",
+      "title_en": "Chapter IV. Electromagnetism",
       "discipline": "physics",
       "lessons": [
         {
           "lesson_no": 14,
-          "title_vi": "Cảm ứng điện từ",
-          "title_en": "Electromagnetic Induction",
+          "title_vi": "Cảm ứng điện từ và nguyên tắc tạo dòng điện xoay chiều",
+          "title_en": "Electromagnetic induction and AC generation",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Số đường sức từ xuyên qua tiết diện cuộn dây kín thay đổi thì xuất hiện dòng cảm ứng. Đổi chiều biến thiên làm dòng đổi chiều. Quay cuộn dây trong từ trường thích hợp tạo dòng xoay chiều.",
+          "summary_en": "Changing magnetic flux through a closed loop induces current. Reversing the change reverses current. Rotating a coil in a suitable field generates AC.",
           "integration_links": [
             {
               "target_lesson_no": 15,
@@ -490,15 +790,38 @@
               "ipa": "/ɪnˈdjuːst ˈkʌr.ənt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Magnetic field",
+              "vi": "Từ trường",
+              "ipa": "/mæɡˈnet.ɪk fiːld/"
+            },
+            {
+              "en": "Magnetic flux",
+              "vi": "Từ thông",
+              "ipa": "/mæɡˈnet.ɪk flʌks/"
+            },
+            {
+              "en": "Generator",
+              "vi": "Máy phát",
+              "ipa": "/ˈdʒen.ə.reɪ.tər/"
+            },
+            {
+              "en": "Alternating current",
+              "vi": "Dòng xoay chiều",
+              "ipa": "/ˈɔːl.tə.neɪ.tɪŋ ˈkʌr.ənt/",
+              "symbol_or_formula": "AC"
             }
           ]
         },
         {
           "lesson_no": 15,
           "title_vi": "Tác dụng của dòng điện xoay chiều",
-          "title_en": "Alternating Current (AC) Applications",
+          "title_en": "Effects of alternating current",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Dòng xoay chiều có tác dụng nhiệt, từ, phát sáng và sinh lí. Tần số f cho biết số chu kì trong một giây. Nhiệt toả ra trên điện trở không đổi khi đảo chiều dòng cùng độ lớn.",
+          "summary_en": "AC has heating, magnetic, lighting and physiological effects. Frequency counts cycles per second. Reversing a current of unchanged magnitude does not reverse resistor heating.",
           "integration_links": [
             {
               "target_lesson_no": 13,
@@ -519,18 +842,55 @@
               "ipa": "/ˈdʒen.ə.reɪ.tər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Heating effect",
+              "vi": "Tác dụng nhiệt",
+              "ipa": "/ˈhiː.tɪŋ ɪˈfekt/"
+            },
+            {
+              "en": "Magnetic effect",
+              "vi": "Tác dụng từ",
+              "ipa": "/mæɡˈnet.ɪk ɪˈfekt/"
+            },
+            {
+              "en": "Light emission",
+              "vi": "Tác dụng sáng",
+              "ipa": "/laɪt ɪˈmɪʃ.ən/"
+            },
+            {
+              "en": "Physiological effect",
+              "vi": "Tác dụng sinh lí",
+              "ipa": "/ˌfɪz.i.əˈlɒdʒ.ɪ.kəl ɪˈfekt/"
+            },
+            {
+              "en": "Frequency",
+              "vi": "Tần số",
+              "ipa": "/ˈfriː.kwən.si/",
+              "symbol_or_formula": "f"
             }
           ]
-        },
+        }
+      ]
+    },
+    {
+      "chapter_no": 6,
+      "code": "CHUONG_V",
+      "title_vi": "Chương V. Năng lượng với cuộc sống",
+      "title_en": "Chapter V. Energy in Daily Life",
+      "discipline": "physics",
+      "lessons": [
         {
           "lesson_no": 16,
-          "title_vi": "Vòng năng lượng trên Trái Đất. Năng lượng hóa thạch",
-          "title_en": "Earth Energy Cycle and Fossil Fuels",
+          "title_vi": "Vòng năng lượng trên Trái Đất và năng lượng hoá thạch",
+          "title_en": "Earth’s energy flows and fossil energy",
           "discipline": "physics",
           "is_practical": false,
+          "summary_vi": "Mặt Trời thúc đẩy vòng tuần hoàn nước, gió và quang hợp. Than, dầu, khí hình thành từ vật chất hữu cơ qua thời gian dài. Năng lượng chuyển dạng và truyền đi, một phần phân tán thành nhiệt.",
+          "summary_en": "The Sun drives water cycling, winds and photosynthesis. Coal, oil and gas form from organic matter over geological time. Energy flows and changes form, partly dispersing as heat.",
           "integration_links": [
             {
-              "target_lesson_no": 34,
+              "target_lesson_no": 35,
               "note_vi": "Đốt nhiên liệu hóa thạch tác động trực tiếp chu trình Carbon."
             }
           ],
@@ -548,24 +908,97 @@
               "ipa": "/ˈkɑː.bən ˈfʊt.prɪnt/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Solar radiation",
+              "vi": "Bức xạ mặt trời",
+              "ipa": "/ˈsəʊ.lər ˌreɪ.diˈeɪ.ʃən/"
+            },
+            {
+              "en": "Photosynthesis",
+              "vi": "Quang hợp",
+              "ipa": "/ˌfəʊ.təʊˈsɪn.θə.sɪs/"
+            },
+            {
+              "en": "Fossil fuel",
+              "vi": "Nhiên liệu hoá thạch",
+              "ipa": "/ˈfɒs.əl ˈfjuː.əl/"
+            },
+            {
+              "en": "Chemical energy",
+              "vi": "Hoá năng",
+              "ipa": "/ˈkem.ɪ.kəl ˈen.ə.dʒi/"
+            },
+            {
+              "en": "Waste heat",
+              "vi": "Nhiệt thải",
+              "ipa": "/weɪst hiːt/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 17,
+          "title_vi": "Một số dạng năng lượng tái tạo",
+          "title_en": "Renewable energy sources",
+          "discipline": "physics",
+          "is_practical": false,
+          "summary_vi": "So sánh nguồn tái tạo theo mức sẵn có, độ ổn định, chi phí, diện tích và tác động sinh thái. Điện mặt trời và gió phụ thuộc thời tiết. Lưu trữ và kết hợp nguồn giúp cân bằng cung cầu.",
+          "summary_en": "Compare availability, reliability, cost, land and ecology. Solar and wind vary with weather. Storage and mixed generation help balance supply and demand.",
+          "integration_links": [
+            {
+              "target_lesson_no": 16,
+              "note_vi": "So sánh năng lượng tái tạo với nhiên liệu hóa thạch trong vòng năng lượng Trái Đất."
+            },
+            {
+              "target_lesson_no": 35,
+              "note_vi": "Năng lượng tái tạo giúp giảm phát thải khí nhà kính và ứng phó ấm lên toàn cầu."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Solar power",
+              "vi": "Điện mặt trời",
+              "ipa": "/ˈsəʊ.lər paʊər/"
+            },
+            {
+              "en": "Wind power",
+              "vi": "Điện gió",
+              "ipa": "/wɪnd paʊər/"
+            },
+            {
+              "en": "Hydropower",
+              "vi": "Thuỷ điện",
+              "ipa": "/ˈhaɪ.drəʊ.paʊər/"
+            },
+            {
+              "en": "Geothermal energy",
+              "vi": "Địa nhiệt",
+              "ipa": "/ˌdʒiː.əʊˈθɜː.məl ˈen.ə.dʒi/"
+            },
+            {
+              "en": "Biomass",
+              "vi": "Sinh khối",
+              "ipa": "[ˈbaɪ.ə.mæs]"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 5,
-      "code": "CHUONG_V",
-      "title_vi": "Chương V. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại",
-      "title_en": "Chapter V. Metals, Activity Series and Nonmetals",
+      "chapter_no": 7,
+      "code": "CHUONG_VI",
+      "title_vi": "Chương VI. Kim loại. Sự khác nhau cơ bản giữa phi kim và kim loại",
+      "title_en": "Chapter VI. Metals and Nonmetals",
       "discipline": "chemistry",
       "lessons": [
         {
-          "lesson_no": 17,
+          "lesson_no": 18,
           "title_vi": "Tính chất chung của kim loại",
-          "title_en": "General Properties of Metals",
+          "title_en": "General properties of metals",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Kim loại thường dẫn điện, dẫn nhiệt, có ánh kim và tính dẻo. Nhiều kim loại tác dụng với oxygen, phi kim khác, acid thích hợp và dung dịch muối. 2Mg + O₂ → 2MgO. Zn + 2HCl → ZnCl₂ + H₂.",
+          "summary_en": "Metals typically conduct, shine and deform. Many react with oxygen, other nonmetals, suitable acids or salt solutions. Magnesium forms oxide and zinc releases hydrogen with dilute hydrochloric acid.",
           "integration_links": [
             {
               "target_lesson_no": 11,
@@ -593,18 +1026,45 @@
               "ipa": "/məˈtæl.ɪk ˈlʌs.tər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Malleability and ductility",
+              "vi": "Tính dẻo",
+              "ipa": "/ˌmæl.i.əˈbɪl.ə.ti ənd dʌkˈtɪl.ə.ti/"
+            },
+            {
+              "en": "Electrical conduction",
+              "vi": "Dẫn điện",
+              "ipa": "/ɪˈlek.trɪ.kəl kənˈdʌk.ʃən/"
+            },
+            {
+              "en": "Thermal conduction",
+              "vi": "Dẫn nhiệt",
+              "ipa": "[ˈθɜːr.məl kənˈdʌk.ʃən]"
+            },
+            {
+              "en": "Metallic lustre",
+              "vi": "Ánh kim",
+              "ipa": "/məˈtæl.ɪk ˈlʌs.tər/"
+            },
+            {
+              "en": "Oxidation",
+              "vi": "Oxi hoá",
+              "ipa": "/ˌɒk.sɪˈdeɪ.ʃən/"
             }
           ]
         },
         {
-          "lesson_no": 18,
-          "title_vi": "Dãy hoạt động hóa học của kim loại",
-          "title_en": "Activity Series of Metals",
+          "lesson_no": 19,
+          "title_vi": "Dãy hoạt động hoá học",
+          "title_en": "Metal reactivity series",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Dãy rút gọn theo mức hoạt động giảm là K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au. Kim loại trước H thường đẩy H₂ khỏi HCl loãng. Kim loại hoạt động hơn có thể đẩy kim loại yếu hơn ra khỏi dung dịch muối phù hợp.",
+          "summary_en": "A simplified decreasing series is K, Na, Ca, Mg, Al, Zn, Fe, Pb, H, Cu, Ag, Au. Metals before H generally release hydrogen from dilute HCl. More reactive metals may displace less reactive ones from suitable salts.",
           "integration_links": [
             {
-              "target_lesson_no": 19,
+              "target_lesson_no": 20,
               "note_vi": "Kim loại hoạt động mạnh hơn cần điện phân để tách."
             }
           ],
@@ -622,18 +1082,45 @@
               "ipa": "/dɪˈspleɪs.mənt riˈæk.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Highly reactive metal",
+              "vi": "Kim loại hoạt động mạnh",
+              "ipa": "/ˈhaɪ.li riˈæk.tɪv ˈmet.əl/"
+            },
+            {
+              "en": "Hydrogen reference",
+              "vi": "Mốc hydrogen",
+              "ipa": "/ˈhaɪ.drə.dʒən ˈref.ər.əns/"
+            },
+            {
+              "en": "Displacement",
+              "vi": "Phản ứng thế",
+              "ipa": "/dɪsˈpleɪs.mənt/"
+            },
+            {
+              "en": "Noble metal",
+              "vi": "Kim loại quý",
+              "ipa": "/ˈnəʊ.bəl ˈmet.əl/"
+            },
+            {
+              "en": "Protective film",
+              "vi": "Màng bảo vệ",
+              "ipa": "/prəˈtek.tɪv fɪlm/"
             }
           ]
         },
         {
-          "lesson_no": 19,
-          "title_vi": "Tách kim loại và việc sử dụng hợp kim",
-          "title_en": "Extraction of Metals and Alloys",
+          "lesson_no": 20,
+          "title_vi": "Tách kim loại và sử dụng hợp kim",
+          "title_en": "Metal extraction and alloys",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Tách kim loại là chuyển ion kim loại về nguyên tử. Kim loại mạnh như Al cần điện phân nóng chảy. Có thể dùng CO khử oxide sắt khi nóng. Một số kim loại yếu thu bằng phản ứng thế trong dung dịch.",
+          "summary_en": "Extraction reduces metal ions to atoms. Aluminium needs molten electrolysis. Heated iron oxides can be reduced by CO. Some less reactive metals can be recovered by displacement.",
           "integration_links": [
             {
-              "target_lesson_no": 18,
+              "target_lesson_no": 19,
               "note_vi": "Lựa chọn phương pháp nhiệt luyện hay điện phân theo độ hoạt động."
             }
           ],
@@ -658,18 +1145,40 @@
               "ipa": "/ɪˌlekˈtrɒl.ə.sɪs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Ore",
+              "vi": "Quặng",
+              "ipa": "/ɔːr/"
+            },
+            {
+              "en": "Thermal reduction",
+              "vi": "Nhiệt luyện",
+              "ipa": "/ˈθɜː.məl rɪˈdʌk.ʃən/"
+            },
+            {
+              "en": "Molten electrolysis",
+              "vi": "Điện phân nóng chảy",
+              "ipa": "/ˈməʊl.tən ɪˌlekˈtrɒl.ə.sɪs/"
+            },
+            {
+              "en": "Steel",
+              "vi": "Thép",
+              "ipa": "[stiːl]"
             }
           ]
         },
         {
-          "lesson_no": 20,
-          "title_vi": "Sự khác nhau cơ bản giữa phi kim và kim loại",
-          "title_en": "Comparing Metals and Nonmetals",
+          "lesson_no": 21,
+          "title_vi": "Sự khác biệt giữa phi kim và kim loại",
+          "title_en": "Nonmetals and metals",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Kim loại thường nhường electron, phi kim thường nhận hoặc dùng chung electron. Nhiều oxide kim loại có tính base, nhiều oxide phi kim có tính acid. 2Na + Cl₂ → 2NaCl mô tả tạo muối ion.",
+          "summary_en": "Metals tend to lose electrons. Nonmetals often gain or share them. Many metal oxides are basic and many nonmetal oxides acidic. Sodium and chlorine form ionic NaCl.",
           "integration_links": [
             {
-              "target_lesson_no": 21,
+              "target_lesson_no": 22,
               "note_vi": "Phi kim Carbon là bộ khung của mọi hợp chất hữu cơ."
             }
           ],
@@ -694,27 +1203,49 @@
               "ipa": "/ˈklɔː.riːn/",
               "symbol_or_formula": "Cl₂",
               "note": ""
+            },
+            {
+              "en": "Metal",
+              "vi": "Kim loại",
+              "ipa": "[ˈmɛt.əl]"
+            },
+            {
+              "en": "Cation",
+              "vi": "Ion dương",
+              "ipa": "[ˈkæt.aɪ.ɑːn]"
+            },
+            {
+              "en": "Anion",
+              "vi": "Ion âm",
+              "ipa": "[ˈæn.aɪ.ɑːn]"
+            },
+            {
+              "en": "Allotrope",
+              "vi": "Dạng thù hình",
+              "ipa": "/ˈæl.ə.trəʊp/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 6,
-      "code": "CHUONG_VI",
-      "title_vi": "Chương VI. Giới thiệu về chất hữu cơ. Hydrocarbon và nhiên liệu",
-      "title_en": "Chapter VI. Organic Chemistry: Alkanes and Alkenes (IUPAC)",
+      "chapter_no": 8,
+      "code": "CHUONG_VII",
+      "title_vi": "Chương VII. Giới thiệu về chất hữu cơ. Hydrocarbon và nhiên liệu",
+      "title_en": "Chapter VII. Organic Compounds, Hydrocarbons and Fuels",
       "discipline": "chemistry",
       "lessons": [
         {
-          "lesson_no": 21,
-          "title_vi": "Giới thiệu về hợp chất hữu cơ",
-          "title_en": "Introduction to Organic Compounds",
+          "lesson_no": 22,
+          "title_vi": "Giới thiệu hợp chất hữu cơ",
+          "title_en": "Organic compounds",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Hợp chất hữu cơ là hợp chất của carbon trừ một số nhóm như CO, CO₂, carbonate và carbide. Carbon hoá trị IV tạo mạch thẳng, nhánh hoặc vòng. H hoá trị I, O thường II.",
+          "summary_en": "Organic compounds are carbon compounds with exclusions such as CO, CO₂, carbonates and carbides. Tetravalent carbon forms chains, branches and rings. Hydrogen is monovalent and oxygen normally divalent.",
           "integration_links": [
             {
-              "target_lesson_no": 27,
+              "target_lesson_no": 28,
               "note_vi": "Lipid, carbohydrate và protein là các hợp chất hữu cơ sinh học."
             }
           ],
@@ -739,18 +1270,35 @@
               "ipa": "/ˈstrʌk.tʃər.əl ˈfɔː.mjə.lə/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Hydrocarbon derivative",
+              "vi": "Dẫn xuất hydrocarbon",
+              "ipa": "/ˌhaɪ.drəʊˈkɑː.bən dɪˈrɪv.ə.tɪv/"
+            },
+            {
+              "en": "Molecular formula",
+              "vi": "Công thức phân tử",
+              "ipa": "[məˈlɛk.jə.lər ˈfɔːr.mjə.lə]"
+            },
+            {
+              "en": "Isomers",
+              "vi": "Đồng phân",
+              "ipa": "/ˈaɪ.sə.məz/"
             }
           ]
         },
         {
-          "lesson_no": 22,
+          "lesson_no": 23,
           "title_vi": "Alkane",
-          "title_en": "Alkanes: Saturated Hydrocarbons",
+          "title_en": "Alkanes",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Alkane mạch hở chỉ có liên kết đơn với công thức CₙH₂ₙ₊₂, n ≥ 1. Bốn chất đầu là khí ở điều kiện phòng. Cháy hoàn toàn tạo CO₂ và nước. CH₄ + 2O₂ → CO₂ + 2H₂O.",
+          "summary_en": "Open-chain alkanes contain single bonds only and follow CₙH₂ₙ₊₂ for n ≥ 1. The first four are gases at room conditions. Complete combustion produces CO₂ and water.",
           "integration_links": [
             {
-              "target_lesson_no": 24,
+              "target_lesson_no": 25,
               "note_vi": "Methane là thành phần chính trong khí thiên nhiên."
             }
           ],
@@ -775,18 +1323,35 @@
               "ipa": "/ˌsʌb.stɪˈtjuː.ʃən riˈæk.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Ethane",
+              "vi": "Ethane",
+              "ipa": "/ˈiː.θeɪn/"
+            },
+            {
+              "en": "Propane",
+              "vi": "Propane",
+              "ipa": "/ˈprəʊ.peɪn/"
+            },
+            {
+              "en": "Butane",
+              "vi": "Butane",
+              "ipa": "/ˈbjuː.teɪn/"
             }
           ]
         },
         {
-          "lesson_no": 23,
+          "lesson_no": 24,
           "title_vi": "Alkene",
-          "title_en": "Alkenes: Unsaturated Hydrocarbons",
+          "title_en": "Alkenes",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Alkene mạch hở có một C=C, công thức CₙH₂ₙ với n ≥ 2. Ethene làm mất màu nước bromine theo phản ứng cộng CH₂=CH₂ + Br₂ → CH₂Br–CH₂Br. Khi cháy hoàn toàn C₂H₄ + 3O₂ → 2CO₂ + 2H₂O.",
+          "summary_en": "Open-chain monoalkenes have one double bond and formula CₙH₂ₙ, n ≥ 2. Ethene decolourises bromine water by addition and burns to carbon dioxide and water.",
           "integration_links": [
             {
-              "target_lesson_no": 25,
+              "target_lesson_no": 26,
               "note_vi": "Hydrat hóa ethylene tổng hợp ethylic alcohol."
             }
           ],
@@ -811,18 +1376,40 @@
               "ipa": "/əˈdɪʃ.ən riˈæk.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Ethene",
+              "vi": "Ethene",
+              "ipa": "/ˈiː.θiːn/"
+            },
+            {
+              "en": "Addition",
+              "vi": "Phản ứng cộng",
+              "ipa": "/əˈdɪʃ.ən/"
+            },
+            {
+              "en": "Polymerisation",
+              "vi": "Trùng hợp",
+              "ipa": "/pəˌlɪm.ə.raɪˈzeɪ.ʃən/"
+            },
+            {
+              "en": "Repeat unit",
+              "vi": "Mắt xích",
+              "ipa": "/rɪˈpiːt ˈjuː.nɪt/"
             }
           ]
         },
         {
-          "lesson_no": 24,
+          "lesson_no": 25,
           "title_vi": "Nguồn nhiên liệu",
-          "title_en": "Natural Fuels and Crude Oil Refining",
+          "title_en": "Fuel sources",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Nhiên liệu có thể rắn, lỏng hoặc khí. Dầu mỏ là hỗn hợp được tách thành các phân đoạn như khí, xăng, dầu hoả và diesel. Khí thiên nhiên giàu methane. Cần phân biệt khai thác, tách và chuyển hoá.",
+          "summary_en": "Fuels may be solid, liquid or gaseous. Petroleum is separated into fractions such as gas, petrol, kerosene and diesel. Natural gas is methane-rich. Distinguish extraction, separation and conversion.",
           "integration_links": [
             {
-              "target_lesson_no": 34,
+              "target_lesson_no": 35,
               "note_vi": "Sử dụng nhiên liệu hóa thạch hiệu quả để giảm khí nhà kính."
             }
           ],
@@ -840,27 +1427,45 @@
               "ipa": "/ˈfræk.ʃən.əl ˌdɪs.tɪˈleɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Natural gas",
+              "vi": "Khí thiên nhiên",
+              "ipa": "/ˈnætʃ.rəl ɡæs/",
+              "symbol_or_formula": "CH₄"
+            },
+            {
+              "en": "Associated gas",
+              "vi": "Khí đồng hành",
+              "ipa": "/əˈsəʊ.si.eɪ.tɪd ɡæs/"
+            },
+            {
+              "en": "Cracking",
+              "vi": "Cracking",
+              "ipa": "/ˈkræk.ɪŋ/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 7,
-      "code": "CHUONG_VII",
-      "title_vi": "Chương VII. Ethylic alcohol và Acetic acid",
-      "title_en": "Chapter VII. Ethylic Alcohol and Acetic Acid (IUPAC)",
+      "chapter_no": 9,
+      "code": "CHUONG_VIII",
+      "title_vi": "Chương VIII. Ethylic alcohol và Acetic acid",
+      "title_en": "Chapter VIII. Ethylic Alcohol and Acetic Acid",
       "discipline": "chemistry",
       "lessons": [
         {
-          "lesson_no": 25,
+          "lesson_no": 26,
           "title_vi": "Ethylic alcohol",
-          "title_en": "Ethylic Alcohol (Ethanol)",
+          "title_en": "Ethanol",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Ethanol CH₃CH₂OH không màu, dễ bay hơi, tan vô hạn trong nước và dễ cháy. C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O. Nhóm OH phản ứng với Na theo 2C₂H₅OH + 2Na → 2C₂H₅ONa + H₂.",
+          "summary_en": "Ethanol is colourless, volatile, miscible with water and flammable. It burns to CO₂ and water. Sodium replaces hydroxyl hydrogen to form sodium ethoxide and hydrogen.",
           "integration_links": [
             {
-              "target_lesson_no": 26,
+              "target_lesson_no": 27,
               "note_vi": "Lên men giấm oxi hóa ethylic alcohol thành acetic acid."
             }
           ],
@@ -878,18 +1483,35 @@
               "ipa": "/haɪˈdrɒk.sɪl ɡruːp/",
               "symbol_or_formula": "-OH",
               "note": ""
+            },
+            {
+              "en": "Alcohol by volume",
+              "vi": "Độ cồn",
+              "ipa": "/ˈæl.kə.hɒl baɪ ˈvɒl.juːm/"
+            },
+            {
+              "en": "Alcoholic fermentation",
+              "vi": "Lên men rượu",
+              "ipa": "/ˌæl.kəˈhɒl.ɪk ˌfɜː.menˈteɪ.ʃən/"
+            },
+            {
+              "en": "Solvent",
+              "vi": "Dung môi",
+              "ipa": "/ˈsɒl.vənt/"
             }
           ]
         },
         {
-          "lesson_no": 26,
+          "lesson_no": 27,
           "title_vi": "Acetic acid",
-          "title_en": "Acetic Acid (Ethanoic Acid)",
+          "title_en": "Ethanoic acid",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Acetic acid CH₃COOH là acid yếu, làm quỳ tím hoá đỏ. Phản ứng với base, oxide base, carbonate và một số kim loại. CH₃COOH + NaOH → CH₃COONa + H₂O.",
+          "summary_en": "Ethanoic acid is weak and turns purple litmus red. It reacts with bases, basic oxides, carbonates and certain metals. NaOH yields sodium acetate and water.",
           "integration_links": [
             {
-              "target_lesson_no": 25,
+              "target_lesson_no": 26,
               "note_vi": "Ethylic alcohol phản ứng Acetic acid tạo ester ethyl acetate."
             }
           ],
@@ -907,27 +1529,44 @@
               "ipa": "/ˌes.tə.rɪ.fɪˈkeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Carboxyl group",
+              "vi": "Nhóm carboxyl",
+              "ipa": "[kɑːrˈbɑːk.səl gruːp]"
+            },
+            {
+              "en": "Acetate",
+              "vi": "Acetate",
+              "ipa": "/ˈæs.ɪ.teɪt/"
+            },
+            {
+              "en": "Neutralisation",
+              "vi": "Trung hoà",
+              "ipa": "/ˌnjuː.trə.laɪˈzeɪ.ʃən/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 8,
-      "code": "CHUONG_VIII",
-      "title_vi": "Chương VIII. Lipid. Carbohydrate. Protein. Polymer",
-      "title_en": "Chapter VIII. Biomolecules and Polymers",
+      "chapter_no": 10,
+      "code": "CHUONG_IX",
+      "title_vi": "Chương IX. Lipid. Carbohydrate. Protein. Polymer",
+      "title_en": "Chapter IX. Lipids, Carbohydrates, Proteins and Polymers",
       "discipline": "chemistry",
       "lessons": [
         {
-          "lesson_no": 27,
-          "title_vi": "Lipid và chất béo",
-          "title_en": "Lipids and Fats",
+          "lesson_no": 28,
+          "title_vi": "Lipid",
+          "title_en": "Lipids",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Chất béo là triester của glycerol và acid béo, không tan trong nước, thường nhẹ hơn nước. Dầu giàu gốc không no thường lỏng ở nhiệt độ phòng. Lipid dự trữ năng lượng và tham gia cấu trúc tế bào.",
+          "summary_en": "Fats are glycerol triesters, insoluble in water and generally less dense than it. Oils rich in unsaturated chains are usually liquid at room temperature. Lipids store energy and contribute to cell structures.",
           "integration_links": [
             {
-              "target_lesson_no": 26,
+              "target_lesson_no": 27,
               "note_vi": "Chất béo là triester của glycerol và acid béo."
             }
           ],
@@ -945,18 +1584,36 @@
               "ipa": "/səˌpɒn.ɪ.fɪˈkeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Fat",
+              "vi": "Chất béo",
+              "ipa": "/fæt/"
+            },
+            {
+              "en": "Glycerol",
+              "vi": "Glycerol",
+              "ipa": "[ˈglɪs.əˌroʊl]"
+            },
+            {
+              "en": "Fatty acid",
+              "vi": "Acid béo",
+              "ipa": "[ˈfæt.i ˈæs.ɪd]",
+              "note": "Chuẩn CT GDPT 2018 khuyên dùng 'acid' (Chương trình GDPT 2018 (KHTN 8 Bài 8) dùng danh pháp quốc tế 'acid'.)"
             }
           ]
         },
         {
-          "lesson_no": 28,
-          "title_vi": "Glucose và saccharose",
-          "title_en": "Glucose and Saccharose",
+          "lesson_no": 29,
+          "title_vi": "Carbohydrate, glucose và saccharose",
+          "title_en": "Carbohydrates, glucose and sucrose",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Glucose C₆H₁₂O₆ và saccharose C₁₂H₂₂O₁₁ đều tan trong nước. Glucose cho phản ứng tráng bạc. Saccharose chưa thuỷ phân không có tính khử trong phép thử thông thường.",
+          "summary_en": "Glucose and sucrose dissolve in water. Glucose gives the silver mirror reaction. Intact sucrose is nonreducing under ordinary test conditions.",
           "integration_links": [
             {
-              "target_lesson_no": 25,
+              "target_lesson_no": 26,
               "note_vi": "Lên men glucose tạo thành ethylic alcohol và CO₂."
             }
           ],
@@ -974,18 +1631,46 @@
               "ipa": "/ˈsɪl.vər ˈmɪr.ər riˈæk.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Glucose",
+              "vi": "Glucose",
+              "ipa": "/ˈɡluː.kəʊs/",
+              "symbol_or_formula": "C₆H₁₂O₆"
+            },
+            {
+              "en": "Sucrose",
+              "vi": "Saccharose",
+              "ipa": "/ˈsuː.krəʊs/"
+            },
+            {
+              "en": "Fructose",
+              "vi": "Fructose",
+              "ipa": "/ˈfrʌk.təʊs/"
+            },
+            {
+              "en": "Hydrolysis",
+              "vi": "Thuỷ phân",
+              "ipa": "/haɪˈdrɒl.ə.sɪs/"
+            },
+            {
+              "en": "Silver mirror test",
+              "vi": "Phản ứng tráng bạc",
+              "ipa": "/ˈsɪl.vər ˈmɪr.ər test/"
             }
           ]
         },
         {
-          "lesson_no": 29,
+          "lesson_no": 30,
           "title_vi": "Tinh bột và cellulose",
-          "title_en": "Starch and Cellulose Polymers",
+          "title_en": "Starch and cellulose",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Tinh bột và cellulose có công thức chung (C₆H₁₀O₅)ₙ nhưng kiểu liên kết khác nhau. Tinh bột cho màu xanh tím với iodine. Cellulose là thành phần quan trọng của bông, gỗ và giấy.",
+          "summary_en": "Starch and cellulose share the formula (C₆H₁₀O₅)ₙ but differ in linkages. Starch gives a blue-violet colour with iodine. Cellulose is abundant in cotton, wood and paper.",
           "integration_links": [
             {
-              "target_lesson_no": 28,
+              "target_lesson_no": 29,
               "note_vi": "Thủy phân hoàn toàn tinh bột hoặc cellulose thu được glucose."
             }
           ],
@@ -1003,15 +1688,37 @@
               "ipa": "/haɪˈdrɒl.ə.sɪs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Starch",
+              "vi": "Tinh bột",
+              "ipa": "/stɑːtʃ/"
+            },
+            {
+              "en": "Iodine",
+              "vi": "Iodine",
+              "ipa": "/ˈaɪ.ə.diːn/"
+            },
+            {
+              "en": "Amylase",
+              "vi": "Amylase",
+              "ipa": "/ˈæm.ɪ.leɪz/"
+            },
+            {
+              "en": "Polysaccharide",
+              "vi": "Polysaccharide",
+              "ipa": "/ˌpɒl.iˈsæk.ə.raɪd/"
             }
           ]
         },
         {
-          "lesson_no": 30,
+          "lesson_no": 31,
           "title_vi": "Protein",
-          "title_en": "Proteins and Amino Acids",
+          "title_en": "Proteins",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Protein gồm các gốc amino acid nối bằng liên kết peptide. Thuỷ phân hoàn toàn cho amino acid. Protein tham gia cấu trúc, xúc tác, vận chuyển và bảo vệ. Nhiệt và pH có thể làm biến tính.",
+          "summary_en": "Proteins contain amino acid residues joined by peptide bonds. Complete hydrolysis yields amino acids. Roles include structure, catalysis, transport and defence. Heat and pH can alter folding.",
           "integration_links": [
             {
               "target_lesson_no": 40,
@@ -1039,18 +1746,30 @@
               "ipa": "/diːˌneɪ.tʃərˈeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Coagulation",
+              "vi": "Đông tụ",
+              "ipa": "/kəʊˌæɡ.jəˈleɪ.ʃən/"
+            },
+            {
+              "en": "Enzyme",
+              "vi": "Enzyme",
+              "ipa": "/ˈen.zaɪm/"
             }
           ]
         },
         {
-          "lesson_no": 31,
+          "lesson_no": 32,
           "title_vi": "Polymer",
-          "title_en": "Polymers and Polymerization",
+          "title_en": "Polymers",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Polymer thiên nhiên có cellulose, protein, cao su thiên nhiên. Polymer tổng hợp có PE, PVC và nylon. Tính chất phụ thuộc cấu trúc chuỗi và liên kết giữa chuỗi. Nhựa, tơ, cao su có chức năng khác nhau.",
+          "summary_en": "Natural polymers include cellulose, proteins and natural rubber. Synthetic examples include PE, PVC and nylon. Properties depend on chains and interactions. Plastics, fibres and rubbers serve different functions.",
           "integration_links": [
             {
-              "target_lesson_no": 23,
+              "target_lesson_no": 24,
               "note_vi": "Trùng hợp phân tử ethylene tạo nhựa polyethylene (PE)."
             }
           ],
@@ -1068,27 +1787,44 @@
               "ipa": "/ˈmɒn.ə.mər/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Plastic",
+              "vi": "Chất dẻo",
+              "ipa": "[ˈplæs.tɪk]"
+            },
+            {
+              "en": "Fibre",
+              "vi": "Tơ",
+              "ipa": "/ˈfaɪ.bər/"
+            },
+            {
+              "en": "Rubber",
+              "vi": "Cao su",
+              "ipa": "/ˈrʌb.ər/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 9,
-      "code": "CHUONG_IX",
-      "title_vi": "Chương IX. Khai thác tài nguyên từ vỏ Trái Đất",
-      "title_en": "Chapter IX. Earth's Crust Resources and Carbon Cycle",
+      "chapter_no": 11,
+      "code": "CHUONG_X",
+      "title_vi": "Chương X. Khai thác tài nguyên từ vỏ Trái Đất",
+      "title_en": "Chapter X. Earth's Crust Resources",
       "discipline": "chemistry",
       "lessons": [
         {
-          "lesson_no": 32,
-          "title_vi": "Sơ lược về hóa học vỏ Trái Đất và khai thác tài nguyên",
-          "title_en": "Chemistry of the Earth's Crust",
+          "lesson_no": 33,
+          "title_vi": "Hoá học vỏ Trái Đất và khai thác tài nguyên",
+          "title_en": "Crustal chemistry and resources",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Oxygen và silicon chiếm phần lớn khối lượng vỏ Trái Đất. Nhiều nguyên tố có trong oxide, silicate, carbonate và sulfide. Khoáng vật có thể là nguyên liệu cho xây dựng, luyện kim và sản xuất hoá chất.",
+          "summary_en": "Oxygen and silicon dominate crustal mass. Elements occur in oxides, silicates, carbonates and sulfides. Minerals supply construction, metallurgy and chemical production.",
           "integration_links": [
             {
-              "target_lesson_no": 19,
+              "target_lesson_no": 20,
               "note_vi": "Tách kim loại từ khoáng vật quặng trong vỏ Trái Đất."
             }
           ],
@@ -1106,18 +1842,45 @@
               "ipa": "/ˈsɪl.ɪ.kət ˈmɪn.ər.əl/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Mineral",
+              "vi": "Khoáng vật",
+              "ipa": "/ˈmɪn.ər.əl/"
+            },
+            {
+              "en": "Rock",
+              "vi": "Đá",
+              "ipa": "/rɒk/"
+            },
+            {
+              "en": "Ore",
+              "vi": "Quặng",
+              "ipa": "/ɔːr/"
+            },
+            {
+              "en": "Grade",
+              "vi": "Hàm lượng",
+              "ipa": "/ɡreɪd/"
+            },
+            {
+              "en": "Reclamation",
+              "vi": "Phục hồi đất",
+              "ipa": "/ˌrek.ləˈmeɪ.ʃən/"
             }
           ]
         },
         {
-          "lesson_no": 33,
-          "title_vi": "Khai thác đá vôi. Công nghiệp silicate",
-          "title_en": "Limestone and Silicate Industry",
+          "lesson_no": 34,
+          "title_vi": "Đá vôi và công nghiệp silicate",
+          "title_en": "Limestone and silicate industries",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Nung đá vôi CaCO₃ → CaO + CO₂. Tôi vôi CaO + H₂O → Ca(OH)₂ toả nhiệt. Gốm dùng đất sét, thuỷ tinh thông dụng dùng cát silica, soda và đá vôi. Xi măng được sản xuất từ clinker nghiền với phụ gia.",
+          "summary_en": "Calcining limestone yields quicklime and CO₂. Hydration gives slaked lime and releases heat. Ceramics use clay. Common glass uses silica sand, soda and limestone. Cement is ground clinker with additions.",
           "integration_links": [
             {
-              "target_lesson_no": 32,
+              "target_lesson_no": 33,
               "note_vi": "Nung đá vôi CaCO₃ sản xuất vôi sống CaO và xi măng."
             }
           ],
@@ -1135,15 +1898,39 @@
               "ipa": "/sɪˈment/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Limestone",
+              "vi": "Đá vôi",
+              "ipa": "/ˈlaɪm.stəʊn/",
+              "symbol_or_formula": "CaCO₃",
+              "note": "Chứa Calcium carbonate (IUPAC)"
+            },
+            {
+              "en": "Quicklime",
+              "vi": "Vôi sống",
+              "ipa": "/ˈkwɪk.laɪm/"
+            },
+            {
+              "en": "Slaked lime",
+              "vi": "Vôi tôi",
+              "ipa": "/sleɪkt laɪm/"
+            },
+            {
+              "en": "Glass",
+              "vi": "Thuỷ tinh",
+              "ipa": "/ɡlɑːs/"
             }
           ]
         },
         {
-          "lesson_no": 34,
-          "title_vi": "Khai thác nhiên liệu hóa thạch. Nguồn carbon và sự ấm lên toàn cầu",
-          "title_en": "Fossil Fuels, Carbon Cycle and Global Warming",
+          "lesson_no": 35,
+          "title_vi": "Nhiên liệu hoá thạch, chu trình carbon và sự ấm lên toàn cầu",
+          "title_en": "Fossil fuels, the carbon cycle and global warming",
           "discipline": "chemistry",
           "is_practical": false,
+          "summary_vi": "Carbon chuyển giữa khí quyển, sinh vật, đất, nước và đá qua quang hợp, hô hấp, phân giải, đốt cháy và quá trình địa chất. Đốt nhiên liệu hoá thạch đưa carbon lưu trữ lâu dài vào khí quyển.",
+          "summary_en": "Carbon moves between air, organisms, soils, water and rocks through photosynthesis, respiration, decay, combustion and geological processes. Fossil burning releases long-stored carbon.",
           "integration_links": [
             {
               "target_lesson_no": 16,
@@ -1171,27 +1958,49 @@
               "ipa": "/ˈɡriːn.haʊs ɡæs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Carbon reservoir",
+              "vi": "Bể chứa carbon",
+              "ipa": "/ˈkɑː.bən ˈrez.ə.vwɑːr/"
+            },
+            {
+              "en": "Source",
+              "vi": "Nguồn phát",
+              "ipa": "/sɔːs/"
+            },
+            {
+              "en": "Sink",
+              "vi": "Bể hấp thụ",
+              "ipa": "/sɪŋk/"
+            },
+            {
+              "en": "Carbon footprint",
+              "vi": "Dấu chân carbon",
+              "ipa": "/ˈkɑː.bən ˈfʊt.prɪnt/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 10,
-      "code": "CHUONG_X",
-      "title_vi": "Chương X. Di truyền học Mendel. Cơ sở phân tử của di truyền",
-      "title_en": "Chapter X. Mendelian Genetics and Molecular Heredity",
+      "chapter_no": 12,
+      "code": "CHUONG_XI",
+      "title_vi": "Chương XI. Di truyền học Mendel. Cơ sở phân tử của di truyền",
+      "title_en": "Chapter XI. Mendelian and Molecular Genetics",
       "discipline": "biology",
       "lessons": [
         {
-          "lesson_no": 35,
+          "lesson_no": 36,
           "title_vi": "Khái quát về di truyền học",
-          "title_en": "Overview of Genetics",
+          "title_en": "Introduction to genetics",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Di truyền giúp duy trì đặc điểm qua thế hệ. Biến dị tạo sự khác nhau. Gene có thể tồn tại dưới những dạng khác nhau gọi là allele. Kiểu hình là kết quả tương tác giữa kiểu gene và môi trường.",
+          "summary_en": "Heredity maintains traits across generations. Variation produces differences. Alternative versions of a gene are alleles. Phenotype results from genotype interacting with environment.",
           "integration_links": [
             {
-              "target_lesson_no": 37,
+              "target_lesson_no": 38,
               "note_vi": "Vật chất di truyền cốt lõi là phân tử DNA."
             }
           ],
@@ -1216,18 +2025,35 @@
               "ipa": "/ˌveə.riˈeɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Trait",
+              "vi": "Tính trạng",
+              "ipa": "/treɪt/"
+            },
+            {
+              "en": "Genotype",
+              "vi": "Kiểu gene",
+              "ipa": "[ˈʤiː.noʊ.taɪp]"
+            },
+            {
+              "en": "Phenotype",
+              "vi": "Kiểu hình",
+              "ipa": "/ˈfiː.nə.taɪp/"
             }
           ]
         },
         {
-          "lesson_no": 36,
+          "lesson_no": 37,
           "title_vi": "Các quy luật di truyền của Mendel",
-          "title_en": "Mendel's Laws of Inheritance",
+          "title_en": "Mendel’s laws",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Với Aa × Aa, mỗi bên cho A và a ngang nhau. Đời con 1AA ∶ 2Aa ∶ 1aa, kiểu hình 3 ∶ 1 khi trội hoàn toàn. Lai Aa × aa cho 1 ∶ 1. Hai cặp phân li độc lập ở AaBb × AaBb cho 9 ∶ 3 ∶ 3 ∶ 1 khi trội hoàn toàn và không tương tác.",
+          "summary_en": "For Aa × Aa each parent gives A or a equally. Genotypes follow 1 ∶ 2 ∶ 1 and complete dominance gives 3 ∶ 1. Aa × aa gives 1 ∶ 1. Independent AaBb parents with complete dominance and no interaction yield 9 ∶ 3 ∶ 3 ∶ 1.",
           "integration_links": [
             {
-              "target_lesson_no": 41,
+              "target_lesson_no": 42,
               "note_vi": "Sự phân li độc lập dựa trên hành vi của nhiễm sắc thể trong giảm phân."
             }
           ],
@@ -1252,18 +2078,45 @@
               "ipa": "/ˈfiː.nə.taɪp/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Segregation",
+              "vi": "Phân li",
+              "ipa": "/ˌseɡ.rɪˈɡeɪ.ʃən/"
+            },
+            {
+              "en": "Independent assortment",
+              "vi": "Phân li độc lập",
+              "ipa": "/ˌɪn.dɪˈpen.dənt əˈsɔːt.mənt/"
+            },
+            {
+              "en": "Homozygous",
+              "vi": "Đồng hợp",
+              "ipa": "[ˌhoʊ.məʊˈzaɪ.ɡəs]"
+            },
+            {
+              "en": "Heterozygous",
+              "vi": "Dị hợp",
+              "ipa": "[ˌhɛt.ə.roʊˈzaɪ.ɡəs]"
+            },
+            {
+              "en": "Test cross",
+              "vi": "Lai phân tích",
+              "ipa": "[tɛst krɑːs]"
             }
           ]
         },
         {
-          "lesson_no": 37,
-          "title_vi": "Nucleic acid và ứng dụng",
-          "title_en": "Nucleic Acids: DNA and RNA",
+          "lesson_no": 38,
+          "title_vi": "Nucleic acid và gene",
+          "title_en": "Nucleic acids and genes",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "DNA thường gồm hai mạch ngược chiều, A bắt cặp T bằng hai liên kết hydrogen và G với C bằng ba. RNA dùng U thay T. mRNA mang thông tin, tRNA chuyển amino acid và rRNA tham gia cấu tạo ribosome.",
+          "summary_en": "DNA usually has antiparallel strands with two hydrogen bonds in A–T and three in G–C. RNA uses U instead of T. mRNA carries information, tRNA transports amino acids and rRNA forms part of ribosomes.",
           "integration_links": [
             {
-              "target_lesson_no": 30,
+              "target_lesson_no": 31,
               "note_vi": "DNA và RNA điều khiển quá trình tổng hợp protein."
             }
           ],
@@ -1288,56 +2141,30 @@
               "ipa": "/ˈnjuː.kli.ə.taɪd/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Gene",
+              "vi": "Gene",
+              "ipa": "[ʤiːn]"
+            },
+            {
+              "en": "Complementarity",
+              "vi": "Bổ sung",
+              "ipa": "/ˌkɒm.plɪ.menˈtær.ə.ti/"
             }
           ]
         },
         {
-          "lesson_no": 38,
-          "title_vi": "Đột biến gene",
-          "title_en": "Gene Mutations",
-          "discipline": "biology",
-          "is_practical": false,
-          "integration_links": [
-            {
-              "target_lesson_no": 39,
-              "note_vi": "Sai sót khi tái bản DNA có thể phát sinh đột biến gene."
-            }
-          ],
-          "glossary_seed": [
-            {
-              "en": "Gene mutation",
-              "vi": "Đột biến gene",
-              "ipa": "/dʒiːn mjuːˈteɪ.ʃən/",
-              "symbol_or_formula": "",
-              "note": ""
-            },
-            {
-              "en": "Mutagen",
-              "vi": "Tác nhân đột biến",
-              "ipa": "/ˈmjuː.tə.dʒən/",
-              "symbol_or_formula": "",
-              "note": ""
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "chapter_no": 11,
-      "code": "CHUONG_XI",
-      "title_vi": "Chương XI. Di truyền nhiễm sắc thể",
-      "title_en": "Chapter XI. Gene Expression and Chromosomes",
-      "discipline": "biology",
-      "lessons": [
-        {
           "lesson_no": 39,
-          "title_vi": "Quá trình tái bản DNA. Phiên mã và dịch mã",
-          "title_en": "DNA Replication, Transcription and Translation",
+          "title_vi": "Tái bản DNA và phiên mã",
+          "title_en": "DNA replication and transcription",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tái bản dùng hai mạch DNA làm khuôn tạo hai phân tử theo nguyên tắc bổ sung và bán bảo toàn. Phiên mã một gene dùng một mạch khuôn để tạo RNA. A trên khuôn ghép U, T ghép A, G ghép C và C ghép G.",
+          "summary_en": "Replication copies both DNA strands into two duplexes by complementary semiconservative copying. Transcription uses one template per gene. Template A pairs with U, T with A, G with C and C with G.",
           "integration_links": [
             {
-              "target_lesson_no": 37,
+              "target_lesson_no": 38,
               "note_vi": "Cơ chế truyền thông tin từ DNA → mRNA → chuỗi polypeptide."
             }
           ],
@@ -1362,18 +2189,40 @@
               "ipa": "/trænzˈleɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Replication",
+              "vi": "Tái bản",
+              "ipa": "[ˌrɛp.lɪˈkeɪ.ʃən]"
+            },
+            {
+              "en": "Template strand",
+              "vi": "Mạch khuôn",
+              "ipa": "/ˈtem.pleɪt strænd/"
+            },
+            {
+              "en": "Semiconservative",
+              "vi": "Bán bảo toàn",
+              "ipa": "/ˌsem.i.kənˈsɜː.və.tɪv/"
+            },
+            {
+              "en": "mRNA",
+              "vi": "mRNA",
+              "ipa": "/ˌem.ɑːr.enˈeɪ/"
             }
           ]
         },
         {
           "lesson_no": 40,
-          "title_vi": "Từ gene đến tính trạng",
-          "title_en": "From Gene to Trait Expression",
+          "title_vi": "Dịch mã và quan hệ từ gene đến tính trạng",
+          "title_en": "Translation and gene expression",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Ribosome đọc mRNA theo từng bộ ba. tRNA đưa amino acid tương ứng, liên kết peptide nối chúng. AUG thường mở đầu, UAA, UAG và UGA báo kết thúc. Gene → RNA → protein → biểu hiện tính trạng là mô hình cho gene mã hoá protein.",
+          "summary_en": "Ribosomes read mRNA triplets. tRNA delivers amino acids joined by peptide bonds. AUG usually starts translation. UAA, UAG and UGA signal stop. Gene to RNA to protein to trait models protein-coding genes.",
           "integration_links": [
             {
-              "target_lesson_no": 30,
+              "target_lesson_no": 31,
               "note_vi": "Protein tham gia trực tiếp biểu hiện tính trạng cơ thể."
             }
           ],
@@ -1391,18 +2240,110 @@
               "ipa": "/ˌpɒl.iˈpep.taɪd/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Translation",
+              "vi": "Dịch mã",
+              "ipa": "/trænzˈleɪ.ʃən/"
+            },
+            {
+              "en": "Codon",
+              "vi": "Codon",
+              "ipa": "/ˈkəʊ.dɒn/"
+            },
+            {
+              "en": "Anticodon",
+              "vi": "Đối mã",
+              "ipa": "/ˌæn.tiˈkəʊ.dɒn/"
+            },
+            {
+              "en": "Ribosome",
+              "vi": "Ribosome",
+              "ipa": "[ˈraɪ.bəˌsoʊm]"
+            },
+            {
+              "en": "tRNA",
+              "vi": "tRNA",
+              "ipa": "/ˌtiː.ɑːr.enˈeɪ/"
             }
           ]
         },
         {
           "lesson_no": 41,
-          "title_vi": "Nhiễm sắc thể và bộ nhiễm sắc thể",
-          "title_en": "Chromosomes and Karyotype",
+          "title_vi": "Đột biến gene",
+          "title_en": "Gene mutations",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Đột biến gene làm thay đổi trình tự nucleotide. Đột biến điểm liên quan một cặp nucleotide, thường xét thay thế, thêm hay mất. Có thể phát sinh do sai sót sao chép hoặc tác nhân môi trường. Hậu quả phụ thuộc vị trí và bối cảnh.",
+          "summary_en": "Gene mutations alter nucleotide sequence. Point changes involve one base pair by substitution, insertion or deletion in the school convention. Copying errors or environmental factors may contribute. Effects depend on location and context.",
           "integration_links": [
             {
-              "target_lesson_no": 42,
+              "target_lesson_no": 39,
+              "note_vi": "Sai sót khi tái bản DNA có thể phát sinh đột biến gene."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Gene mutation",
+              "vi": "Đột biến gene",
+              "ipa": "/dʒiːn mjuːˈteɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Mutagen",
+              "vi": "Tác nhân đột biến",
+              "ipa": "/ˈmjuː.tə.dʒən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Substitution",
+              "vi": "Thay thế",
+              "ipa": "/ˌsʌb.stɪˈtjuː.ʃən/"
+            },
+            {
+              "en": "Deletion",
+              "vi": "Mất cặp",
+              "ipa": "/dɪˈliː.ʃən/"
+            },
+            {
+              "en": "Insertion",
+              "vi": "Thêm cặp",
+              "ipa": "/ɪnˈsɜː.ʃən/"
+            },
+            {
+              "en": "Frameshift",
+              "vi": "Dịch khung",
+              "ipa": "/ˈfreɪm.ʃɪft/"
+            },
+            {
+              "en": "Synonymous change",
+              "vi": "Đồng nghĩa",
+              "ipa": "/sɪˈnɒn.ɪ.məs tʃeɪndʒ/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_no": 13,
+      "code": "CHUONG_XII",
+      "title_vi": "Chương XII. Di truyền nhiễm sắc thể",
+      "title_en": "Chapter XII. Chromosomal Inheritance",
+      "discipline": "biology",
+      "lessons": [
+        {
+          "lesson_no": 42,
+          "title_vi": "Nhiễm sắc thể và bộ nhiễm sắc thể",
+          "title_en": "Chromosomes and chromosome sets",
+          "discipline": "biology",
+          "is_practical": false,
+          "summary_vi": "Trong tế bào nhân thực, DNA liên kết protein tạo NST. Hai NST tương đồng có cùng hệ locus nhưng có thể khác allele. Tế bào sinh dưỡng người điển hình có 46 NST, giao tử có 23.",
+          "summary_en": "In eukaryotes DNA and proteins form chromosomes. Homologues share loci but may have different alleles. Typical human somatic cells have 46 chromosomes and gametes 23.",
+          "integration_links": [
+            {
+              "target_lesson_no": 43,
               "note_vi": "Nhiễm sắc thể phân li đồng đều trong nguyên phân và giảm phân."
             }
           ],
@@ -1427,18 +2368,30 @@
               "ipa": "/ˈhæp.lɔɪd/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Centromere",
+              "vi": "Tâm động",
+              "ipa": "[ˈsɛn.trəʊˌmɪər]"
+            },
+            {
+              "en": "Chromatid",
+              "vi": "Chromatid",
+              "ipa": "/ˈkrəʊ.mə.tɪd/"
             }
           ]
         },
         {
-          "lesson_no": 42,
+          "lesson_no": 43,
           "title_vi": "Nguyên phân và giảm phân",
-          "title_en": "Mitosis and Meiosis",
+          "title_en": "Mitosis and meiosis",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Nguyên phân gồm kì đầu, giữa, sau và cuối, thường kèm phân chia tế bào chất tạo hai tế bào cùng mức bội. Giảm phân nhân đôi DNA một lần rồi chia hai lần. Cặp tương đồng tách ở lần I, chromatid chị em tách ở lần II.",
+          "summary_en": "Mitosis passes through prophase, metaphase, anaphase and telophase, usually yielding two cells of unchanged ploidy. Meiosis has one DNA replication and two divisions. Homologues separate in I and sisters in II.",
           "integration_links": [
             {
-              "target_lesson_no": 36,
+              "target_lesson_no": 37,
               "note_vi": "Giảm phân tạo giao tử là cơ sở tế bào học của quy luật Mendel."
             }
           ],
@@ -1456,27 +2409,35 @@
               "ipa": "/maɪˈəʊ.sɪs/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Crossing over",
+              "vi": "Trao đổi chéo",
+              "ipa": "/ˈkrɒs.ɪŋ ˈəʊ.vər/"
+            },
+            {
+              "en": "Fertilisation",
+              "vi": "Thụ tinh",
+              "ipa": "/ˌfɜː.tɪ.laɪˈzeɪ.ʃən/"
+            },
+            {
+              "en": "Spindle",
+              "vi": "Thoi phân bào",
+              "ipa": "/ˈspɪn.dəl/"
             }
           ]
-        }
-      ]
-    },
-    {
-      "chapter_no": 12,
-      "code": "CHUONG_XII",
-      "title_vi": "Chương XII. Di truyền liên kết và Di truyền học người",
-      "title_en": "Chapter XII. Sex-Linked and Human Genetics",
-      "discipline": "biology",
-      "lessons": [
+        },
         {
-          "lesson_no": 43,
-          "title_vi": "Cơ chế xác định giới tính và di truyền liên kết",
-          "title_en": "Sex Determination and Linked Inheritance",
+          "lesson_no": 44,
+          "title_vi": "NST giới tính và cơ chế xác định giới tính",
+          "title_en": "Sex chromosomes and determination",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Trong mô hình XX và XY thường dùng ở người, trứng mang X, tinh trùng mang X hoặc Y. Thụ tinh ngẫu nhiên với hai loại tinh trùng ngang nhau cho xác suất XX và XY gần ½ mỗi loại.",
+          "summary_en": "In the typical human XX and XY model eggs carry X and sperm carry X or Y. Random union with equal sperm classes predicts roughly one half XX and one half XY.",
           "integration_links": [
             {
-              "target_lesson_no": 42,
+              "target_lesson_no": 43,
               "note_vi": "Cặp NST giới tính XX/XY phân li trong giảm phân."
             }
           ],
@@ -1494,18 +2455,165 @@
               "ipa": "/dʒəˈnet.ɪk ˈlɪŋ.kɪdʒ/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Autosome",
+              "vi": "NST thường",
+              "ipa": "[ˈɑː.təˌzoʊm]"
+            },
+            {
+              "en": "Homogametic",
+              "vi": "Đồng giao tử",
+              "ipa": "/ˌhɒm.əʊ.ɡəˈmiː.tɪk/"
+            },
+            {
+              "en": "Heterogametic",
+              "vi": "Dị giao tử",
+              "ipa": "/ˌhet.ər.əʊ.ɡəˈmiː.tɪk/"
+            },
+            {
+              "en": "Probability",
+              "vi": "Xác suất",
+              "ipa": "/ˌprɒb.əˈbɪl.ə.ti/"
             }
           ]
         },
         {
-          "lesson_no": 44,
-          "title_vi": "Di truyền học với con người và Đột biến nhiễm sắc thể",
-          "title_en": "Human Genetics and Chromosomal Mutations",
+          "lesson_no": 45,
+          "title_vi": "Di truyền liên kết",
+          "title_en": "Genetic linkage",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Gene trên cùng NST có xu hướng đi cùng nhau. Trong mô hình liên kết hoàn toàn AB/ab tạo hai loại giao tử AB và ab ngang nhau. Lai phân tích với ab/ab cho hai nhóm đời con tỉ lệ 1 ∶ 1.",
+          "summary_en": "Genes on one chromosome tend to travel together. Complete linkage in AB/ab gives equal AB and ab gametes. A test cross to ab/ab gives two classes in a 1 to 1 ratio.",
           "integration_links": [
             {
-              "target_lesson_no": 38,
+              "target_lesson_no": 37,
+              "note_vi": "Đối chiếu di truyền liên kết (Morgan) với quy luật phân li độc lập của Mendel."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Sex chromosome",
+              "vi": "Nhiễm sắc thể giới tính",
+              "ipa": "/seks ˈkrəʊ.mə.səʊm/",
+              "symbol_or_formula": "XX / XY",
+              "note": ""
+            },
+            {
+              "en": "Genetic linkage",
+              "vi": "Di truyền liên kết",
+              "ipa": "/dʒəˈnet.ɪk ˈlɪŋ.kɪdʒ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Linkage group",
+              "vi": "Nhóm liên kết",
+              "ipa": "/ˈlɪŋ.kɪdʒ ɡruːp/"
+            },
+            {
+              "en": "Complete linkage",
+              "vi": "Liên kết hoàn toàn",
+              "ipa": "/kəmˈpliːt ˈlɪŋ.kɪdʒ/"
+            },
+            {
+              "en": "Recombination",
+              "vi": "Tái tổ hợp",
+              "ipa": "/ˌriː.kɒm.bɪˈneɪ.ʃən/"
+            },
+            {
+              "en": "Locus",
+              "vi": "Locus",
+              "ipa": "/ˈləʊ.kəs/"
+            },
+            {
+              "en": "Coupling",
+              "vi": "Pha cùng chiều",
+              "ipa": "/ˈkʌp.lɪŋ/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 46,
+          "title_vi": "Đột biến nhiễm sắc thể",
+          "title_en": "Chromosome mutations",
+          "discipline": "biology",
+          "is_practical": false,
+          "summary_vi": "Đột biến cấu trúc gồm mất, lặp, đảo và chuyển đoạn. Đột biến số lượng gồm lệch bội ở từng NST và đa bội tăng nguyên bộ. Không phân li có thể tạo giao tử thừa hoặc thiếu NST.",
+          "summary_en": "Structural changes include deletion, duplication, inversion and translocation. Aneuploidy alters individual counts while polyploidy adds whole sets. Nondisjunction can produce gametes with extra or missing chromosomes.",
+          "integration_links": [
+            {
+              "target_lesson_no": 41,
+              "note_vi": "Phân biệt đột biến nhiễm sắc thể với đột biến gene ở cấp độ phân tử."
+            },
+            {
+              "target_lesson_no": 47,
+              "note_vi": "Ứng dụng phát hiện hội chứng di truyền ở người (Down, Turner)."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Genetic engineering",
+              "vi": "Công nghệ di truyền",
+              "ipa": "/dʒəˈnet.ɪk ˌen.dʒɪˈnɪə.rɪŋ/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Chromosomal mutation",
+              "vi": "Đột biến nhiễm sắc thể",
+              "ipa": "/ˌkrəʊ.məˈsəʊ.məl mjuːˈteɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Deletion",
+              "vi": "Mất đoạn",
+              "ipa": "/dɪˈliː.ʃən/"
+            },
+            {
+              "en": "Duplication",
+              "vi": "Lặp đoạn",
+              "ipa": "[ˌduː.pləˈkeɪ.ʃən]"
+            },
+            {
+              "en": "Inversion",
+              "vi": "Đảo đoạn",
+              "ipa": "/ɪnˈvɜː.ʒən/"
+            },
+            {
+              "en": "Translocation",
+              "vi": "Chuyển đoạn",
+              "ipa": "/ˌtræns.ləʊˈkeɪ.ʃən/"
+            },
+            {
+              "en": "Aneuploidy",
+              "vi": "Lệch bội",
+              "ipa": "/ˈæn.juː.plɔɪ.di/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_no": 14,
+      "code": "CHUONG_XIII",
+      "title_vi": "Chương XIII. Di truyền học với con người và đời sống",
+      "title_en": "Chapter XIII. Human Genetics and Biotechnology",
+      "discipline": "biology",
+      "lessons": [
+        {
+          "lesson_no": 47,
+          "title_vi": "Di truyền học với con người",
+          "title_en": "Human genetics",
+          "discipline": "biology",
+          "is_practical": false,
+          "summary_vi": "Phả hệ theo dõi tính trạng qua nhiều thế hệ. Phân biệt biến đổi do gene, NST và ảnh hưởng môi trường. Ví dụ trisomy 21 thường liên quan hội chứng Down. Sơ đồ gia đình nhỏ không đủ kết luận chẩn đoán.",
+          "summary_en": "Pedigrees trace traits across generations. Distinguish gene, chromosome and environmental effects. Trisomy 21 is commonly associated with Down syndrome. A small family chart cannot establish a diagnosis.",
+          "integration_links": [
+            {
+              "target_lesson_no": 41,
               "note_vi": "Phân biệt đột biến gene với đột biến số lượng/cấu trúc NST."
             }
           ],
@@ -1523,27 +2631,100 @@
               "ipa": "/ˌkrəʊ.məˈsəʊ.məl mjuːˈteɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Pedigree",
+              "vi": "Phả hệ",
+              "ipa": "[ˈpɛd.ɪ.ɡriː]"
+            },
+            {
+              "en": "Carrier",
+              "vi": "Người mang allele",
+              "ipa": "/ˈkær.i.ər/"
+            },
+            {
+              "en": "Genetic counselling",
+              "vi": "Tư vấn di truyền",
+              "ipa": "/dʒəˈnet.ɪk ˈkaʊn.səl.ɪŋ/"
+            },
+            {
+              "en": "Confidentiality",
+              "vi": "Bảo mật",
+              "ipa": "/ˌkɒn.fɪ.den.ʃiˈæl.ə.ti/"
+            },
+            {
+              "en": "Informed consent",
+              "vi": "Đồng thuận có hiểu biết",
+              "ipa": "/ɪnˈfɔːmd kənˈsent/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 48,
+          "title_vi": "Ứng dụng công nghệ di truyền",
+          "title_en": "Applications of genetics",
+          "discipline": "biology",
+          "is_practical": false,
+          "summary_vi": "Công nghệ di truyền hỗ trợ nghiên cứu quan hệ họ hàng, sản xuất một số dược phẩm, nhận diện đặc điểm di truyền và chọn giống. Cần phân biệt phát hiện một dấu hiệu với dự đoán chắc chắn kiểu hình.",
+          "summary_en": "Genetic technology supports relatedness studies, production of some medicines, identification of inherited features and breeding. Detecting a marker is different from predicting a phenotype with certainty.",
+          "integration_links": [
+            {
+              "target_lesson_no": 38,
+              "note_vi": "Công nghệ di truyền dựa trên thao tác DNA tái tổ hợp và biểu hiện gene."
+            },
+            {
+              "target_lesson_no": 47,
+              "note_vi": "Tư vấn di truyền và đạo đức sinh học trong ứng dụng công nghệ di truyền."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Genetic technology",
+              "vi": "Công nghệ di truyền",
+              "ipa": "/dʒəˈnet.ɪk tekˈnɒl.ə.dʒi/"
+            },
+            {
+              "en": "Genetic marker",
+              "vi": "Chỉ thị di truyền",
+              "ipa": "/dʒəˈnet.ɪk ˈmɑː.kər/"
+            },
+            {
+              "en": "Genetic data",
+              "vi": "Dữ liệu di truyền",
+              "ipa": "/dʒəˈnet.ɪk ˈdeɪ.tə/"
+            },
+            {
+              "en": "Bioethics",
+              "vi": "Đạo đức sinh học",
+              "ipa": "/ˌbaɪ.əʊˈeθ.ɪks/"
+            },
+            {
+              "en": "Impact assessment",
+              "vi": "Đánh giá tác động",
+              "ipa": "/ˈɪm.pækt əˈses.mənt/"
             }
           ]
         }
       ]
     },
     {
-      "chapter_no": 13,
-      "code": "CHUONG_XIII",
-      "title_vi": "Chương XIII. Tiến hóa",
-      "title_en": "Chapter XIII. Evolution and Natural Selection",
+      "chapter_no": 15,
+      "code": "CHUONG_XIV",
+      "title_vi": "Chương XIV. Tiến hóa",
+      "title_en": "Chapter XIV. Evolution",
       "discipline": "biology",
       "lessons": [
         {
-          "lesson_no": 45,
-          "title_vi": "Giới thiệu về tiến hóa",
-          "title_en": "Introduction to Evolution and Natural Selection",
+          "lesson_no": 49,
+          "title_vi": "Tiến hoá và các hình thức chọn lọc",
+          "title_en": "Evolution and types of selection",
           "discipline": "biology",
           "is_practical": false,
+          "summary_vi": "Tiến hoá nhỏ là biến đổi cấu trúc di truyền quần thể qua các thế hệ. Tiến hoá lớn xét các biến đổi trên quy mô rộng và thời gian dài. Chọn lọc tự nhiên tác động qua sự khác biệt sống sót và sinh sản, chọn lọc nhân tạo theo mục tiêu con người.",
+          "summary_en": "Microevolution changes population genetic composition across generations. Macroevolution addresses broader changes over long periods. Natural selection acts through survival and reproduction. Artificial selection reflects human goals.",
           "integration_links": [
             {
-              "target_lesson_no": 38,
+              "target_lesson_no": 41,
               "note_vi": "Đột biến tạo biến dị di truyền làm nguyên liệu cho chọn lọc tự nhiên."
             }
           ],
@@ -1568,6 +2749,125 @@
               "ipa": "/ˌæd.əpˈteɪ.ʃən/",
               "symbol_or_formula": "",
               "note": ""
+            },
+            {
+              "en": "Artificial selection",
+              "vi": "Chọn lọc nhân tạo",
+              "ipa": "/ˌɑː.tɪˈfɪʃ.əl sɪˈlek.ʃən/"
+            },
+            {
+              "en": "Heritable variation",
+              "vi": "Biến dị di truyền",
+              "ipa": "/ˈher.ɪ.tə.bəl ˌveə.riˈeɪ.ʃən/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 50,
+          "title_vi": "Cơ chế tiến hoá",
+          "title_en": "Mechanisms of evolution",
+          "discipline": "biology",
+          "is_practical": false,
+          "summary_vi": "Darwin nhấn mạnh biến dị di truyền, sinh sản vượt khả năng môi trường và chọn lọc tự nhiên. Thuyết tổng hợp giải thích thay đổi tần số allele bằng đột biến, chọn lọc, dòng gene và phiêu bạt. Cách li sinh sản góp phần hình thành loài.",
+          "summary_en": "Darwin emphasised heritable variation, overproduction and natural selection. Modern synthesis links frequency change to mutation, selection, gene flow and drift. Reproductive isolation contributes to speciation.",
+          "integration_links": [
+            {
+              "target_lesson_no": 49,
+              "note_vi": "Cơ chế tiến hóa kết hợp đột biến, giao phối và chọn lọc tự nhiên."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Evolution",
+              "vi": "Tiến hóa",
+              "ipa": "/ˌiː.vəˈluː.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Natural selection",
+              "vi": "Chọn lọc tự nhiên",
+              "ipa": "/ˈnætʃ.rəl sɪˈlek.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Adaptation",
+              "vi": "Sự thích nghi",
+              "ipa": "/ˌæd.əpˈteɪ.ʃən/",
+              "symbol_or_formula": "",
+              "note": ""
+            },
+            {
+              "en": "Mutation",
+              "vi": "Đột biến",
+              "ipa": "[mjuˈteɪ.ʃən]"
+            },
+            {
+              "en": "Gene flow",
+              "vi": "Dòng gene",
+              "ipa": "/dʒiːn fləʊ/"
+            },
+            {
+              "en": "Genetic drift",
+              "vi": "Phiêu bạt di truyền",
+              "ipa": "/dʒəˈnet.ɪk drɪft/"
+            },
+            {
+              "en": "Selection",
+              "vi": "Chọn lọc",
+              "ipa": "/sɪˈlek.ʃən/"
+            },
+            {
+              "en": "Reproductive isolation",
+              "vi": "Cách li sinh sản",
+              "ipa": "/ˌriː.prəˈdʌk.tɪv ˌaɪ.səˈleɪ.ʃən/"
+            }
+          ]
+        },
+        {
+          "lesson_no": 51,
+          "title_vi": "Sự phát sinh và phát triển sự sống trên Trái Đất",
+          "title_en": "Origin and history of life on Earth",
+          "discipline": "biology",
+          "is_practical": false,
+          "summary_vi": "Các giả thuyết nguồn gốc sự sống phân biệt tiến hoá hoá học, tiền sinh học và sinh học. Tế bào nhân sơ xuất hiện trước nhân thực. Quang hợp giải phóng oxygen góp phần thay đổi khí quyển. Đa bào và nhiều nhóm sinh vật xuất hiện sau đó.",
+          "summary_en": "Origin hypotheses distinguish chemical, prebiotic and biological stages. Prokaryotes preceded eukaryotes. Oxygenic photosynthesis changed the atmosphere. Multicellularity and many lineages arose later.",
+          "integration_links": [
+            {
+              "target_lesson_no": 50,
+              "note_vi": "Lịch sử phát sinh và phát triển sự sống trên Trái Đất qua các đại địa chất."
+            },
+            {
+              "target_lesson_no": 35,
+              "note_vi": "Liên hệ lịch sử khí quyển, chu trình carbon và sự biến đổi sinh giới."
+            }
+          ],
+          "glossary_seed": [
+            {
+              "en": "Fossil",
+              "vi": "Hoá thạch",
+              "ipa": "/ˈfɒs.əl/"
+            },
+            {
+              "en": "Chemical evolution",
+              "vi": "Tiến hoá hoá học",
+              "ipa": "/ˈkem.ɪ.kəl ˌiː.vəˈluː.ʃən/"
+            },
+            {
+              "en": "Common ancestor",
+              "vi": "Tổ tiên chung",
+              "ipa": "/ˈkɒm.ən ˈæn.ses.tər/"
+            },
+            {
+              "en": "Extinction",
+              "vi": "Tuyệt chủng",
+              "ipa": "/ɪkˈstɪŋk.ʃən/"
+            },
+            {
+              "en": "Stratigraphy",
+              "vi": "Địa tầng",
+              "ipa": "/strəˈtɪɡ.rə.fi/"
             }
           ]
         }

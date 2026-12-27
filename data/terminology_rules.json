@@ -131,11 +131,11 @@
       "reason": "Tên nguyên tố phải viết theo chuẩn IUPAC 'hydrogen'."
     },
     {
-      "pattern": "\\boxi\\b",
+      "pattern": "\\boxi\\b(?!\\s+h[oó][aá])",
       "recommended": "oxygen",
       "discipline": "chemistry",
       "severity": "error",
-      "reason": "Tên nguyên tố phải viết theo chuẩn IUPAC 'oxygen'."
+      "reason": "Tên nguyên tố phải viết theo chuẩn IUPAC 'oxygen' (ngoại trừ cụm thuật ngữ 'oxi hóa' / 'số oxi hóa')."
     },
     {
       "pattern": "\\bcanxi\\b",
