@@ -22,7 +22,7 @@ def test_cms_study_pack_crud_and_public_reflection(client: TestClient) -> None:
     platform_hdr = _auth_headers(
         client, settings.platform_admin_email, settings.platform_admin_password
     )
-    school_hdr = _auth_headers(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    school_hdr = _auth_headers(client, "trang.ht@demo.scilingo.vn", "Admin123!")
 
     # School admin can read CMS study pack list, but cannot mutate
     list_resp = client.get(
@@ -93,7 +93,7 @@ def test_cms_csv_exports_utf8_bom_and_tenant_scope(client: TestClient) -> None:
     platform_hdr = _auth_headers(
         client, settings.platform_admin_email, settings.platform_admin_password
     )
-    cgb_admin_hdr = _auth_headers(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    cgb_admin_hdr = _auth_headers(client, "trang.ht@demo.scilingo.vn", "Admin123!")
     teacher_hdr = _auth_headers(client, "hai.gv@demo.scilingo.vn", "Teacher123!")
 
     # Users CSV export: school admin sees CGB users only, never NT admin
@@ -130,7 +130,7 @@ def test_prune_access_events_retention_and_rbac(
     platform_hdr = _auth_headers(
         client, settings.platform_admin_email, settings.platform_admin_password
     )
-    school_hdr = _auth_headers(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    school_hdr = _auth_headers(client, "trang.ht@demo.scilingo.vn", "Admin123!")
 
     now = datetime.now(UTC)
     old_event = AccessEvent(

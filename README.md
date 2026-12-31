@@ -87,7 +87,7 @@ uv run uvicorn app.main:app --reload
 cd frontend
 npm run dev
 ```
-Truy cập `http://localhost:5173`. Các tài khoản demo (`an.hs8@demo.scilingo.vn`, `hai.gv@demo.scilingo.vn` — Cô Phạm Thị Hải, `hung.bgh@demo.scilingo.vn` — Trường THCS Cầu Giấy B) có nút đăng nhập nhanh tại mục **Đăng nhập**.
+Truy cập `http://localhost:5173`. Các tài khoản demo Trường THCS Cầu Giấy B (`an.hs8@demo.scilingo.vn`, `trang.ht@demo.scilingo.vn` — Hiệu trưởng Vương Thị Thu Trang, `hang.pht@demo.scilingo.vn` — Phó hiệu trưởng Nguyễn Thị Thu Hằng, `phuong.pht@demo.scilingo.vn` — Phó hiệu trưởng Trịnh Thị Hà Phương, `hai.gv@demo.scilingo.vn` — Giáo viên Phạm Thị Hải) có nút đăng nhập nhanh tại mục **Đăng nhập**.
 
 ---
 

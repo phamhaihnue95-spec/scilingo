@@ -31,6 +31,7 @@ import { CurriculumMapPage } from "./features/curriculum/CurriculumMapPage";
 import type { ArenaTab } from "./features/games/GameArenaPage";
 import type { LearningSubTab } from "./features/learning/LearningHubPage";
 import { SciPetWidget } from "./features/pet/SciPetWidget";
+import { SCHOOL_MEMBERS, SCHOOL_NAME } from "./utils/schoolMembers";
 
 const AccountPage = lazy(() =>
   import("./features/auth/AuthModalAndAccount").then((m) => ({ default: m.AccountPage }))
@@ -692,11 +693,21 @@ export function App() {
         </main>
 
         <footer className="border-t border-sky-100 bg-white/75 py-4 text-center text-xs text-slate-600">
-          <div className="mx-auto max-w-6xl space-y-1 px-4">
+          <div className="mx-auto max-w-6xl space-y-2 px-4">
             <div>
-              <span className="font-bold text-indigo-700">Trường THCS Cầu Giấy B</span> · Giáo viên
-              phụ trách: <span className="font-bold text-slate-800">Phạm Thị Hải</span> · Nền tảng
-              SciLingo KHTN 6–9 (Chuẩn IUPAC / SI &amp; Thông tư 94/2026/TT-BGDĐT)
+              <span className="font-bold text-indigo-700">{SCHOOL_NAME}</span> · Nền tảng SciLingo
+              KHTN 6–9 (Chuẩn IUPAC / SI &amp; Thông tư 94/2026/TT-BGDĐT)
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-2 text-[11px]">
+              {SCHOOL_MEMBERS.map((member) => (
+                <span
+                  key={member.email}
+                  className="inline-flex items-center gap-1 rounded-full border border-sky-100 bg-sky-50/70 px-2.5 py-0.5 text-slate-700"
+                >
+                  <span className="text-slate-500">{member.roleTitle}:</span>
+                  <strong className="text-slate-900">{member.fullName}</strong>
+                </span>
+              ))}
             </div>
             <div className="text-[11px] text-slate-400">
               Icons 3D: Microsoft Fluent Emoji (MIT) · Lottie: Google Noto Emoji (CC BY 4.0) ·

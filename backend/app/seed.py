@@ -287,6 +287,17 @@ def seed_demo_tenants(db: Session) -> None:
         hai_teacher.full_name = "Phạm Thị Hải"
         db.flush()
 
+    # Migrate legacy school_admin account email/name in-place on existing databases
+    trang_principal = db.scalar(select(User).where(User.email == "trang.ht@demo.scilingo.vn"))
+    if trang_principal is None:
+        legacy_bgh = db.scalar(select(User).where(User.email == "hung.bgh@demo.scilingo.vn"))
+        if legacy_bgh is not None:
+            legacy_bgh.email = "trang.ht@demo.scilingo.vn"
+            legacy_bgh.full_name = "Vương Thị Thu Trang (Hiệu trưởng)"
+            legacy_bgh.role = "school_admin"
+            legacy_bgh.tenant_id = cgb.id
+            db.flush()
+
     demo_accounts = [
         (cgb.id, "an.hs8@demo.scilingo.vn", "Student123!", "Nguyễn Minh An", "student", 8),
         (cgb.id, "linh.hs8@demo.scilingo.vn", "Student123!", "Trần Khánh Linh", "student", 8),
@@ -294,17 +305,40 @@ def seed_demo_tenants(db: Session) -> None:
         (cgb.id, "hai.gv@demo.scilingo.vn", "Teacher123!", "Phạm Thị Hải", "teacher", None),
         (
             cgb.id,
-            "hung.bgh@demo.scilingo.vn",
+            "trang.ht@demo.scilingo.vn",
             "Admin123!",
-            "Thầy Trần Quốc Hùng",
+            "Vương Thị Thu Trang (Hiệu trưởng)",
+            "school_admin",
+            None,
+        ),
+        (
+            cgb.id,
+            "hang.pht@demo.scilingo.vn",
+            "Admin123!",
+            "Nguyễn Thị Thu Hằng (Phó hiệu trưởng)",
+            "school_admin",
+            None,
+        ),
+        (
+            cgb.id,
+            "phuong.pht@demo.scilingo.vn",
+            "Admin123!",
+            "Trịnh Thị Hà Phương (Phó hiệu trưởng)",
             "school_admin",
             None,
         ),
         (nt.id, "lan.bgh@demo.scilingo.vn", "Admin123!", "Cô Phạm Ngọc Lan", "school_admin", None),
     ]
 
+    synced_staff_emails = {
+        "trang.ht@demo.scilingo.vn",
+        "hang.pht@demo.scilingo.vn",
+        "phuong.pht@demo.scilingo.vn",
+        "hai.gv@demo.scilingo.vn",
+    }
     for tenant_id, email, raw_pw, full_name, role, grade_level in demo_accounts:
-        if db.scalar(select(User).where(User.email == email)) is None:
+        existing_user = db.scalar(select(User).where(User.email == email))
+        if existing_user is None:
             db.add(
                 User(
                     tenant_id=tenant_id,
@@ -316,6 +350,9 @@ def seed_demo_tenants(db: Session) -> None:
                     is_active=True,
                 )
             )
+        elif email in synced_staff_emails:
+            existing_user.full_name = full_name
+            existing_user.tenant_id = tenant_id
 
     settings = get_settings()
     admin_email = settings.platform_admin_email.lower().strip()

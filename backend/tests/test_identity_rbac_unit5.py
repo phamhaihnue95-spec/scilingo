@@ -93,7 +93,7 @@ def test_login_refresh_and_entitlements(client: TestClient) -> None:
 def test_rbac_and_tenant_isolation(client: TestClient) -> None:
     student = _login(client, "an.hs8@demo.scilingo.vn", "Student123!")
     teacher = _login(client, "hai.gv@demo.scilingo.vn", "Teacher123!")
-    cva_admin = _login(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    cva_admin = _login(client, "trang.ht@demo.scilingo.vn", "Admin123!")
     nt_admin = _login(client, "lan.bgh@demo.scilingo.vn", "Admin123!")
 
     # Student and teacher cannot list tenant users
@@ -118,9 +118,13 @@ def test_rbac_and_tenant_isolation(client: TestClient) -> None:
         headers={"Authorization": f"Bearer {cva_admin['access_token']}"},
     )
     assert cva_users_resp.status_code == 200
-    cva_emails = {u["email"] for u in cva_users_resp.json()}
+    cva_by_email = {u["email"]: u["full_name"] for u in cva_users_resp.json()}
+    cva_emails = set(cva_by_email)
     assert "an.hs8@demo.scilingo.vn" in cva_emails
-    assert "hai.gv@demo.scilingo.vn" in cva_emails
+    assert cva_by_email["trang.ht@demo.scilingo.vn"] == "Vương Thị Thu Trang (Hiệu trưởng)"
+    assert cva_by_email["hang.pht@demo.scilingo.vn"] == "Nguyễn Thị Thu Hằng (Phó hiệu trưởng)"
+    assert cva_by_email["phuong.pht@demo.scilingo.vn"] == "Trịnh Thị Hà Phương (Phó hiệu trưởng)"
+    assert cva_by_email["hai.gv@demo.scilingo.vn"] == "Phạm Thị Hải"
     assert "lan.bgh@demo.scilingo.vn" not in cva_emails
 
     # Tenant B admin only sees Tenant B users

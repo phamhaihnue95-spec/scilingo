@@ -19,6 +19,7 @@ import {
 } from "lucide-react";
 
 import { api, saveAuthTokens } from "../../api/client";
+import { SCHOOL_MEMBERS } from "../../utils/schoolMembers";
 import type {
   AuthSession,
   Classroom,
@@ -246,31 +247,41 @@ export function TeacherStudioPage({ session, grade = 8, onSessionChange }: Props
         </div>
 
         <div className="grid gap-3 sm:grid-cols-2">
-          <button
-            type="button"
-            disabled={loggingIn}
-            onClick={() => void handleDemoLogin("hai.gv@demo.scilingo.vn", "Teacher123!")}
-            className="flex items-center justify-between rounded-xl border border-indigo-300 bg-white p-4 text-left shadow-sm transition hover:border-indigo-600"
-          >
-            <div>
-              <div className="font-bold text-slate-900">Cô Phạm Thị Hải (Giáo viên)</div>
-              <div className="text-xs text-slate-500">hai.gv@demo.scilingo.vn</div>
-            </div>
-            <UserCheck className="h-5 w-5 text-indigo-700" />
-          </button>
-
-          <button
-            type="button"
-            disabled={loggingIn}
-            onClick={() => void handleDemoLogin("hung.bgh@demo.scilingo.vn", "Admin123!")}
-            className="flex items-center justify-between rounded-xl border border-teal-300 bg-white p-4 text-left shadow-sm hover:border-teal-600"
-          >
-            <div>
-              <div className="font-bold text-slate-900">Thầy Trần Quốc Hùng (Hiệu phó)</div>
-              <div className="text-xs text-slate-500">hung.bgh@demo.scilingo.vn</div>
-            </div>
-            <UserCheck className="h-5 w-5 text-teal-700" />
-          </button>
+          {SCHOOL_MEMBERS.map((member) => {
+            const isTeacher = member.role === "teacher";
+            return (
+              <button
+                key={member.email}
+                type="button"
+                disabled={loggingIn}
+                onClick={() => void handleDemoLogin(member.email, member.demoPassword)}
+                className={`flex items-center justify-between gap-2 rounded-xl border bg-white p-4 text-left shadow-sm transition ${
+                  isTeacher
+                    ? "border-indigo-300 hover:border-indigo-600"
+                    : "border-teal-300 hover:border-teal-600"
+                }`}
+              >
+                <div>
+                  <div className="font-bold text-slate-900">{member.fullName}</div>
+                  <div className="mt-0.5 flex flex-wrap items-center gap-1.5 text-xs text-slate-500">
+                    <span
+                      className={`rounded px-1.5 py-0.5 text-[11px] font-semibold ${
+                        isTeacher
+                          ? "bg-indigo-50 text-indigo-700"
+                          : "bg-teal-50 text-teal-700"
+                      }`}
+                    >
+                      {member.roleTitle}
+                    </span>
+                    <span>{member.email}</span>
+                  </div>
+                </div>
+                <UserCheck
+                  className={`h-5 w-5 shrink-0 ${isTeacher ? "text-indigo-700" : "text-teal-700"}`}
+                />
+              </button>
+            );
+          })}
         </div>
       </div>
     );

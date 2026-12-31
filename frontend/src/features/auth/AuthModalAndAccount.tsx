@@ -4,6 +4,7 @@ import { Building2, CheckCircle2, LogOut, Shield, UserPlus, Users } from "lucide
 import { api, clearAuthTokens, saveAuthTokens } from "../../api/client";
 import type { AuthSession, Entitlements, GradeLevel, UserProfile } from "../../api/types";
 import { VALID_GRADES } from "../../utils/grades";
+import { SCHOOL_MEMBERS, SCHOOL_NAME } from "../../utils/schoolMembers";
 
 interface Props {
   session: AuthSession | null;
@@ -17,18 +18,12 @@ const DEMO_PERSONAS = [
     password: "Student123!",
     badge: "student",
   },
-  {
-    label: "Giáo viên KHTN (Cô Phạm Thị Hải)",
-    email: "hai.gv@demo.scilingo.vn",
-    password: "Teacher123!",
-    badge: "teacher",
-  },
-  {
-    label: "Ban Giám hiệu (Thầy Trần Quốc Hùng)",
-    email: "hung.bgh@demo.scilingo.vn",
-    password: "Admin123!",
-    badge: "school_admin",
-  },
+  ...SCHOOL_MEMBERS.map((member) => ({
+    label: `${member.roleTitle} — ${member.fullName}`,
+    email: member.email,
+    password: member.demoPassword,
+    badge: member.role,
+  })),
 ];
 
 export function AccountPage({ session, onSessionChange }: Props) {
@@ -130,6 +125,29 @@ export function AccountPage({ session, onSessionChange }: Props) {
             Đăng xuất
           </button>
         </div>
+
+        <section className="rounded-xl border border-indigo-100 bg-gradient-to-br from-indigo-50/70 via-sky-50/50 to-white p-5 shadow-sm">
+          <div className="mb-3 flex items-center gap-2 text-sm font-bold text-indigo-950">
+            <Users className="h-4 w-4 text-indigo-700" />
+            Thành viên — {SCHOOL_NAME}
+          </div>
+          <div className="grid gap-2.5 sm:grid-cols-2">
+            {SCHOOL_MEMBERS.map((member) => (
+              <div
+                key={member.email}
+                className="flex items-center justify-between gap-2 rounded-xl border border-indigo-100 bg-white/90 px-3.5 py-2.5"
+              >
+                <div>
+                  <div className="text-sm font-bold text-slate-900">{member.fullName}</div>
+                  <div className="text-xs text-slate-500">{member.email}</div>
+                </div>
+                <span className="shrink-0 rounded-lg bg-indigo-50 px-2 py-0.5 text-xs font-semibold text-indigo-700">
+                  {member.roleTitle}
+                </span>
+              </div>
+            ))}
+          </div>
+        </section>
 
         {entitlements && (
           <div className="grid gap-6 md:grid-cols-2">
@@ -355,10 +373,10 @@ export function AccountPage({ session, onSessionChange }: Props) {
       {/* Quick Demo Persona Panel */}
       <section className="rounded-3xl border border-indigo-200 bg-gradient-to-br from-indigo-50 via-sky-50 to-emerald-50 p-6 shadow-sm">
         <h2 className="text-base font-extrabold text-indigo-950">
-          Đăng nhập nhanh Tài khoản Demo (Trường THCS Cầu Giấy B)
+          Đăng nhập nhanh Tài khoản Demo ({SCHOOL_NAME})
         </h2>
         <p className="mt-1 text-xs text-indigo-800">
-          Trải nghiệm phân quyền RBAC giữa Học sinh, Giáo viên Phạm Thị Hải và Ban Giám hiệu.
+          Trải nghiệm phân quyền RBAC giữa Học sinh, Ban Giám hiệu và Giáo viên KHTN.
         </p>
 
         <div className="mt-4 space-y-3">

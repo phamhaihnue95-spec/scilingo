@@ -21,7 +21,7 @@ def _auth_headers(client: TestClient, email: str, password: str) -> tuple[dict[s
 
 def test_cms_rbac_and_school_isolation(client: TestClient) -> None:
     stu_hdr, _ = _auth_headers(client, "an.hs8@demo.scilingo.vn", "Student123!")
-    cgb_admin_hdr, cgb_admin_data = _auth_headers(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    cgb_admin_hdr, cgb_admin_data = _auth_headers(client, "trang.ht@demo.scilingo.vn", "Admin123!")
     nt_admin_hdr, nt_admin_data = _auth_headers(client, "lan.bgh@demo.scilingo.vn", "Admin123!")
 
     # Students must be blocked from all CMS endpoints
@@ -172,7 +172,7 @@ def test_iupac_linter_and_unit1_glossary_lesson_cms(client: TestClient) -> None:
 
 def test_unit3_cms_questions_csv_and_clil_resources(client: TestClient) -> None:
     teacher_hdr, _ = _auth_headers(client, "hai.gv@demo.scilingo.vn", "Teacher123!")
-    cgb_admin_hdr, _ = _auth_headers(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    cgb_admin_hdr, _ = _auth_headers(client, "trang.ht@demo.scilingo.vn", "Admin123!")
     nt_admin_hdr, _ = _auth_headers(client, "lan.bgh@demo.scilingo.vn", "Admin123!")
     platform_email, platform_pw = _platform_admin_creds()
     platform_hdr, _ = _auth_headers(client, platform_email, platform_pw)
@@ -329,7 +329,7 @@ def test_unit5_cms_tenants_users_csv_and_audit_logs(client: TestClient) -> None:
 def test_traffic_tracking_and_user_delete_management(client: TestClient) -> None:
     stu_hdr, _ = _auth_headers(client, "an.hs8@demo.scilingo.vn", "Student123!")
     nt_admin_hdr, nt_admin_data = _auth_headers(client, "lan.bgh@demo.scilingo.vn", "Admin123!")
-    cgb_admin_hdr, _ = _auth_headers(client, "hung.bgh@demo.scilingo.vn", "Admin123!")
+    cgb_admin_hdr, _ = _auth_headers(client, "trang.ht@demo.scilingo.vn", "Admin123!")
     platform_email, platform_pw = _platform_admin_creds()
     platform_hdr, platform_data = _auth_headers(client, platform_email, platform_pw)
 
